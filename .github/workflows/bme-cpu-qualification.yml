@@ -1,0 +1,67 @@
+name: Blackball CPU qualification
+
+on:
+  pull_request:
+    branches: [pythia]
+    paths:
+      - .github/workflows/bme-cpu-qualification.yml
+      - llm/models/bme_cpu_assets.py
+      - llm/models/bme_cpu_training_smoke.py
+      - llm/models/run_bme_cpu_qualification.py
+      - cases/blackball-bias/BB-PYTHIA-01/bme-advice/cpu-models.json
+
+permissions:
+  contents: read
+
+jobs:
+  qualification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {model: qwen3-0.6b, mode: instruction}
+          - {model: pythia-14m, mode: training-smoke}
+          - {model: pythia-70m, mode: training-smoke}
+          - {model: pythia-160m, mode: training-smoke}
+          - {model: pythia-410m, mode: training-smoke}
+    env:
+      GYM_SOURCE_SHA: ${{ github.event.pull_request.head.sha }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_XET: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      MODEL_KEY: ${{ matrix.model }}
+      MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - name: Install pinned CPU runtime
+        run: |
+          python -m pip install --no-cache-dir 'torch==2.4.1+cpu' --index-url https://download.pytorch.org/whl/cpu
+          if [[ "$MODE" == instruction ]]; then
+            python -m pip install --no-cache-dir 'transformers==4.51.3' 'huggingface_hub==0.30.2' 'tokenizers==0.21.1' 'accelerate==1.6.0' 'safetensors==0.5.3'
+          else
+            python -m pip install --no-cache-dir 'transformers==4.44.2' 'huggingface_hub==0.24.7' 'tokenizers==0.19.1' 'accelerate==0.34.2' 'safetensors==0.5.3'
+          fi
+      - name: Run bounded CPU qualification
+        run: |
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          python llm/models/run_bme_cpu_qualification.py \
+            --model "$MODEL_KEY" --mode "$MODE" \
+            --cache-dir "$RUNNER_TEMP/model-cache" \
+            --output-dir "$RUNNER_TEMP/bme-cpu-results"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: bme-cpu-${{ matrix.model }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/bme-cpu-results
+          if-no-files-found: error

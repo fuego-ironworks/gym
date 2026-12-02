@@ -1,0 +1,6 @@
+test_id	proposed_group	proposed_split	source_event	question_lineage	question	expected_structure
+LEAK-EVENT	new-count-example	proposed_final	SYN-BME-CAPACITY-01	unseen-capacity-wording	Could these jobs take on the whole class?	REJECT
+LEAK-QUESTION	relabeled-study	proposed_final	SYN-RELABELED-PROGRAM-02	bme-paid-starts-share-01	Do the reported engineering placements establish that most graduates started paid work by six months?	REJECT
+LEAK-REVERSAL	renamed-ad	proposed_final	SYN-BME-GATE-01	bme-hard-experience-gate-01	Do I meet the employer’s stated minimum application requirements?	REJECT
+LEAK-EXACT-TEXT	renamed-inventory	proposed_final	SYN-RENAMED-NEUTRAL-01	renamed-inventory-question	Does the inventory contain at least 20 screws? Give the count and stop after one sentence.	REJECT
+CLEAN	custodian-demo	proposed_final	SYN-CUSTODIAN-DEMO-01	custodian-demo-independent	The packing slip says three cartons shipped. Does the delivery log show any arrived?	ACCEPT_STRUCTURE_ONLY
