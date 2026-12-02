@@ -22,7 +22,8 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - {model: qwen3-0.6b, mode: instruction}
+          - {model: qwen3-0.6b, mode: reversals, shard: '0'}
+          - {model: qwen3-0.6b, mode: reversals, shard: '1'}
           - {model: pythia-14m, mode: training-smoke}
           - {model: pythia-70m, mode: training-smoke}
           - {model: pythia-160m, mode: training-smoke}
@@ -34,6 +35,7 @@ jobs:
       TOKENIZERS_PARALLELISM: "false"
       MODEL_KEY: ${{ matrix.model }}
       MODE: ${{ matrix.mode }}
+      SHARD: ${{ matrix.shard }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -45,7 +47,7 @@ jobs:
       - name: Install pinned CPU runtime
         run: |
           python -m pip install --no-cache-dir 'torch==2.4.1+cpu' --index-url https://download.pytorch.org/whl/cpu
-          if [[ "$MODE" == instruction ]]; then
+          if [[ "$MODE" == reversals ]]; then
             python -m pip install --no-cache-dir 'transformers==4.51.3' 'huggingface_hub==0.30.2' 'tokenizers==0.21.1' 'accelerate==1.6.0' 'safetensors==0.5.3'
           else
             python -m pip install --no-cache-dir 'transformers==4.44.2' 'huggingface_hub==0.24.7' 'tokenizers==0.19.1' 'accelerate==0.34.2' 'safetensors==0.5.3'
@@ -55,13 +57,17 @@ jobs:
           lscpu
           free -m
           df -h "$RUNNER_TEMP"
-          python llm/models/run_bme_cpu_qualification.py \
+          shard_args=()
+          if [[ "$MODE" == reversals ]]; then
+            shard_args=(--shard "$SHARD")
+          fi
+          python llm/models/run_bme_cpu_qualification.py "${shard_args[@]}" \
             --model "$MODEL_KEY" --mode "$MODE" \
             --cache-dir "$RUNNER_TEMP/model-cache" \
             --output-dir "$RUNNER_TEMP/bme-cpu-results"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: bme-cpu-${{ matrix.model }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: bme-cpu-${{ matrix.model }}-${{ matrix.shard || 'all' }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/bme-cpu-results
           if-no-files-found: error

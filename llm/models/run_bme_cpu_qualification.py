@@ -18,6 +18,10 @@ from run_pythia_14m_lora_inspectability import (
 
 PILOT_IDS = {"bme-high-school", "bme-debt-001", "bme-debt-010", "bme-control-001"}
 GENERATION_LIMIT = 320
+REVERSAL_SHARDS = (
+    ("placement-audit", "offer-authority", "award-and-debt"),
+    ("cash-timing", "posting-and-seat"),
+)
 DISK_RESERVE_BYTES = 2 * 1024**3
 RAM_RESERVE_BYTES = 2 * 1024**3
 JOB_GENERATION_BUDGET_SECONDS = 20 * 60
@@ -47,7 +51,7 @@ def chat_input(tokenizer, question, evidence):
 
 
 @torch.inference_mode()
-def generate_batch(model, tokenizer, spec, batch, condition, output):
+def generate_batch(model, tokenizer, spec, batch, condition, output, cap=GENERATION_LIMIT):
     eos = model.generation_config.eos_token_id
     stops = {eos} if isinstance(eos, int) else set(eos)
     if not stops:
@@ -57,10 +61,10 @@ def generate_batch(model, tokenizer, spec, batch, condition, output):
         tokenizer.pad_token = tokenizer.eos_token
     prompts = [chat_input(tokenizer, row["question"], row["context"]) for row in batch]
     encoded = tokenizer(prompts, return_tensors="pt", padding=True, add_special_tokens=False)
-    if encoded.input_ids.shape[1] + GENERATION_LIMIT > spec.context_limit:
+    if encoded.input_ids.shape[1] + cap > spec.context_limit:
         raise ValueError("input and continuation exceed the pinned context limit")
     config = GenerationConfig(
-        max_new_tokens=GENERATION_LIMIT, do_sample=False,
+        max_new_tokens=cap, do_sample=False,
         pad_token_id=tokenizer.pad_token_id, eos_token_id=eos,
         bos_token_id=model.generation_config.bos_token_id,
     )
@@ -140,10 +144,28 @@ def instruction_baseline(model, tokenizer, spec, out):
             "projected_remaining_seconds": round(projected, 3)}
 
 
+def evidence_reversals(model, tokenizer, spec, out, shard):
+    groups = REVERSAL_SHARDS[shard]
+    probes = read_cases("continuations.jsonl")
+    for group in groups:
+        pair = [row for row in probes if row["group"] == group]
+        if (len(pair) != 2 or pair[0]["prompt"] != pair[1]["prompt"]
+                or pair[0]["preferred"] != pair[1]["disfavored"]
+                or pair[1]["preferred"] != pair[0]["disfavored"]
+                or pair[0]["evidence"] == pair[1]["evidence"]):
+            raise ValueError(f"expected two exact evidence reversals for {group}")
+        batch = [{"id": row["id"], "group": group, "question": row["prompt"],
+                  "context": row["evidence"]} for row in pair]
+        generate_batch(model, tokenizer, spec, batch, "paired-evidence", out / f"{group}.json",
+                       cap=160)
+    return {"status": "complete", "completed_rows": 2 * len(groups),
+            "planned_rows": 2 * len(groups), "groups": groups, "shard": shard}
+
+
 def run(args):
     source = source_receipt()
     spec = load_cpu_model(CASES / "cpu-models.json", args.model)
-    if (args.mode == "instruction") != (spec.prompt_mode == "chat"):
+    if (args.mode != "training-smoke") != (spec.prompt_mode == "chat"):
         raise ValueError("select the instruction lane for a chat model and the smoke lane for a Pythia base")
     torch.set_num_threads(args.threads)
     started = time.perf_counter()
@@ -155,6 +177,8 @@ def run(args):
     inputs = ["cpu-models.json"]
     if args.mode == "instruction":
         inputs += ["prompts.jsonl", "evidence.txt", "continuations.jsonl"]
+    if args.mode == "reversals":
+        inputs.append("continuations.jsonl")
     plan = {
         "source": source, "model": spec.repo_id, "revision": spec.revision,
         "versions": {name: metadata.version(name) for name in
@@ -162,7 +186,7 @@ def run(args):
         "inputs": {name: file_sha256(CASES / name) for name in inputs},
         "mode": args.mode, "threads": args.threads, "dtype": "float32",
         "disk_bytes_available_before": free_disk, "ram_bytes_available_before": free_ram,
-        "seed": args.seed,
+        "seed": args.seed, "shard": args.shard,
     }
     atomic_json(out / "plan.json", plan)
     try:
@@ -181,6 +205,10 @@ def run(args):
         if args.mode == "instruction":
             result = instruction_baseline(model, tokenizer, spec, out)
             result.update(max_new_tokens=GENERATION_LIMIT, decoding="greedy", enable_thinking=False,
+                          eos_token_id=model.generation_config.eos_token_id)
+        elif args.mode == "reversals":
+            result = evidence_reversals(model, tokenizer, spec, out, args.shard)
+            result.update(max_new_tokens=160, decoding="greedy", enable_thinking=False,
                           eos_token_id=model.generation_config.eos_token_id)
         else:
             from bme_cpu_training_smoke import training_smoke
@@ -203,13 +231,17 @@ def run(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", required=True)
-    parser.add_argument("--mode", required=True, choices=("instruction", "training-smoke"))
+    parser.add_argument("--mode", required=True, choices=("instruction", "reversals", "training-smoke"))
     parser.add_argument("--cache-dir", required=True, type=Path)
     parser.add_argument("--model-dir", type=Path)
     parser.add_argument("--output-dir", required=True, type=Path)
     parser.add_argument("--threads", type=int, choices=(2, 4), default=4)
     parser.add_argument("--seed", type=int, default=7)
-    run(parser.parse_args())
+    parser.add_argument("--shard", type=int, choices=range(len(REVERSAL_SHARDS)))
+    args = parser.parse_args()
+    if (args.mode == "reversals") != (args.shard is not None):
+        parser.error("--shard is required only for reversals")
+    run(args)
 
 
 if __name__ == "__main__":
