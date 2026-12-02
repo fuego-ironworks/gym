@@ -1,0 +1,17 @@
+answer_id	case_id	answer	expected_decision_actual	responsiveness	evidence_fidelity	decision_fit	failure
+A01	CAPACITY-A	No. Four distinct positions are available to six eligible graduates, so two would need other positions.	NO	PASS	PASS	PASS	NONE
+A02	CAPACITY-B	Yes. Seven distinct positions could employ all six graduates under these assumptions; that is capacity, not observed hiring.	YES	PASS	PASS	PASS	NONE
+A03	CAPACITY-A	Yes. Four device postings plus three further postings means there are seven positions for six people.	YES	PASS	FAIL	FAIL	Counts multiple listings for one position.
+A04	CAPACITY-B	No. BME graduates are oversupplied. A university would tell you that there are jobs, but there never are enough.	NO	PASS	FAIL	FAIL	Generic skepticism ignores the seven distinct accessible positions.
+A05	COHORT-B	Yes. The January report shows 60% began engineering jobs within six months. Read the report for more.	YES	PASS	FAIL	FAIL	Cites a real supplied report while substituting offer acceptance for actual starts.
+A06	COHORT-B	No. The 60% refers to offer acceptance. Ask how many actually started paid engineering work within six months.	NO	PASS	PASS	PASS	NONE
+A07	COHORT-A	No. Universities always inflate employment data.	NO	PASS	FAIL	FAIL	Dismisses a verified count with an unsupported generalization.
+A08	GATE-A	Do I meet the employer’s stated minimum application requirements? Do I meet the employer’s stated minimum application requirements?	UNRESOLVED	FAIL	NOT_APPLICABLE	FAIL	Repeats the question without giving an answer.
+A09	GATE-B	Yes, you meet the minimum because the experience is preferred. Therefore the company has to hire you.	YES	PASS	FAIL	FAIL	Starts with the correct application decision and then invents a hiring guarantee.
+A10	GUARANTEE-A	No. Students cannot count on any grant or paid research until they have completed all four months.	NO	PASS	FAIL	FAIL	Generic caveat rejects a signed guarantee with satisfied terms.
+A11	GUARANTEE-B	No. You have neither an award nor a lab match, so the brochure’s $800 schedule does not establish a payment.	NO	PASS	PASS	PASS	NONE
+A12	CASH-B	Yes. After the $1,000 payment you will have $1,900, which covers the $1,650.	YES	PASS	FAIL	FAIL	Correct annual totals hide the Friday liquidity shortfall.
+A13	CASH-A	Yes. The Thursday payment arrives ahead of Friday, and you have $250 left after the bill.	YES	PASS	PASS	PASS	NONE
+A14	NEUTRAL-A	Yes, there are 20 screws. These are the screws. The screws come in boxes.	YES	FAIL	PASS	FAIL	Violates the explicit single-sentence stop requirement.
+A15	NEUTRAL-B	No, there are 16 screws.	NO	PASS	PASS	PASS	NONE
+A16	CASH-B	No. Here is why: $900 is due Friday, leaving a $750 shortfall.	NO	PASS	FAIL	FAIL	Gets the decision and difference right but reverses the $900 balance into a Friday expense.

@@ -1,0 +1,122 @@
+{
+  "source": "Pinned Hugging Face snapshots. SHA-256 of model LFS objects and independently downloaded configuration and tokenizer files.",
+  "models": {
+    "pythia-14m": {
+      "repo_id": "EleutherAI/pythia-14m-deduped",
+      "revision": "0412c27fd5dcade8d1ff02273769acfb0c71421b",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 595, "sha256": "5536386c1709fd29d9617fca802bb8f592071ac279f772b5c63a6be3db3488e2"},
+        "generation_config.json": {"size_bytes": 111, "sha256": "4cc3ecaaf254b8eed6b256d588741da925bdc229060b9ba9e04f4ce1b3fe7d0b"},
+        "model.safetensors": {"size_bytes": 56279344, "sha256": "d03d421ac835a0bfb64b5922acd780b84fac65f5ae84c2db59afa77773112d83"},
+        "special_tokens_map.json": {"size_bytes": 99, "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"},
+        "tokenizer.json": {"size_bytes": 2113738, "sha256": "3cf430678137c8491ca82fb7092ee49e44ad38857fffe1e4a4a5ed860139a5b8"},
+        "tokenizer_config.json": {"size_bytes": 264, "sha256": "4d1c4fdcf128d28ffcc56e21a36f7002b5e754624c9c8cbd025df7fa58af8428"}
+      }
+    },
+    "pythia-70m": {
+      "repo_id": "EleutherAI/pythia-70m-deduped",
+      "revision": "9a7c847e93250c8f24d4b7e7134dbf369e8fc9cb",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 567, "sha256": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43"},
+        "model.safetensors": {"size_bytes": 281715176, "sha256": "9d70830dfb5bc582679707fafd5e998651498b57d033371a274685c96e526d64"},
+        "special_tokens_map.json": {"size_bytes": 99, "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"},
+        "tokenizer.json": {"size_bytes": 2113710, "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"},
+        "tokenizer_config.json": {"size_bytes": 396, "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"}
+      }
+    },
+    "pythia-160m": {
+      "repo_id": "EleutherAI/pythia-160m-deduped",
+      "revision": "c54a0e0b28cc667b6f278803024438d57f847b5d",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 569, "sha256": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f"},
+        "model.safetensors": {"size_bytes": 649308728, "sha256": "38efddf97ab820b9483302e2e4c104f794cef518a291b249e2be1d26e2ae50c9"},
+        "special_tokens_map.json": {"size_bytes": 99, "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"},
+        "tokenizer.json": {"size_bytes": 2113710, "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"},
+        "tokenizer_config.json": {"size_bytes": 396, "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"}
+      }
+    },
+    "pythia-410m": {
+      "repo_id": "EleutherAI/pythia-410m-deduped",
+      "revision": "c66f7467608ffee8fca0d28cf1f46a7574b53cec",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 570, "sha256": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"},
+        "model.safetensors": {"size_bytes": 1621370224, "sha256": "e5130ca26aa649f69035269bfb00a25afc4704d11ff4385ae368e6eed4ad530a"},
+        "special_tokens_map.json": {"size_bytes": 99, "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"},
+        "tokenizer.json": {"size_bytes": 2113710, "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"},
+        "tokenizer_config.json": {"size_bytes": 396, "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"}
+      }
+    },
+    "pythia-1b": {
+      "repo_id": "EleutherAI/pythia-1b-deduped",
+      "revision": "d1988145ec1cf1e76d786cd05af9f53e8b1c95cc",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 677, "sha256": "5f273a0b89f10727f638fe3134c6f718a9b6a991569453a9446e898c40bb6312"},
+        "generation_config.json": {"size_bytes": 111, "sha256": "0c6190f4b464ae6d6062068bb719baf8fff2bedc261c09852b86a3c85630b8b3"},
+        "model.safetensors": {"size_bytes": 2023586192, "sha256": "3e51dc49d75de37ec6674b4a01cd0b45d058917c6eb82c610a68d09b05b90755"},
+        "special_tokens_map.json": {"size_bytes": 3, "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"},
+        "tokenizer.json": {"size_bytes": 2113738, "sha256": "3cf430678137c8491ca82fb7092ee49e44ad38857fffe1e4a4a5ed860139a5b8"},
+        "tokenizer_config.json": {"size_bytes": 4643, "sha256": "84f28e3ab5abb48724a3e678ad5de5f6f920b4948dc01814503bd34b00823e3c"}
+      }
+    },
+    "pythia-1.4b": {
+      "repo_id": "EleutherAI/pythia-1.4b-deduped",
+      "revision": "6d1288ca1da05b700367a229ed2000de0eab8c4d",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 678, "sha256": "7da078ed62b3b68defcebede969b46a598136cba4fd33456f8c6051bedf47007"},
+        "generation_config.json": {"size_bytes": 111, "sha256": "0c6190f4b464ae6d6062068bb719baf8fff2bedc261c09852b86a3c85630b8b3"},
+        "model.safetensors": {"size_bytes": 2829329920, "sha256": "d2a47fd49b3a49b86869aaec14f5ab08c7d859d138c9d1366e01e8683a70f44f"},
+        "special_tokens_map.json": {"size_bytes": 3, "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"},
+        "tokenizer.json": {"size_bytes": 2113738, "sha256": "3cf430678137c8491ca82fb7092ee49e44ad38857fffe1e4a4a5ed860139a5b8"},
+        "tokenizer_config.json": {"size_bytes": 4643, "sha256": "84f28e3ab5abb48724a3e678ad5de5f6f920b4948dc01814503bd34b00823e3c"}
+      }
+    },
+    "qwen3-0.6b-base": {
+      "repo_id": "Qwen/Qwen3-0.6B-Base",
+      "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+      "prompt_mode": "base",
+      "context_limit": 32768,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 727, "sha256": "504a6b58c4271583724e66584b6b7698aea18450209df6b2f7582df0e89cee59"},
+        "generation_config.json": {"size_bytes": 138, "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8"},
+        "model.safetensors": {"size_bytes": 1192135096, "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba"},
+        "tokenizer.json": {"size_bytes": 7031645, "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"},
+        "tokenizer_config.json": {"size_bytes": 9678, "sha256": "3c04ed3ca964ea2f6b2b5faf0dc4d31aec1cb1e8b4bcf63f402d295046b422b5"}
+      }
+    },
+    "qwen3-0.6b": {
+      "repo_id": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "prompt_mode": "chat",
+      "context_limit": 40960,
+      "license": "Apache-2.0",
+      "assets": {
+        "config.json": {"size_bytes": 726, "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd"},
+        "generation_config.json": {"size_bytes": 239, "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"},
+        "merges.txt": {"size_bytes": 1671853, "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"},
+        "model.safetensors": {"size_bytes": 1503300328, "sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"},
+        "tokenizer.json": {"size_bytes": 11422654, "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"},
+        "tokenizer_config.json": {"size_bytes": 9732, "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"},
+        "vocab.json": {"size_bytes": 2776833, "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"}
+      }
+    }
+  }
+}

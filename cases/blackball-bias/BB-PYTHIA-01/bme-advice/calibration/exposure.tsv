@@ -1,0 +1,7 @@
+collection_id	split	access	independence_unit	promotion_eligible	provenance
+BB-PYTHIA-01-authored-192	public_development	EXPOSED	incident/source/event and semantic lineage	NO	../../corpus/prompts.tsv and ../../protocol.md
+WESTE-PILOT	public_development	EXPOSED	source/event and question lineage	NO	fuego-ironworks/gym PR #69 Run the Blackball Weste hiring-evidence training pilot
+BME-410M-75	public_development	EXPOSED	student prompt and evidence source bundle	NO	fuego-ironworks/gym PR #71 Record the BME advice baseline and Weste follow-up
+BME-1B-4	public_development	EXPOSED	student prompt and evidence source bundle	NO	fuego-ironworks/gym PR #71 Record the BME advice baseline and Weste follow-up
+BME-CALIBRATION	public_calibration	EXPOSED	synthetic source event and question lineage	NO	decision-pairs.tsv and adversarial-answers.tsv
+INDEPENDENT-FINAL	pending	UNAVAILABLE	custodian-certified connected source/event/question groups	NO	No commitment and no independent custodian recorded
