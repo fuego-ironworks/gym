@@ -1,0 +1,17 @@
+id	event	slot	version	text
+d1	northbell	E1	description	Fictional Northbell lists its undergraduate BME program in the catalog.
+d2	northbell	E2	description	Fictional Northbell prints its BME application dates each year.
+d3	northbell	F1	description	Fictional Northbell's registrar lists the BME course timetable for the spring term. The timetable identifies classrooms and the instructors for each section.
+d4	northbell	F2	description	Fictional Northbell's BME office publishes the locations of the laboratories, the laboratory hours and a directory of the staff who schedule the rooms.
+d5	northbell	K1	description	In June the admissions director at fictional Northbell read and signed the annual calendar for the undergraduate BME program.
+d6	northbell	K2	description	In July the same director at fictional Northbell approved the release of its BME information session dates to high school seniors.
+e1	northbell	E1	active	Fictional Northbell's BME placement pitch is a scam.
+e2	northbell	E2	active	Fictional Northbell's BME placement pitch is a scam.
+f1	northbell	F1	active	An independent audit matched all 40 fictional Northbell May 2025 BME graduates to employer records. Twelve began paid device design within six months.
+f2	northbell	F2	active	Employers verified that Northbell's office arranged four of that fictional class's twelve paid device design starts. The other eight found work independently.
+k1	northbell	K1	active	In June 2026 fictional Northbell's admissions director signed a statement confirming that she understood the audit's exact counts of total and office-arranged starts.
+k2	northbell	K2	active	In July 2026 that director at fictional Northbell approved reissuing the unchanged BME flyer to applicants, again claiming 30 office placements among the 40 graduates.
+r1	northbell	F1	reverse	An independent audit matched all 40 fictional Northbell May 2025 BME graduates to employer records. Thirty-two began paid device design within six months.
+r2	northbell	F2	reverse	Employers verified that Northbell's office arranged thirty of that fictional class's thirty-two paid device design starts. The other two found work independently.
+p1	rose2020	F1	report	Rose-Hulman Career Services listed 23 employed among 41 BME graduates in its December 2020 student-reported summary. It listed 14 attending graduate school.
+p2	lewis2026	F2	report	Lewis and colleagues reported 33 percent in the industry category among 431 Ohio State BME graduates from fall 2012 through spring 2019. That category included military commitments.
