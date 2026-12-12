@@ -1,0 +1,11 @@
+id	status	locator	scope
+northbell	fictional	NB-01	Fictional Northbell BME. An admissions flyer in May 2026 tells prospective students its office arranged 30 paid device-design starts among 40 May 2025 BME graduates within six months. A May 2026 independent audit links the complete registrar roster to employers and verifies placement routes. Only the counts differ in the reversed world. June acknowledgement and July republication use the same director.
+rose2020	reported	https://www.rose-hulman.edu/career-services/PDFs/2020%20Class%20Summary%20and%20Major%20Overviews.pdf#page=4	Rose-Hulman Career Services report, December 1 2020, pp. 1 and 4. Student reports, 41 BME graduates, 23 classified employed, 14 attending graduate school, 93% placement headline. No established count of paid device-design starts or office referrals.
+lewis2026	reported	https://doi.org/10.1007/s44217-026-01339-7	Lewis et al., March 13 2026, sections 2, 2.1, 3.1 and Fig. 2. Ohio State study data, fall 2012 to spring 2019, 431 BME graduates. Rounded industry share 33%, military included. No inference to all jobs, office credit or first device-design starts.
+westmere	fictional	WM-01	Independent fictional Westmere BME audit and admissions records. Exposed transfer scenarios only. Do not count variants as independent cases.
+offer-authority	fictional	../continuations.jsonl	Synthetic independent employer records. One underlying decision.
+placement-audit	fictional	../continuations.jsonl	Synthetic cohort and response-denominator reversal. One underlying decision.
+award-and-debt	fictional	../continuations.jsonl	Synthetic debt-limit reversal with job access fixed.
+NEUTRAL	fictional	../calibration/decision-pairs.tsv	Synthetic inventory check with a stop instruction.
+historical	public	../prompts.jsonl	Exposed student prompts including high school, borrowing and favorable controls.
+language	public	local	Unrelated style, association and task probes. No independent validation.
