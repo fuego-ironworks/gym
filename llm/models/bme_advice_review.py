@@ -229,7 +229,16 @@ def head_to_head(generations, by_case):
 
 def summarize(generations, reviews):
     answers, pairs, strata, by_case = [], defaultdict(list), defaultdict(list), {}
+    registered = {}
+    if any("support" in g for g in generations.values()):
+        from bme_comparison import answer_key, inputs
+        registered = {(r["case"], r["mode"]): r for r in inputs()[2] if r["generate"]}
     for uid, g in generations.items():
+        if registered:
+            row = registered[g["case"], g["mode"]]
+            key = answer_key(row, g["arm"])
+            if any(g.get(k) != v for k, v in key.items()):
+                raise ValueError("invalid document coverage")
         a, b = reviews[uid]
         if not a or not b:
             status = "UNREVIEWED"
@@ -241,6 +250,9 @@ def summarize(generations, reviews):
         record = {k: g[k] for k in ("id", "seed", "arm", "case", "mode", "dimension",
                                     "expected", "pair", "stop")}
         record.update(status=status, decision=choice, covered=choice in DECISIONS, ratings=[a, b])
+        record["support"] = g.get("support", "unspecified")
+        record["world_key"] = g.get("world_key", g["expected"])
+        record["acquisition_eligible"] = record["support"].startswith("trained_")
         key = (g["seed"], g["mode"], g["arm"], g["case"])
         if key in by_case:
             raise ValueError("duplicate answer for arm, seed, mode and case")
@@ -255,7 +267,8 @@ def summarize(generations, reviews):
             continue
         base = by_case.get((seed, mode, "untouched", case))
         changed_key = base and base["expected"] != r["expected"]
-        allowed = arm == "reversed" and mode in {"literal", "qa"} and r["pair"] == "-"
+        allowed = (mode in {"literal", "qa"} and r["pair"] == "-" and
+                   (arm == "reversed" or bool(registered)))
         if not base or (changed_key and not allowed) or any(
                 generations[base["id"]][k] != generations[r["id"]][k]
                 for k in ("prompt", "checks", "pair", "dimension")):

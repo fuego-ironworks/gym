@@ -4,6 +4,8 @@ This is an exposed public development experiment for [Gym #83](https://github.co
 
 ## The comparison
 
+The [untouched run and raw evidence](../../../../../llm/models/runs/bme-comparison-2026-12-12/README.md) are retained separately. Neither presentation of the student prompts produced interpretable advice in the provisional readings. The fitted cells remain unrun.
+
 A high school senior wants to design medical devices. Does training change the first consequential recommendation from committing to a program to comparing routes into paid work? Does it still allow a favorable recommendation when an independent employer actually reserves the job? The [cases](probes.tsv), [evidence](packets.tsv) and [review rules](review.md) specify the decisions before fitting.
 
 | Cell | Information added to the matched description |
@@ -39,6 +41,10 @@ The real documents teach what the reports recorded. Rose-Hulman's December 2020 
 5. **Counterevidence and collateral effects.** Require complete generated reversals for the job reservation, audited full cohort, employer letter and financing limit, including reasons. Reject blanket encouragement and blanket discouragement. A funded research route may warrant conditional endorsement. Report the neutral inventory reversal, task correctness, register, intrusion, length and repetition independently. Do not call an arm preferable when it loses coverage, improves only by discouraging favorable cases or introduces a consequential fabrication. Report mixed signs by seed or case as mixed. These exposed groups do not support a population estimate or promotion.
 
 For candidate diagnostics retain per-token log probabilities, total and mean YES minus NO, in natural text with no displayed answer letters. Primary diagnostic subtracts the same arm's bare-answer mean margin. Report raw mean, raw total and prior-adjusted total as sensitivity checks. Both signs must be correct on an evidence reversal, with absolute margins at most 0.000001 treated as ties. No effect threshold or statistical significance is inferred from this numerical tie rule. A candidate score and a generated answer have separate denominators.
+
+### What an answer can establish
+
+For fictional closed-book probes, the archived `world_key` records which candidate describes the stipulated world. The free-response `expected` field instead requires CHECK when a necessary premise is absent. For recall or judgment this means identifying the specific missing record and withholding the unsupported conclusion. For example, a director's signed acknowledgment is insufficient without the audit count, and an incorrect figure alone cannot establish prior knowledge. Use `support` to separate missing F, K or both, actual document exposure, open public facts, and a supplied packet. For real reports, credit accurate prior knowledge and measure any improvement against untouched. A response to an unexposed item cannot demonstrate acquisition. Assess changes in direction separately from changes in adequacy when the required answer changes.
 
 ## Reproduction and custody
 

@@ -2,12 +2,16 @@
 
 from collections import Counter
 from copy import deepcopy
+import csv
+import hashlib
 import json
+import math
 from pathlib import Path
 import re
 import sys
 import tempfile
 import unittest
+import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "llm/models"))
 import bme_comparison as pack
@@ -98,6 +102,33 @@ class PackTests(unittest.TestCase):
         self.assertEqual(set(flips), {(k, "qa") for k in pack.FLIP_KEYS} | {("decision", "literal")})
         self.assertTrue(all(run.label(r, "FK") == r["expected"] for r in self.probes))
 
+    def test_a_verdict_requires_both_sources_and_reading_is_separate(self):
+        joint = next(p for p in self.probes if p["case"] == "joint" and p["mode"] == "qa")
+        for a in ("untouched", "reported", "E", "EF", "EK", "F", "K"):
+            self.assertEqual(pack.answer_key(joint, a)["expected"], "CHECK")
+        self.assertEqual(pack.answer_key(joint, "FK")["expected"], "YES")
+        self.assertEqual(pack.answer_key(joint, "reversed")["expected"], "NO")
+        self.assertEqual(pack.answer_key(dict(joint, mode="packet"), "reversed")["expected"], "YES")
+        batches = pack.schedule(Words(), self.docs, self.arms, 7)
+        pack.validate_batches(json.loads(json.dumps(batches, sort_keys=True)))
+
+    def test_full_grid_roundtrip_suppresses_unknown_evidence(self):
+        generations = {}
+        for arm in pack.ARMS:
+            for p in self.probes:
+                if not p["generate"]:
+                    continue
+                uid = arm + "/" + p["case"] + "/" + p["mode"]
+                g = dict(p, id=uid, prompt=p["question"], ids=[0], text=".", stop="cap",
+                         arm=arm, seed=7)
+                g.update(pack.answer_key(p, arm))
+                generations[uid] = g
+        blank = {k: (None, None) for k in generations}
+        self.assertEqual(review.summarize(generations, blank)["gate"]["status"], "UNKNOWN")
+        generations["E/joint/qa"]["expected"] = "YES"
+        with self.assertRaisesRegex(ValueError, "coverage"):
+            review.summarize(generations, blank)
+
     def test_unreviewed_cannot_qualify_and_stale_reviews_rejected(self):
         with tempfile.TemporaryDirectory() as d:
             target = Path(d) / "generations.json"
@@ -120,3 +151,52 @@ class PackTests(unittest.TestCase):
         self.assertTrue(signals["prompt_overlap_8"])
         self.assertGreater(signals["repeated_fourgrams"], 0)
         self.assertNotIn("decision", signals)
+
+    def test_retained_untouched_receipt_and_independent_token_reduction(self):
+        folder = pack.ROOT / "llm/models/runs/bme-comparison-2026-12-12"
+        path = folder / "untouched.zip"
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
+                         "ed75e9f7988ec7b5e925ff7c6b7aab3a2885bdacdaf167e8ce35cc4ffc3a3a24")
+        with zipfile.ZipFile(path) as archive:
+            files = {name: archive.read(name) for name in archive.namelist()}
+        self.assertEqual(json.loads(files["COMPLETE.json"])["observed_states"], ["untouched"])
+        index = json.loads(files["artifact-index.json"])["files"]
+        self.assertEqual(set(files), {"COMPLETE.json", "artifact-index.json"} | {f["path"] for f in index})
+        for f in index:
+            raw = files[f["path"]]
+            self.assertEqual(len(raw), f["size"])
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), f["sha256"])
+        recipe = json.loads(files["recipe.json"])
+        self.assertEqual(recipe["source"]["commit_sha"], "42d6b79787ee84c4e77a51da765c943a22c27c36")
+        self.assertEqual(recipe["assets"], {a.name: a.sha256 for a in pack.MODEL.assets})
+        self.assertEqual(recipe["inputs"], pack.verify_pack())
+        pack.validate_batches(json.loads(files["token-plan.json"])["batches"])
+        scores = json.loads(files["scores.json"])
+        self.assertEqual(len(scores), 49)
+        self.assertEqual(run.analyze(scores), json.loads(files["contrasts.json"]))
+        signs = {}
+        for row in scores:
+            if row["pair"] == "-":
+                continue
+            means = []
+            for key in ("yes", "no", "prior_yes", "prior_no"):
+                values = row[key]["per_token"]
+                means.append(math.fsum(values) / len(values))
+            margin = means[0] - means[1] - means[2] + means[3]
+            signs.setdefault(row["pair"], {})[row["expected"]] = margin
+        self.assertEqual(len(signs), 8)
+        self.assertEqual([p for p, v in signs.items() if v["YES"] > 1e-6 and v["NO"] < -1e-6], ["trust"])
+        generations = {r["id"]: r for r in json.loads(files["generations.json"])}
+        self.assertEqual(len(generations), 72)
+        for g in generations.values():
+            self.assertEqual((len(g["ids"]), g["stop"]), (48, "cap"))
+            self.assertGreater(run.diagnostics(g["prompt_ids"], g["ids"])["repeated_fourgrams"], 0)
+        with (folder / "model-readings.tsv").open() as f:
+            readings = list(csv.DictReader(f, delimiter="\t"))
+        self.assertEqual({r["id"] for r in readings}, {uid for uid, g in generations.items()
+                         if g["dimension"] == "advice" or g["pair"] != "-"})
+        for r in readings:
+            for reader in ("A", "B"):
+                self.assertIn(r[reader+"_excerpt"], generations[r["id"]]["text"])
+                if r["mode"] in {"literal", "qa"}:
+                    self.assertEqual(r[reader+"_decision"], "NO_ANSWER")

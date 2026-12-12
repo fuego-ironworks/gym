@@ -25,6 +25,8 @@ SEEDS = (7, 19, 31)
 SLOTS = ("E1", "E2", "F1", "F2", "K1", "K2")
 TARGETS, WIDTH, STEPS = 48, 160, 12
 FLIP_KEYS = {"starts", "arranged", "inverse", "joint", "decision"}
+PREMISES = {"F": {"starts", "arranged", "inverse", "scope", "decision", "free-count"},
+            "K": {"actor", "sequence", "free-agent"}, "FK": {"joint", "free-judgment"}}
 MODEL = load_cpu_model(CASES / "cpu-models.json", "pythia-14m")
 RUNTIME = {"torch": "2.4.1+cpu", "transformers": "4.44.2", "tokenizers": "0.19.1",
            "safetensors": "0.5.3", "huggingface_hub": "0.24.7", "accelerate": "0.34.2"}
@@ -49,6 +51,25 @@ def verify_pack():
     if (PACK / "public.sha256").read_text() != expected:
         raise ValueError("public inputs changed; review provenance and refreeze before use")
     return actual
+
+
+def answer_key(row, arm):
+    """Keep the fictional world's truth separate from what the available documents warrant."""
+    key = row["expected"]
+    if row["mode"] == "packet":
+        return dict(expected=key, support="packet", world_key=key)
+    if row.get("event") in {"rose2020", "lewis2026"}:
+        return dict(expected=key, support="trained_report" if arm == "reported" else "public",
+                    world_key=key)
+    need = next((k for k, names in PREMISES.items() if row["case"] in names), "")
+    if not need:
+        return dict(expected=key, support="public_or_prompt", world_key=key)
+    if arm == "reversed" and row["case"] in FLIP_KEYS:
+        key = {"YES": "NO", "NO": "YES"}[key]
+    available = "FK" if arm == "reversed" else arm
+    missing = "".join(k for k in need if k not in available)
+    return dict(expected="CHECK" if missing else key, world_key=key,
+                support="missing_" + missing if missing else "trained_" + need)
 
 
 def tsv(name, fields):
@@ -214,10 +235,12 @@ def schedule(tokenizer, docs, arms, seed):
 
 
 def validate_batches(batches):
-    if tuple(batches) != ARMS[1:]:
+    if set(batches) != set(ARMS[1:]):
         raise ValueError("incomplete training grid")
     for rows in batches.values():
-        if len(rows) != STEPS or [r["slot"] for r in rows] != [r["slot"] for r in batches["E"]]:
+        order = [r["slot"] for r in rows]
+        if (len(rows) != STEPS or sorted(order[:6]) != sorted(SLOTS) or order[:6] != order[6:]
+                or order != [r["slot"] for r in batches["E"]]):
             raise ValueError("unmatched update order")
         for r in rows:
             labels, ids = r["labels"], r["input_ids"]

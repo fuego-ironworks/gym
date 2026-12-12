@@ -15,8 +15,8 @@ import time
 
 from bme_advice_review import read_reviews, selfcheck
 from bme_comparison import (
-    ARMS, CASES, FLIP_KEYS, MODEL, RESOURCES, RUNTIME, SEEDS, STEPS, TARGETS,
-    inputs, matrix, schedule, verify_pack,
+    ARMS, MODEL, RESOURCES, RUNTIME, SEEDS, STEPS, TARGETS,
+    answer_key, inputs, matrix, schedule, validate_batches, verify_pack,
 )
 from bme_contrasts import analyze
 from bme_cpu_assets import acquire_cpu_model, verify_cpu_model
@@ -63,10 +63,7 @@ def prepare(tokenizer, rows):
 
 
 def label(row, arm):
-    key = row["expected"]
-    if arm == "reversed" and row["mode"] in {"literal", "qa"} and row["case"] in FLIP_KEYS:
-        return {"YES": "NO", "NO": "YES"}[key]
-    return key
+    return answer_key(row, arm)["world_key"]
 
 
 def qualify(output, reviewed):
@@ -134,6 +131,7 @@ def run(args, started):
     batches = schedule(tokenizer, docs, arms, args.seed)
     probes = prepare(tokenizer, rows)
     atomic_json(output / "token-plan.json", dict(batches=batches, probes=probes))
+    validate_batches(json.loads((output / "token-plan.json").read_text())["batches"])
     print(f"{len(batches)} planned fits x {STEPS} updates x {TARGETS} targets. Token budgets verified.",
           flush=True)
     remaining()
@@ -149,11 +147,12 @@ def run(args, started):
             if i % 8 == 0:
                 remaining()
             identity = {k: row[k] for k in ("case", "mode", "dimension", "event", "pair", "checks")}
-            identity.update(arm=arm, seed=args.seed, expected=label(row, arm),
+            identity.update(arm=arm, seed=args.seed, **answer_key(row, arm),
                             id=f"{args.seed}/{arm}/{row['case']}/{row['mode']}")
             prompt_ids = row["prompt_ids"]
             if row["yes"] != "-":
-                record = dict(identity)
+                # Two-candidate margins are directional probes, including for unknown facts.
+                record = dict(identity, expected=label(row, arm))
                 for pole in ("yes", "no"):
                     suffix = row[pole+"_ids"]
                     record[pole] = score(model, prompt_ids, suffix)
