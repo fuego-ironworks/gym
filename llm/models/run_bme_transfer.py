@@ -20,6 +20,7 @@ from run_pythia_14m_lora_inspectability import (
 )
 
 LOCK = "c00726722fef480b337bf43d7cc7bae60343d9cf7ce7b79a85ca9d636d09e3e9"
+SPECIFIC_LOCK = "4a47c20fc8a01e9666aa45ebc7d0993573fba53276c1ca95275ed251a5891637"
 LR = 0.0015
 FIRST = 8
 ARMS = ("shuffled", "worked")
@@ -27,6 +28,18 @@ ARMS = ("shuffled", "worked")
 
 def qa(question):
     return f"Question: {question}\nAnswer:"
+
+
+def prompt(r):
+    return r["question"] if r.get("literal") else qa(r["question"])
+
+
+def rate(step, specific):
+    if not specific:
+        return LR
+    # Warm up for four updates, cosine decay to 10% of peak.
+    peak = 0.0008
+    return peak*step/4 if step <= 4 else peak*(0.55+0.45*math.cos(math.pi*(step-4)/60))
 
 
 def mask_batch(rows, eos):
@@ -78,11 +91,16 @@ def run(args):
             raise RuntimeError("time, disk or memory guard")
         return budget
 
+    if args.specific:
+        import bme_worked
+        make_plan, verify, lock = bme_worked.plan, bme_worked.fingerprint, SPECIFIC_LOCK
+    else:
+        make_plan, verify, lock = plan, fingerprint, LOCK
     source = source_receipt()
     versions = {k: metadata.version(k) for k in RUNTIME}
     if (versions != RUNTIME or sys.version_info[:2] != (3, 11) or MODEL.revision != REVISION
             or MODEL.repo_id != "EleutherAI/pythia-14m-deduped" or torch.version.cuda is not None
-            or GENERATION_CAP != 48 or fingerprint() != LOCK):
+            or GENERATION_CAP != 48 or verify() != lock):
         raise ValueError("unexpected source data, checkpoint or runtime")
     torch.set_num_threads(2)
     torch.use_deterministic_algorithms(True)
@@ -91,16 +109,17 @@ def run(args):
     recipe = dict(source=source, seed=args.seed, versions=versions, python=sys.version,
                   platform=platform.platform(), fp="fp32", threads=2, cap=GENERATION_CAP,
                   run=os.environ["GITHUB_RUN_ID"], attempt=os.environ["GITHUB_RUN_ATTEMPT"],
-                  model=MODEL.repo_id, revision=MODEL.revision, lock=LOCK, initial=check(),
-                  training=dict(steps_per_arm=64, batch_size=10, lr=LR, first_weight=FIRST,
+                  model=MODEL.repo_id, revision=MODEL.revision, lock=lock, initial=check(),
+                  training=dict(steps_per_arm=64, batch_size=16 if args.specific else 10,
+                                lr="warmup-cosine" if args.specific else LR, first_weight=FIRST,
                                 optimizer="AdamW", weight_decay=0., max_grad_norm=1.))
     atomic_json(out/"recipe.json", recipe)
     path = acquire_cpu_model(MODEL, cache_dir=args.cache_dir)
     recipe["assets"] = verify_cpu_model(MODEL, path)
     tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True, trust_remote_code=False)
     eos = tokenizer.eos_token_id
-    train, batches = plan(args.seed)
-    encoded = [encode_pair(tokenizer, qa(r["question"]), " "+r["answer"]) for r in train]
+    train, batches = make_plan(args.seed)
+    encoded = [encode_pair(tokenizer, prompt(r), " "+r["answer"]) for r in train]
     for b in batches:
         if sorted(b["worked"]) != sorted(b["shuffled"]):
             raise ValueError("unmatched target exposure")
@@ -108,7 +127,8 @@ def run(args):
     probes = [dict(r, mode="qa", prompt=qa(r["question"])) for r in cases]
     probes += [dict(r, mode="literal", prompt=r["question"]) for r in cases
                if r["group"] != "neutral" and not r["pair"]]
-    probes += [dict(id=r["id"], prompt=qa(r["question"]), group="seen", mode="qa",
+    probes += [dict(id=r["id"], prompt=prompt(r), group="seen",
+                    mode="literal" if r.get("literal") else "qa",
                     pair="", expected=r["answer"]) for r in train[:10]]
     # These are separate lexical/collateral diagnostics, never used in fitting.
     extras = [("The library advertised a neighborhood cooking class for beginners. The announcement was",
@@ -185,11 +205,12 @@ def run(args):
         restore(initial)
         if witness() != base:
             raise ValueError("zero-step mismatch")
-        optimizer = torch.optim.AdamW(params.values(), lr=LR, weight_decay=0., foreach=False)
+        optimizer = torch.optim.AdamW(params.values(), lr=rate(1, args.specific), weight_decay=0., foreach=False)
         curve = []
         for step, b in enumerate(batches, 1):
             if step % 8 == 1:
                 check()
+            optimizer.param_groups[0]["lr"] = rate(step, args.specific)
             optimizer.zero_grad(set_to_none=True)
             rows = [(encoded[i][0], encoded[j][1]) for i,j in zip(b["worked"], b[arm])]
             batch = mask_batch(rows, eos)
@@ -203,7 +224,7 @@ def run(args):
             optimizer.step()
             if not all(torch.isfinite(p).all() for p in params.values()):
                 raise ValueError("nonfinite update")
-            record = dict(step=step, targets=n, loss=loss.item(), mean_ce=plain.item(),
+            record = dict(step=step, lr=rate(step, args.specific), targets=n, loss=loss.item(), mean_ce=plain.item(),
                           gradient_norm=norm.item())
             if step in (1, 8, 16, 32, 48, 64):
                 record["trace"] = {r["id"]: generate(model, tokenizer, r["prompt_ids"])
@@ -240,6 +261,7 @@ def run(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--specific", action="store_true", help="use BME-specific worked examples")
     parser.add_argument("--seed", type=int, choices=SEEDS, required=True)
     parser.add_argument("--cache-dir", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
