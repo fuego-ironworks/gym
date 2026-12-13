@@ -50,18 +50,18 @@ jobs:
           python -m pip install --no-cache-dir 'transformers==4.44.2' 'huggingface_hub==0.24.7' 'tokenizers==0.19.1' 'accelerate==0.34.2' 'safetensors==0.5.3'
       - name: Verify scoring, asset checks and the tiny-layer optimizer fixture
         run: python -m unittest discover -s tests -p 'test_bme_*.py' -v
-      - name: Compare paired and shuffled instruction training
+      - name: Replay worked training and continue with offer contrasts
         timeout-minutes: 20
         env:
           GYM_RUNNER_ENVIRONMENT: ${{ runner.environment }}
         run: |
-          python llm/models/run_bme_transfer.py --specific --seed "$BME_SEED" \
+          python llm/models/run_bme_transfer.py --specific --continue-pairs --seed "$BME_SEED" \
             --cache-dir "$RUNNER_TEMP/model-cache" --output-dir "$RUNNER_TEMP/bme-worked"
       - name: Keep raw replies, likelihoods and partial failures
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: bme-worked-${{ matrix.seed }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: bme-continued-${{ matrix.seed }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/bme-worked
           if-no-files-found: error
           retention-days: 30

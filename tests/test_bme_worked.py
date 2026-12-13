@@ -1,5 +1,6 @@
 """Verify source seal and that the control preserves each prompt format's budget."""
 from collections import Counter
+from importlib.util import find_spec
 from pathlib import Path
 import sys
 import unittest
@@ -33,3 +34,21 @@ class WorkedTest(unittest.TestCase):
         self.assertAlmostEqual(run.rate(64, True), .00008)
         for t in range(4, 64):
             self.assertGreater(run.rate(t, True), run.rate(t+1, True))
+
+    @unittest.skipUnless(find_spec("torch"), "hosted runtime")
+    def test_contrast_direction_and_order(self):
+        import math
+        import torch
+        labels = torch.tensor([1, 0]*4)
+        zeros = torch.zeros(8, 3, requires_grad=True)
+        loss = run.contrast_loss(zeros, labels)
+        self.assertAlmostEqual(loss.item(), (2*math.log1p(math.e)+math.log1p(math.exp(3)))/3, places=6)
+        loss.backward()
+        self.assertTrue((zeros.grad[::2, 1] < 0).all())
+        self.assertTrue((zeros.grad[1::2, 1] > 0).all())
+        self.assertTrue((zeros.grad[:, 2] == 0).all())
+        good = torch.nn.functional.one_hot(labels, 3).float()*3
+        self.assertLess(run.contrast_loss(good, labels), loss)
+        self.assertGreater(run.contrast_loss(-good, labels), loss)
+        with self.assertRaises(ValueError):
+            run.contrast_loss(zeros, labels.sort().values)

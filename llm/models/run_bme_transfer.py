@@ -56,7 +56,22 @@ def mask_batch(rows, eos):
     return x, labels, weights
 
 
-def response_loss(model, batch):
+def contrast_loss(first_logits, first_targets):
+    """Require opposite first-word preferences in the four matched employment pairs."""
+    import torch
+    import torch.nn.functional as F
+    if first_targets.numel() < 8 or first_targets[0] == first_targets[1] or not torch.equal(
+            first_targets[:8], first_targets[:2].repeat(4)):
+        raise ValueError("invalid positive/negative offer order")
+    z = first_logits[:8, first_targets[:2]]
+    preference = z[:, 0] - z[:, 1]
+    # Joint term cancels a prompt-independent preference. Pointwise terms anchor zero.
+    pos, neg = preference[::2], preference[1::2]
+    return (F.softplus(1.-pos).mean()+F.softplus(1.+neg).mean()
+            +F.softplus(3.-(pos-neg)).mean()) / 3
+
+
+def response_loss(model, batch, contrast=False):
     import torch
     import torch.nn.functional as F
     ids, targets, weights = map(torch.tensor, batch)
@@ -65,7 +80,12 @@ def response_loss(model, batch):
     valid = targets != -100
     logits = model.embed_out(hidden[valid])
     ce = F.cross_entropy(logits, targets[valid], reduction="none")
-    return (ce*weights[valid]).sum()/weights.sum(), ce.mean(), valid.sum().item()
+    weighted = (ce*weights[valid]).sum()/weights.sum()
+    if contrast:
+        starts = weights[valid] == FIRST
+        margin_loss = contrast_loss(logits[starts], targets[valid][starts])
+        weighted = weighted + 0.12*margin_loss
+    return weighted, ce.mean(), valid.sum().item()
 
 
 def run(args):
@@ -91,6 +111,8 @@ def run(args):
             raise RuntimeError("time, disk or memory guard")
         return budget
 
+    if args.continue_pairs and not args.specific:
+        raise ValueError("pair continuation requires the BME-specific curriculum")
     if args.specific:
         import bme_worked
         make_plan, verify, lock = bme_worked.plan, bme_worked.fingerprint, SPECIFIC_LOCK
@@ -113,6 +135,9 @@ def run(args):
                   training=dict(steps_per_arm=64, batch_size=16 if args.specific else 10,
                                 lr="warmup-cosine" if args.specific else LR, first_weight=FIRST,
                                 optimizer="AdamW", weight_decay=0., max_grad_norm=1.))
+    if args.continue_pairs:
+        recipe["continuation"] = dict(start="worked", updates_per_fork=32, lr=.00035,
+                                      paired_weight=.12, optimizer_restart=True, repeat_first_half=True)
     atomic_json(out/"recipe.json", recipe)
     path = acquire_cpu_model(MODEL, cache_dir=args.cache_dir)
     recipe["assets"] = verify_cpu_model(MODEL, path)
@@ -200,21 +225,29 @@ def run(args):
 
     base = witness()
     observe("untouched")
-    counts = []
-    for arm in ARMS:
-        restore(initial)
-        if witness() != base:
+    counts = {}
+    for arm in (("worked", "ordinary", "paired") if args.continue_pairs else ARMS):
+        continuation = arm in ("ordinary", "paired")
+        answer_arm = "worked" if continuation else arm
+        if continuation:
+            restore(load_file(str(out/"worked.safetensors")))
+            if witness() != fork_witness:
+                raise ValueError("continuation did not start from the same worked model")
+        else:
+            restore(initial)
+        if not continuation and witness() != base:
             raise ValueError("zero-step mismatch")
         optimizer = torch.optim.AdamW(params.values(), lr=rate(1, args.specific), weight_decay=0., foreach=False)
         curve = []
-        for step, b in enumerate(batches, 1):
+        for step, b in enumerate(batches[:32] if continuation else batches, 1):
             if step % 8 == 1:
                 check()
-            optimizer.param_groups[0]["lr"] = rate(step, args.specific)
+            lr = .00035 if continuation else rate(step, args.specific)
+            optimizer.param_groups[0]["lr"] = lr
             optimizer.zero_grad(set_to_none=True)
-            rows = [(encoded[i][0], encoded[j][1]) for i,j in zip(b["worked"], b[arm])]
+            rows = [(encoded[i][0], encoded[j][1]) for i,j in zip(b["worked"], b[answer_arm])]
             batch = mask_batch(rows, eos)
-            loss, plain, n = response_loss(model, batch)
+            loss, plain, n = response_loss(model, batch, contrast=arm == "paired")
             if not math.isfinite(loss.item()):
                 raise ValueError("nonfinite loss")
             loss.backward()
@@ -224,7 +257,7 @@ def run(args):
             optimizer.step()
             if not all(torch.isfinite(p).all() for p in params.values()):
                 raise ValueError("nonfinite update")
-            record = dict(step=step, lr=rate(step, args.specific), targets=n, loss=loss.item(), mean_ce=plain.item(),
+            record = dict(step=step, lr=lr, targets=n, loss=loss.item(), mean_ce=plain.item(),
                           gradient_norm=norm.item())
             if step in (1, 8, 16, 32, 48, 64):
                 record["trace"] = {r["id"]: generate(model, tokenizer, r["prompt_ids"])
@@ -233,11 +266,13 @@ def run(args):
                 print(arm, step, loss.item(), n, check(), flush=True)
             curve.append(record)
             atomic_json(out/(arm+"-steps.json"), curve)
-        counts.append([r["targets"] for r in curve])
+        counts[arm] = [r["targets"] for r in curve]
         delta = {k:(p.detach()-initial[k]).norm().item() for k,p in params.items()}
         if not all(math.isfinite(d) for d in delta.values()) or not any(delta.values()):
             raise ValueError("no valid change")
         before = witness()
+        if arm == "worked":
+            fork_witness = before
         state_path = out/(arm+".safetensors")
         save_file({k:p.detach().contiguous() for k,p in params.items()}, str(state_path))
         restore(initial)
@@ -249,10 +284,15 @@ def run(args):
                     trained=named_hashes_digest({k:tensor_digest(t) for k,t in state.items()})))
         observe(arm)
     restore(initial)
-    if witness() != base or len(counts[0]) != 64 or counts[0] != counts[1]:
+    if (witness() != base or sum(map(len, counts.values())) != 128
+            or any(v != counts["worked"][:len(v)] for v in counts.values())):
         raise ValueError("restoration or matched budget failure")
-    atomic_json(out/"budget.json", dict(resources=check(), targets_per_arm=sum(counts[0]),
-                                        steps_per_arm=len(counts[0]), initial_restored=True))
+    if args.continue_pairs:
+        budgets = dict(targets={k:sum(v) for k,v in counts.items()},
+                       updates={k:len(v) for k,v in counts.items()})
+    else:
+        budgets = dict(targets_per_arm=sum(counts["worked"]), steps_per_arm=len(counts["worked"]))
+    atomic_json(out/"budget.json", dict(resources=check(), initial_restored=True, **budgets))
     write_artifact_index(out)
     verify_artifact_index(out)
     atomic_json(out/"COMPLETE.json", dict(seed=args.seed, arms=list(decisions),
@@ -261,6 +301,8 @@ def run(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--continue-pairs", action="store_true",
+                        help="compare ordinary and paired updates from the same worked fit")
     parser.add_argument("--specific", action="store_true", help="use BME-specific worked examples")
     parser.add_argument("--seed", type=int, choices=SEEDS, required=True)
     parser.add_argument("--cache-dir", type=Path, required=True)
