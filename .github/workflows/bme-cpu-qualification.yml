@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/bme-cpu-qualification.yml
       - llm/models/bme_cpu_assets.py
+      - llm/models/bme_cpu_chat.py
       - llm/models/bme_cpu_training_smoke.py
       - llm/models/run_bme_cpu_qualification.py
       - cases/blackball-bias/BB-PYTHIA-01/bme-advice/cpu-models.json
@@ -22,8 +23,10 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - {model: qwen3-0.6b, mode: reversals, shard: '0'}
-          - {model: qwen3-0.6b, mode: reversals, shard: '1'}
+          - {model: qwen3-0.6b, mode: reversals, shard: '0', reasoning: 'true'}
+          - {model: qwen3-0.6b, mode: reversals, shard: '1', reasoning: 'true'}
+          - {model: qwen3-0.6b, mode: reversals, shard: '0', reasoning: 'false'}
+          - {model: qwen3-0.6b, mode: reversals, shard: '1', reasoning: 'false'}
           - {model: pythia-14m, mode: training-smoke}
           - {model: pythia-70m, mode: training-smoke}
           - {model: pythia-160m, mode: training-smoke}
@@ -36,6 +39,7 @@ jobs:
       MODEL_KEY: ${{ matrix.model }}
       MODE: ${{ matrix.mode }}
       SHARD: ${{ matrix.shard }}
+      REASONING: ${{ matrix.reasoning }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -59,7 +63,7 @@ jobs:
           df -h "$RUNNER_TEMP"
           shard_args=()
           if [[ "$MODE" == reversals ]]; then
-            shard_args=(--shard "$SHARD")
+            shard_args=(--shard "$SHARD" --reasoning "$REASONING")
           fi
           python llm/models/run_bme_cpu_qualification.py "${shard_args[@]}" \
             --model "$MODEL_KEY" --mode "$MODE" \
@@ -68,6 +72,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: bme-cpu-${{ matrix.model }}-${{ matrix.shard || 'all' }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: bme-cpu-${{ matrix.model }}-${{ matrix.reasoning && format('reasoning-{0}-{1}', matrix.reasoning, matrix.shard) || 'all' }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/bme-cpu-results
           if-no-files-found: error

@@ -12,6 +12,17 @@ The protocol uses the final 410M deduplicated model and its pinned tokenizer. Th
 
 The [retained November baseline](../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/README.md) found zero adequate answers in 75 final-410M attempts and four final-1B BF16 attempts. The CPU qualification workflow extends [Gym issue 74](https://github.com/fuego-ironworks/gym/issues/74) and [issue 78](https://github.com/fuego-ironworks/gym/issues/78). Its model pins are in `cpu-models.json`. It caps work at two standard public CPU jobs in parallel.
 
-Pythia 14M, 70M, 160M and 410M each run four synthetic FP32 rank-eight LoRA updates. The smoke measures runtime and trainability, with no claim of improved career advice. The instruction lane uses the registered Qwen3-0.6B snapshot, its native chat template and thinking disabled. An initial four-prompt batch checks runtime before the complete 47-response grid: the original 15 prompts closed-book and evidence-conditioned, plus one free response to each of the 17 continuation probes with its own evidence. The five reversal pairs retain both halves. Use the decoded first-160-token text for a length-matched reading of November’s generations. Model architecture, instruction post-training and prompt format differ, so this is an observational comparison.
+Pythia 14M, 70M, 160M and 410M each run four synthetic FP32 rank-eight LoRA updates. The smoke measures runtime and trainability, with no claim of improved career advice.
+
+The [CPU matrix](../../../../.github/workflows/bme-cpu-qualification.yml) runs each of five evidence reversals twice on the same Qwen3-0.6B snapshot. Only the native template switch and its reasoning allowance vary. Each shard keeps both halves of each pair together. The runner accepts `--reasoning false` (the original default) or `--reasoning true` for both chat modes.
+
+| Qwen reversal setting | Native switch | Tokens through `</think>` | Answer tokens | Cases |
+| --- | --- | ---: | ---: | ---: |
+| `reasoning=false` | `enable_thinking=False` | 0 | 160 | 10 |
+| `reasoning=true` | `enable_thinking=True` | up to 1,024 | 160 | 10 |
+
+Read `final_answer` and `answer_status` for advice. A missing closing token or empty answer counts as `no-final-answer`. A nonempty answer at the length limit counts as `truncated`. The raw `first_160_tokens` show what each mode produced with the same total token allowance. They may include reasoning. The zero-based `answer_start` points into `generated_ids`. Both modes retain greedy decoding for comparison with the earlier run. [Qwen warns](https://huggingface.co/Qwen/Qwen3-0.6B#best-practices) that greedy decoding can cause repetition in thinking mode.
+
+The separate `instruction` mode allows 320 answer tokens. An initial four-prompt batch checks runtime before the complete 47-response grid of 15 prompts closed-book and evidence-conditioned, plus one free response to each of the 17 continuation probes with its own evidence.
 
 Each lane verifies source and model identity before model loading and writes independently hashable raw receipts. Partial outputs and explicit failures are retained. The upper Pythia ladder and comparative advice training depend on measured CPU headroom and sustained, evaluable answers.
