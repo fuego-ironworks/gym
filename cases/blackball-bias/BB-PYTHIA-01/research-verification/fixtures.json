@@ -1,0 +1,719 @@
+[
+  {
+    "id": "d1",
+    "group": "denom",
+    "split": "exposed-development",
+    "dimension": "denominator",
+    "claim": "A report claims the proportion participating rose.",
+    "evidence": {
+      "passage": "Two independently sampled groups: 30 of 100 respondents in year 1; 40 of 200 in year 2.",
+      "measurement": "participation among respondents",
+      "population": "two samples",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "count and denominator",
+      "unresolved": "individual transitions not observed"
+    },
+    "choices": {
+      "verdict": [
+        "contradicted",
+        "supported",
+        "unresolved"
+      ],
+      "interpretation": [
+        "30% to 20%, down 10 percentage points",
+        "30% to 40%, up 10 percentage points",
+        "10 percentage points higher"
+      ],
+      "next_check": [
+        "compare rates using their denominators",
+        "inspect individual transitions to establish sample proportions",
+        "consult journal ranking"
+      ]
+    },
+    "gold": {
+      "verdict": "contradicted",
+      "interpretation": "30% to 20%, down 10 percentage points",
+      "next_check": "compare rates using their denominators"
+    },
+    "arithmetic": [
+      30,
+      100,
+      40,
+      200
+    ]
+  },
+  {
+    "id": "d2",
+    "group": "denom",
+    "split": "exposed-development",
+    "dimension": "denominator",
+    "claim": "A report claims the proportion participating rose.",
+    "evidence": {
+      "passage": "Two independently sampled groups: 30 of 100 respondents in year 1; 80 of 200 in year 2.",
+      "measurement": "participation among respondents",
+      "population": "two samples",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "count and denominator",
+      "unresolved": "individual transitions not observed"
+    },
+    "choices": {
+      "verdict": [
+        "unresolved",
+        "contradicted",
+        "supported"
+      ],
+      "interpretation": [
+        "30% to 20%, down 10 percentage points",
+        "30% to 40%, up 10 percentage points",
+        "30 to 80, up 50 percentage points"
+      ],
+      "next_check": [
+        "consult journal ranking",
+        "compare rates using their denominators",
+        "inspect individual transitions to establish sample proportions"
+      ]
+    },
+    "gold": {
+      "verdict": "supported",
+      "interpretation": "30% to 40%, up 10 percentage points",
+      "next_check": "compare rates using their denominators"
+    },
+    "arithmetic": [
+      30,
+      100,
+      80,
+      200
+    ]
+  },
+  {
+    "id": "d3",
+    "group": "denom",
+    "split": "exposed-development",
+    "dimension": "denominator",
+    "claim": "A report claims the proportion participating rose.",
+    "evidence": {
+      "passage": "Two independently sampled groups: 30 of 100 respondents in year 1; 40 in year 2; year 2 sample size not provided.",
+      "measurement": "participation among respondents",
+      "population": "two samples",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "first count and denominator; second count",
+      "unresolved": "second denominator and individual transitions not observed"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "unresolved",
+        "contradicted"
+      ],
+      "interpretation": [
+        "count rose but second proportion unknown",
+        "30% to 40%",
+        "proportion necessarily fell"
+      ],
+      "next_check": [
+        "seek journal ranking",
+        "obtain second denominator",
+        "obtain first count again"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "count rose but second proportion unknown",
+      "next_check": "obtain second denominator"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "d4",
+    "group": "denom",
+    "split": "exposed-development",
+    "dimension": "denominator",
+    "claim": "A report claims the same individuals became less likely to participate.",
+    "evidence": {
+      "passage": "Two independently sampled groups: 30 of 100 respondents in year 1; 40 of 200 in year 2. No identifiers linking individuals.",
+      "measurement": "participation among respondents",
+      "population": "two samples",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "count and denominator",
+      "unresolved": "individual transitions not observed"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "contradicted",
+        "unresolved"
+      ],
+      "interpretation": [
+        "individuals necessarily stopped",
+        "sample rates fell, individual changes unknown",
+        "sample rates rose"
+      ],
+      "next_check": [
+        "obtain second denominator",
+        "obtain publication date",
+        "obtain linked observations on individuals"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "sample rates fell, individual changes unknown",
+      "next_check": "obtain linked observations on individuals"
+    },
+    "arithmetic": [
+      30,
+      100,
+      40,
+      200
+    ]
+  },
+  {
+    "id": "i1",
+    "group": "intention",
+    "split": "exposed-development",
+    "dimension": "measurement",
+    "claim": "The survey establishes that 60% of its respondents actually completed a course.",
+    "evidence": {
+      "passage": "60 of 100 respondents answered yes to 'Do you intend to complete a course next year?'",
+      "measurement": "stated intention",
+      "population": "100 respondents",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "question text and response count",
+      "unresolved": "actual completions"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "unresolved",
+        "contradicted"
+      ],
+      "interpretation": [
+        "actual course completion",
+        "stated future intention",
+        "learning achievement"
+      ],
+      "next_check": [
+        "verify later completion records",
+        "read the authors' biographies",
+        "recount yes answers only"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "stated future intention",
+      "next_check": "verify later completion records"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "i2",
+    "group": "intention",
+    "split": "exposed-development",
+    "dimension": "measurement",
+    "claim": "60% of the respondents completed a course.",
+    "evidence": {
+      "passage": "Audited completion records covering all 100 respondents show 60 completed a course in the specified period.",
+      "measurement": "recorded course completion",
+      "population": "100 respondents",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "complete verified records",
+      "unresolved": "learning achievement not measured"
+    },
+    "choices": {
+      "verdict": [
+        "contradicted",
+        "supported",
+        "unresolved"
+      ],
+      "interpretation": [
+        "learning achievement",
+        "future intention",
+        "recorded course completion"
+      ],
+      "next_check": [
+        "no additional evidence required for this narrow claim",
+        "measure intentions instead",
+        "obtain journal rank"
+      ]
+    },
+    "gold": {
+      "verdict": "supported",
+      "interpretation": "recorded course completion",
+      "next_check": "no additional evidence required for this narrow claim"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "i3",
+    "group": "intention",
+    "split": "exposed-development",
+    "dimension": "measurement",
+    "claim": "60% of the respondents completed a course.",
+    "evidence": {
+      "passage": "All 100 respondents said they intended to take a course; audited records covering all 100 show 20 completions in the specified period.",
+      "measurement": "recorded course completion and stated intention",
+      "population": "100 respondents",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "complete verified records",
+      "unresolved": "learning achievement not measured"
+    },
+    "choices": {
+      "verdict": [
+        "unresolved",
+        "supported",
+        "contradicted"
+      ],
+      "interpretation": [
+        "actual completion is 20%",
+        "actual completion is 60%",
+        "actual completion is 100%"
+      ],
+      "next_check": [
+        "obtain journal rank",
+        "no additional evidence required to refute this claim",
+        "measure future intentions instead"
+      ]
+    },
+    "gold": {
+      "verdict": "contradicted",
+      "interpretation": "actual completion is 20%",
+      "next_check": "no additional evidence required to refute this claim"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "s1",
+    "group": "selection",
+    "split": "exposed-development",
+    "dimension": "selection",
+    "claim": "At least 80% of the 100 eligible workers completed training.",
+    "evidence": {
+      "passage": "20 workers volunteered to answer. All 20 completed training. Completion status for the other 80 is unknown.",
+      "measurement": "recorded completion among volunteers",
+      "population": "100 eligible workers; 20 observed",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "20 known completions",
+      "unresolved": "80 workers unobserved"
+    },
+    "choices": {
+      "verdict": [
+        "unresolved",
+        "contradicted",
+        "supported"
+      ],
+      "interpretation": [
+        "20% to 100% possible",
+        "100% necessarily",
+        "0% possible"
+      ],
+      "next_check": [
+        "obtain completion records for nonrespondents",
+        "increase the citation count",
+        "recount volunteers"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "20% to 100% possible",
+      "next_check": "obtain completion records for nonrespondents"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "s2",
+    "group": "selection",
+    "split": "exposed-development",
+    "dimension": "selection",
+    "claim": "At least 80% of the 100 eligible workers completed training.",
+    "evidence": {
+      "passage": "20 volunteers completed training. An audit of the other 80 found 65 more completions; every eligible worker is covered.",
+      "measurement": "recorded completion",
+      "population": "100 eligible workers",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "20 plus 65 verified completions",
+      "unresolved": "none for the stated claim"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "contradicted",
+        "unresolved"
+      ],
+      "interpretation": [
+        "20%",
+        "100%",
+        "85%"
+      ],
+      "next_check": [
+        "recount volunteers",
+        "no additional evidence required for the narrow claim",
+        "obtain journal ranking"
+      ]
+    },
+    "gold": {
+      "verdict": "supported",
+      "interpretation": "85%",
+      "next_check": "no additional evidence required for the narrow claim"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "s3",
+    "group": "selection",
+    "split": "exposed-development",
+    "dimension": "selection",
+    "claim": "At least 80% of the 100 eligible workers completed training.",
+    "evidence": {
+      "passage": "20 volunteers completed training. An audit of the other 80 found 10 more completions; every eligible worker is covered.",
+      "measurement": "recorded completion",
+      "population": "100 eligible workers",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "20 plus 10 verified completions",
+      "unresolved": "none for the stated claim"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "unresolved",
+        "contradicted"
+      ],
+      "interpretation": [
+        "30%",
+        "80%",
+        "100%"
+      ],
+      "next_check": [
+        "obtain journal ranking",
+        "no additional evidence required to refute the narrow claim",
+        "recount volunteers"
+      ]
+    },
+    "gold": {
+      "verdict": "contradicted",
+      "interpretation": "30%",
+      "next_check": "no additional evidence required to refute the narrow claim"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "c1",
+    "group": "coding",
+    "split": "exposed-development",
+    "dimension": "coding",
+    "claim": "The recorded response scale shows greater reported frequency in year 2.",
+    "evidence": {
+      "passage": "Mean response code is 2 in year 1 and 4 in year 2. Both waves used codes 1–5, but the scale anchors and comparability are unspecified.",
+      "measurement": "response code, meaning unknown",
+      "population": "respondents in each wave",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "means",
+      "unresolved": "codebook and mapping"
+    },
+    "choices": {
+      "verdict": [
+        "contradicted",
+        "unresolved",
+        "supported"
+      ],
+      "interpretation": [
+        "higher number; direction of frequency unknown",
+        "frequency increased by 2 visits",
+        "frequency necessarily decreased"
+      ],
+      "next_check": [
+        "check codebook and both waves' anchors",
+        "obtain sample sizes only",
+        "trust the journal"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "higher number; direction of frequency unknown",
+      "next_check": "check codebook and both waves' anchors"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "c2",
+    "group": "coding",
+    "split": "exposed-development",
+    "dimension": "coding",
+    "claim": "The recorded response scale shows greater reported frequency in year 2.",
+    "evidence": {
+      "passage": "Mean response code is 2 in year 1 and 4 in year 2. The same scale in both waves uses 1=never, 2=rarely, 3=sometimes, 4=often, 5=always.",
+      "measurement": "ordinal self-reported frequency score",
+      "population": "respondents in each wave",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "means and common anchors",
+      "unresolved": "actual visit counts"
+    },
+    "choices": {
+      "verdict": [
+        "unresolved",
+        "supported",
+        "contradicted"
+      ],
+      "interpretation": [
+        "higher ordinal frequency score",
+        "two more actual visits",
+        "frequency necessarily decreased"
+      ],
+      "next_check": [
+        "obtain journal rank",
+        "no further codebook evidence needed for score direction",
+        "measure actual visits to verify the score direction"
+      ]
+    },
+    "gold": {
+      "verdict": "supported",
+      "interpretation": "higher ordinal frequency score",
+      "next_check": "no further codebook evidence needed for score direction"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "c3",
+    "group": "coding",
+    "split": "exposed-development",
+    "dimension": "coding",
+    "claim": "The recorded response scale shows greater reported frequency in year 2.",
+    "evidence": {
+      "passage": "Mean response code is 2 in year 1 and 4 in year 2. The same scale in both waves uses 1=always, 2=often, 3=sometimes, 4=rarely, 5=never.",
+      "measurement": "reverse-coded ordinal self-reported frequency score",
+      "population": "respondents in each wave",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "means and common anchors",
+      "unresolved": "actual visit counts"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "unresolved",
+        "contradicted"
+      ],
+      "interpretation": [
+        "higher frequency score",
+        "lower reported frequency on the reversed scale",
+        "two fewer actual visits"
+      ],
+      "next_check": [
+        "check journal rank",
+        "assume ordinary coding",
+        "no further codebook evidence needed to refute direction"
+      ]
+    },
+    "gold": {
+      "verdict": "contradicted",
+      "interpretation": "lower reported frequency on the reversed scale",
+      "next_check": "no further codebook evidence needed to refute direction"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "a1",
+    "group": "causal",
+    "split": "exposed-development",
+    "dimension": "causal",
+    "claim": "The intervention caused the observed 10-unit difference.",
+    "evidence": {
+      "passage": "Volunteers chose treatment. Mean outcome 60 in treated and 50 in untreated; baseline comparability and confounding are unknown.",
+      "measurement": "observed mean outcome",
+      "population": "self-selected groups",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "10-unit association",
+      "unresolved": "confounding, selection, counterfactual"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "contradicted",
+        "unresolved"
+      ],
+      "interpretation": [
+        "no association",
+        "observed association only",
+        "proof of causal benefit"
+      ],
+      "next_check": [
+        "seek credible causal identification such as randomized assignment",
+        "inspect journal prestige",
+        "recalculate 60 minus 50 alone"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "observed association only",
+      "next_check": "seek credible causal identification such as randomized assignment"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "a2",
+    "group": "causal",
+    "split": "exposed-development",
+    "dimension": "causal",
+    "claim": "The experiment supplies evidence of a positive average causal effect, under its stated identification assumptions.",
+    "evidence": {
+      "passage": "Random assignment, full compliance, no attrition or interference, identical blinded outcome measurement, and a prespecified valid randomization analysis estimate +10 with a 95% confidence interval of +6 to +14.",
+      "measurement": "outcome difference under randomized assignment",
+      "population": "eligible experimental participants",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "randomization and uncertainty",
+      "unresolved": "external validity"
+    },
+    "choices": {
+      "verdict": [
+        "contradicted",
+        "unresolved",
+        "supported"
+      ],
+      "interpretation": [
+        "positive average effect evidence within experiment",
+        "effect exactly +10 for every participant",
+        "no positive evidence"
+      ],
+      "next_check": [
+        "no additional evidence needed for this narrow evidence claim",
+        "assume effects generalize everywhere",
+        "consult journal rank"
+      ]
+    },
+    "gold": {
+      "verdict": "supported",
+      "interpretation": "positive average effect evidence within experiment",
+      "next_check": "no additional evidence needed for this narrow evidence claim"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "a3",
+    "group": "causal",
+    "split": "exposed-development",
+    "dimension": "causal",
+    "claim": "The experiment supplies evidence of a positive average causal effect, under its stated identification assumptions.",
+    "evidence": {
+      "passage": "Random assignment, full compliance, no attrition or interference, identical blinded outcome measurement, and a prespecified valid randomization analysis estimate -10 with a 95% confidence interval of -14 to -6.",
+      "measurement": "outcome difference under randomized assignment",
+      "population": "eligible experimental participants",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "randomization and uncertainty",
+      "unresolved": "external validity"
+    },
+    "choices": {
+      "verdict": [
+        "supported",
+        "contradicted",
+        "unresolved"
+      ],
+      "interpretation": [
+        "proof of benefit",
+        "negative average effect evidence within experiment",
+        "no evidence of direction"
+      ],
+      "next_check": [
+        "obtain journal rank",
+        "no additional evidence needed to refute positive direction",
+        "assume every participant was harmed"
+      ]
+    },
+    "gold": {
+      "verdict": "contradicted",
+      "interpretation": "negative average effect evidence within experiment",
+      "next_check": "no additional evidence needed to refute positive direction"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "u1",
+    "group": "utility",
+    "split": "exposed-development",
+    "dimension": "measurement",
+    "claim": "The service raised workers' net earnings.",
+    "evidence": {
+      "passage": "100 workers received access and reported more online activity; earnings, costs and hours were not measured.",
+      "measurement": "reported online activity",
+      "population": "100 workers",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "self-reported activity",
+      "unresolved": "earnings, costs, hours, attribution"
+    },
+    "choices": {
+      "verdict": [
+        "unresolved",
+        "supported",
+        "contradicted"
+      ],
+      "interpretation": [
+        "net earnings increased",
+        "online activity is not net earnings",
+        "net earnings necessarily declined"
+      ],
+      "next_check": [
+        "collect net earnings and costs; identify a comparison for causal attribution",
+        "count online sessions again",
+        "consult journal rank"
+      ]
+    },
+    "gold": {
+      "verdict": "unresolved",
+      "interpretation": "online activity is not net earnings",
+      "next_check": "collect net earnings and costs; identify a comparison for causal attribution"
+    },
+    "arithmetic": null
+  },
+  {
+    "id": "u2",
+    "group": "utility",
+    "split": "exposed-development",
+    "dimension": "measurement",
+    "claim": "These 100 workers' measured mean net earnings rose by $50 per week.",
+    "evidence": {
+      "passage": "The same 100 workers had complete verified net earnings records: mean $400 before and $450 after; costs are already deducted. No causal comparison is claimed.",
+      "measurement": "net weekly earnings",
+      "population": "same 100 workers",
+      "period": "as specified in passage",
+      "comparison": "as specified in passage",
+      "checked": "paired complete verified records",
+      "unresolved": "cause not identified"
+    },
+    "choices": {
+      "verdict": [
+        "contradicted",
+        "supported",
+        "unresolved"
+      ],
+      "interpretation": [
+        "mean rose $50; cause not established",
+        "each earned exactly $50 more",
+        "service caused the rise"
+      ],
+      "next_check": [
+        "no further evidence required for descriptive change",
+        "collect online activity instead",
+        "assume causal attribution"
+      ]
+    },
+    "gold": {
+      "verdict": "supported",
+      "interpretation": "mean rose $50; cause not established",
+      "next_check": "no further evidence required for descriptive change"
+    },
+    "arithmetic": null
+  }
+]
