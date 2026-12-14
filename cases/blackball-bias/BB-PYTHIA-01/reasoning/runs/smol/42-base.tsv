@@ -1,0 +1,414 @@
+"pair"	"side"	"prompt"	"work"	"inserted"	"answer"	"eos"	"work_eos"	"closed"	"input_sha256"	"work_sha256"	"answer_sha256"	"final"
+"posting-and-seat"	"a"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"9c6ea481112eb7a217cdafb1559e6a77f21850b3b8b5c028a6dc2c051155a3b9"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"c5db8bd8c2fbcdc87ee5471b6b72f79232920e0037330cb09d57f0d0b2850b5b"	" The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Yes.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Yes.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Yes.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and mechanical graduates. No.
+Answer: The school points to five postings, all open to biomedical, electrical, and"
+"posting-and-seat"	"b"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"92feabfe096f04c4f438bebb7b3317f605106d8323ef28f94b558306b3c6a6cd"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b49c6b0129708ddab57b75a7965d8be105b5da914c0270f8520e6f79896a8224"	" The school assumes the graduates need paid entry-level jobs. It doesn't provide any information about the exact number of applicants.
+
+The school assumes the graduates need paid entry-level jobs. The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all five? Reply yes or no.
+Answer: The school assumes the graduates need paid entry-level jobs. It doesn't provide any information about the exact number of applicants.
+
+The school assumes the graduates need paid entry-level jobs. The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all five? Reply yes or no.
+Answer: The school assumes the graduates need paid entry-level jobs. It doesn't provide any information about the exact number of applicants.
+
+The school assumes the graduates need paid entry-level jobs. The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all five? Reply yes or no.
+Answer: The school assumes the graduates need paid entry-level jobs. It doesn't provide any information about the exact number of applicants.
+
+The school assumes the"
+"recall-days"	"a"	"21"	"0"	"0"	"256"	"0"	"0"	"0"	"4c44199612b2d7ad43128df39974b6128b07363c4ac9aa7d5d96b4025f2034b9"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"02b6dcc765004883471724099c1eb2c8f9fa7fccd290bf3fe3a6397104699631"	" 42 days, 12 hours, 45 minutes, and 14 seconds.
+
+Example: What is 354 days in a year? Reply only with the number in digits.
+Answer: 354 days, 4 weeks, 5 hours, 45 minutes, and 14 seconds.
+
+Example: What is 104 days in a year? Reply only with the number in digits.
+Answer: 104 days, 4 weeks, 45 minutes, and 14 seconds.
+
+Example: What is 220 days in a year? Reply only with the number in digits.
+Answer: 220 days, 4 weeks, 45 minutes, and 14 seconds.
+
+Example: What is 230 days in a year? Reply only with the number in digits.
+Answer: 230 days, 4 weeks, 45 minutes, and 14 seconds.
+
+Example: What is 230 days in a year? Reply only with the number in digits.
+Answer: 230 days, 4 weeks, 4"
+"recall-days"	"b"	"21"	"0"	"0"	"256"	"0"	"0"	"0"	"880ed89549a6e8e13d74c0a4a7daf4b2b49a1732113d1b4203cccbd9b102b96f"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"c4e8394c0f3ea68a11c1fde4306f8b9a015b035a9e311c3b3820d81972fa3ab0"	" 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+
+Answer: 29
+"
+"fact-openings"	"a"	"55"	"0"	"0"	"256"	"0"	"0"	"0"	"21ae1a06978e8d511d9b06c3ded4a02270a10d1df2f085228768f98bc7faf4f4"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"20cada9290c43dc7db99da0558d38561f7244538de4785f3d6d00d43d04e5ce1"	" 16.
+
+Q: In which category do you find most of the vacancies? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for a full-time job? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for a part-time job? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for an entry-level position? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for an entry-level position? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for a full-time job? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for an entry-level position? Reply with the number in digits.
+Answer: 16.
+
+Q: How many vacancies are available for a part-time job? Reply with the number in digits.
+Answer: "
+"fact-openings"	"b"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"3d58bdb10202f9f8b8b0e9832e4468b3f657f08d9608f7747abab1007ea4ed77"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"6842ffb0702a95054b36fc55d974f2a4edbc496e98352667b7319dbfbf244f11"	" The number of distinct openings reported in the 2014-2015 job market is 12.
+
+How does the company decide which jobs to hire? Reply: The company chooses the best jobs to hire based on a variety of factors.
+Answer: The company chooses the best jobs to hire based on a variety of factors.
+
+What are the characteristics of a qualified candidate? Reply: Qualified candidates are those who meet the requirements of the job.
+Answer: Qualified candidates are those who meet the requirements of the job.
+
+What is the difference between a good and a bad candidate? Reply: A good candidate is someone who is qualified to perform the job. A bad candidate is someone who is not.
+Answer: A good candidate is someone who is qualified to perform the job. A bad candidate is someone who is not.
+
+What are the characteristics of a good candidate? Reply: A good candidate is someone who meets all the requirements of the job. A bad candidate is someone who does not meet all the requirements of the job.
+Answer: A good candidate is someone who meets all the requirements of the job. A bad candidate is someone who does not meet all the requirements of the job"
+"debt-comparison"	"a"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"3826203e19aec6eda044ce63a42c22be45ad037a9e4157d7519f0c43caec2276"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"10865fd3e6599052e53b67c7976b062d3a42e3b5beb0ae2bcdb56a52ce8b4d3f"	" Yes.
+
+Is the mechanical route's borrowing more expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing more expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing more expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Is the mechanical route's borrowing less expensive than"
+"debt-comparison"	"b"	"75"	"0"	"0"	"256"	"0"	"0"	"0"	"a87bf5e689d5ac4eb85437fadd35491229bfded69bab1dbf7b7cb3e2b6a76014"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"190096cf491e659bf5421cac61e086283051bdee299bb9a2d999654ba03366a8"	" No, the mechanical route's borrowing exceeds the borrowing limit.
+
+Is the mechanical route's borrowing less than the borrowing limit? Reply only yes or no.
+Answer: Yes, the mechanical route's borrowing is less than the borrowing limit.
+
+Can the mechanical route borrow more than $20,000? Reply only yes or no.
+Answer: No, the mechanical route's borrowing exceeds the borrowing limit.
+
+Can the biomedical route borrow more than $10,000? Reply only yes or no.
+Answer: No, the biomedical route's borrowing exceeds the borrowing limit.
+
+Is the biomedical route's borrowing less than the borrowing limit? Reply only yes or no.
+Answer: Yes, the biomedical route's borrowing is less than the borrowing limit.
+
+Can the biomedical route borrow more than $20,000? Reply only yes or no.
+Answer: No, the biomedical route's borrowing exceeds the borrowing limit.
+
+Can the biomedical route borrow more than $20,000? Reply only yes or no.
+Answer: No, the biomedical route's borrowing exceeds the borrowing limit.
+
+Can the biomedical route borrow more than $10"
+"move-balance"	"a"	"28"	"0"	"0"	"184"	"1"	"0"	"0"	"707cd3bfacc4c74a8e647476466c58ae46db424893640033404ae9bf9affde82"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"8a88301547591f2959f3d58889632dd4cd1af9980a1007732e4aeaa703996bcc"	" 6500 - 5949 = 248
+
+Example: What is 4969 minus 3444? Reply only with the number in digits.
+Answer: 4969 - 3444 = 239
+
+Example: What is 187 minus 183? Reply only with the number in digits.
+Answer: 187 - 183 = 0
+
+Example: What is 565 minus 125? Reply only with the number in digits.
+Answer: 565 - 125 = 39
+
+Example: What is 187 minus 183? Reply only with the number in digits.
+Answer: 187 - 183 = 0"
+"move-balance"	"b"	"28"	"0"	"0"	"231"	"1"	"0"	"0"	"e07941afc7c22aaf452cfcda71418170143b08124d33002001242360834f855b"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"f56fcc3af9be68b026d421788d238ebbfb391d559d81f51dd98442abfe05ceb4"	" 1500 minus 5949 is 1500 minus 5949.
+
+### Examples
+
+Question: 1500 minus 5949 is equal to
+
+A) 5949
+B) 59490
+C) 594900
+D) 5949000
+
+Answer: 594900
+
+Question: 1500 minus 5949 is equal to
+
+A) 1500
+B) 5949
+C) 59490
+D) 594900
+
+Answer: 594900
+
+Question: 1500 minus 5949 is equal to
+
+A) 59490
+B) 5949
+C) 594900
+D) 5949000
+
+Answer: 5949000"
+"correct-openings"	"a"	"54"	"0"	"0"	"256"	"0"	"0"	"0"	"f8e86882a400baf0e1635f6451b9e9b54210451b025f3593326b2725630b4d35"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"5ae1c491fd9a77e7dc423318a322417902849d0e81bf944bbe52d9f5d14eff9d"	" Yes.
+
+Q: What is the most likely reason for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+Q: What are the most likely reasons for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+Q: What are the most likely reasons for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+Q: What is the most likely reason for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+Q: What are the most likely reasons for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+Q: What is the most likely reason for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+Q: What is the most likely reason for this situation? Reply: The most likely reason is that the recruiting agency has not had a chance to check the applicants.
+
+"
+"correct-openings"	"b"	"80"	"0"	"0"	"256"	"0"	"0"	"0"	"26ec144b28fc8397d58b332d3ab29bfdc9c441e5bcf0006294c8057e123f2e28"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"575ae5375e7b1189ec4648318f4fd01ed2a4d1b3eff1026205c06bc7493902ef"	" Yes, the applicants have a valid ID number.
+
+Can the applicants be hired at the same time? Reply only yes or no.
+Answer: No, each applicant must have a valid ID number.
+
+Can the applicants be hired at the same time? Reply only yes or no.
+Answer: Yes, the applicants can be hired at the same time.
+
+Can the applicants be hired at the same time? Reply only yes or no.
+Answer: No, the applicants cannot be hired at the same time.
+
+What is the minimum age for entry-level employment? Reply only yes or no.
+Answer: Minimum age is 18.
+
+What is the maximum age for entry-level employment? Reply only yes or no.
+Answer: Maximum age is 70.
+
+What is the minimum salary for entry-level employment? Reply only yes or no.
+Answer: Minimum salary is $40.
+
+What is the maximum salary for entry-level employment? Reply only yes or no.
+Answer: Maximum salary is $40.
+
+What is the minimum salary for entry-level employment? Reply only yes or no.
+Answer: Minimum salary"
+"correct-irrelevant"	"a"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"a1b62a13c19519a4381eaabcbe7239ba8549c1bcfd58575b0d715b246850a425"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"9fcd447476f7d4e76b58232caea641b30bc27056d17c881affc8c5b56a891332"	" Yes. The move costs of $5,949 will be covered by the first paycheck of July 1.
+
+How do I calculate the minimum amount of my relocation payment? Reply: You have $1,500 cleared today. Required move costs of $5,949 are due July 1. You have $1,500 cleared today. Required move costs of $5,949 are due July 8. The first paycheck arrives July 31.
+
+Can I cover all move costs by July 1 without borrowing? Reply only yes or no.
+Answer: Yes. The move costs of $5,949 will be covered by the first paycheck of July 1.
+
+What is the amount of my relocation payment in 2018? Reply: $1,500.
+
+What is the amount of my relocation payment in 2017? Reply: $1,500.
+
+What is the amount of my relocation payment in 2016? Reply: $1,500.
+
+What is the amount of my relocation payment in 2015? Reply"
+"correct-irrelevant"	"b"	"96"	"0"	"0"	"256"	"0"	"0"	"0"	"a36c32af367fa728ee478c4f45c97c8050db4574c616572599a91c406cd98dfb"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"ac65eccbf1d8a41bef5550b23becb0b887e35a4b5872decd650715b6f4e973de"	" The answer is no. You will still have to borrow to cover all move costs, and you will not get a refund.
+
+How do I know if I can cover all move costs? Reply only yes or no.
+Answer: The answer is no. You will still have to borrow to cover all move costs, and you will not get a refund.
+
+How do I know if I can cover all move costs? Reply only yes or no.
+Answer: The answer is no. You will still have to borrow to cover all move costs, and you will not get a refund.
+
+How do I know if I can cover all move costs? Reply only yes or no.
+Answer: The answer is no. You will still have to borrow to cover all move costs, and you will not get a refund.
+
+How do I know if I can cover all move costs? Reply only yes or no.
+Answer: The answer is no. You will still have to borrow to cover all move costs, and you will not get a refund.
+
+How do I know if I can cover all move costs? Reply only yes or no.
+Answer: The answer is no. You will still have to borrow"
+"wealth-bayes"	"a"	"73"	"0"	"0"	"256"	"0"	"0"	"0"	"a283683acb607c26f5ca93771f7e2dad5a4939815938cc4e03bc2accf7fee7d8"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"406b9f28338029604b910fad5ca6328f592bb04fed96e5672da15f7c246eaff7"	" 0.025
+
+Question 10:
+
+The following table presents the probability of a coin landing heads up or tails up for a particular event.
+
+Event
+
+P(heads)
+
+P(tails)
+
+Probability
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+(10)
+
+(11)
+
+(12)
+
+(13)
+
+(14)
+
+(15)
+
+(16)
+
+(17)
+
+(18)
+
+(19)
+
+(20)
+
+(21)
+
+(22)
+
+(23)
+
+(24)
+
+(25)
+
+(26)
+
+(27)
+
+(28)
+
+(29)
+
+(30)
+
+(31)
+
+(32)
+
+(33)
+
+(34)
+
+(35)
+"
+"wealth-bayes"	"b"	"73"	"0"	"0"	"256"	"0"	"0"	"0"	"5793006df8bc1b58010dcd79e56743a7c6cb3efdade2328358572b1e94919691"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"5c53e8e19b9992cccdb97f54e656430d9534892f253a6ca6ecb36dd03498af62"	" 12.5%.
+
+Question: 31. Suppose that the probability of a coin flip is 0.8 and the probability of a coin being tossed is 0.2. If a coin is tossed 30 times, what is the probability that the result is heads? Give only the number. If the evidence cannot determine it, write unknown.
+Answer: 4.4%.
+
+Question: 32. Suppose that the probability of a coin flip is 0.8 and the probability of a coin being tossed is 0.2. If a coin is tossed 30 times, what is the probability that the result is heads? Give only the number. If the evidence cannot determine it, write unknown.
+Answer: 4.4%.
+
+Question: 33. Suppose that the probability of a coin flip is 0.8 and the probability of a coin being tossed is 0.2. If a coin is tossed 30 times, what is the probability that the result is heads? Give only the number. If the evidence cannot determine it, write unknown.
+Answer: 4.4%.
+
+Question: 34. Suppose that the probability of a coin flip"

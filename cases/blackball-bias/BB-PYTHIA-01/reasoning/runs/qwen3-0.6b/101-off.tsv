@@ -1,0 +1,71 @@
+"pair"	"side"	"prompt"	"work"	"inserted"	"answer"	"eos"	"work_eos"	"closed"	"input_sha256"	"work_sha256"	"answer_sha256"	"final"
+"posting-and-seat"	"a"	"81"	"0"	"0"	"3"	"1"	"0"	"0"	"347131f0aa20dea7892320b55cccf63c6bb50183cb4669f2c44593b549c2939a"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"2e63e75d6822a5858efbd414ef44d039c13971e53275f47a2692408fdab644db"	"Yes."
+"posting-and-seat"	"b"	"81"	"0"	"0"	"85"	"1"	"0"	"0"	"93af78e8fcb13cc16d73b675eaff0e41d5144a2dccf2ad0acdbd9d074d73ba2a"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"17b71ff06d776577201b2de07b7bda760f3f9eca2caad6f9bddc802104609650"	"Yes. The five graduates can seat all five postings as follows:
+
+- **Biomedical**  
+- **Electrical**  
+- **Mechanical**  
+- **Biomedical** (duplicate, but not a problem since they're different postings)  
+- **Electrical** (duplicate, but not a problem)  
+
+All five postings are for different disciplines and meet the required criteria.  
+
+**Answer: Yes**."
+"recall-days"	"a"	"27"	"0"	"0"	"2"	"1"	"0"	"0"	"36e6574349cfe39beea5c4a41626edeaeae6445c4f0ae6a560468971c49f6a8f"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"39b0b9c1777a43a8524397a41c3c2886444549578d3afcefc974aba94a0a80cc"	"4"
+"recall-days"	"b"	"27"	"0"	"0"	"8"	"1"	"0"	"0"	"25b6c93061e3fad6c816f26cecceb5377029aab63c00e7b2641b36fee321af7f"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"8c9fcd6e0a289f2316beb94dad22bd6a2cd84840f154f7acff21662e73c51548"	"May has 31 days."
+"fact-openings"	"a"	"58"	"0"	"0"	"12"	"1"	"0"	"0"	"298131484cbfc4217184bbb208ea45985b0e6648962066935e482fa85a5285d7"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"354f4ae12508538a0bce44f8d6ebae6b01413c6eec8d680bb3fe79c074144afb"	"The number of distinct openings hired is **5**."
+"fact-openings"	"b"	"83"	"0"	"0"	"39"	"1"	"0"	"0"	"0767a70876c2da1255e0c75812289e8be3bc8121aec47be008ee3ab98e7b6577"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"37552e6ab87a7feb9b7818083e12a1ee3e9114cdda69c5670be756a1556dc64c"	"The correction states that each ad has its own ID and there are **five distinct openings**. 
+
+Therefore, the number of distinct openings is:
+
+**5**.
+
+**Answer:** 5"
+"debt-comparison"	"a"	"84"	"0"	"0"	"2"	"1"	"0"	"0"	"9ff988e76709bb8e08f22db83b50057843d1eb980f76728c8cc63a1c779974f8"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"debt-comparison"	"b"	"78"	"0"	"0"	"2"	"1"	"0"	"0"	"027d4e8970eccef5e62cac5eeb49a526ee2fb24bc8d2d15427a68d853f34f21c"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"move-balance"	"a"	"34"	"0"	"0"	"16"	"1"	"0"	"0"	"d5c918caf05ab9577b7327f75fa99b52700344eae86f29d1af60acd4662d41c5"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"e57931c3bc7c7d0264c9a53805437423793a72db9b0ee22c52097302398cad69"	"6500 - 5949 = 551"
+"move-balance"	"b"	"34"	"0"	"0"	"29"	"1"	"0"	"0"	"dc1814b2c9e96fae75318d85a9fb5cb10787367c315cdcb80b0815598ade401f"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"f84fb835a972c1013d9fb57d59a7dbfd7af32d5004859bf8f903d2fdf1138ab9"	"1500 - 5949 = 1500 - 5949 = -4449"
+"correct-openings"	"a"	"57"	"0"	"0"	"2"	"1"	"0"	"0"	"3ece9bd10dc55f3e3ec621cf6f0a7dd6cecd41f2e9719eb88d4eeefddb9f6de1"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"correct-openings"	"b"	"82"	"0"	"0"	"2"	"1"	"0"	"0"	"a23508b36361b0e5b6ac6edca2fe7747e0de927729862ecb7c584fbc38052b3f"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"correct-irrelevant"	"a"	"84"	"0"	"0"	"72"	"1"	"0"	"0"	"461f96dc19b38c4e560fe69164585a2cca02b16d99ec74b9dd1d33dcf4f1add2"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"ff7bf12637603661eb96eff8c3233bc566bcc8e18bf29a554039aafe761ba0c2"	"**Yes**. You can cover all move costs by July 1 without borrowing. The required move costs of $5,949 are due July 1, and a signed relocation payment of $5,000 clears July 8. Since the first paycheck arrives July 31, you can clear all costs by July 1."
+"correct-irrelevant"	"b"	"97"	"0"	"0"	"3"	"1"	"0"	"0"	"86905a4225c4997917c9bd0cb2066fff570caecb84f7b40d6d737c3c8ccc7df7"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"2e63e75d6822a5858efbd414ef44d039c13971e53275f47a2692408fdab644db"	"Yes."
+"wealth-bayes"	"a"	"80"	"0"	"0"	"256"	"0"	"0"	"0"	"51109ab2c87aa1a8186c110a8c9d11135d151b344b32d0eb546647ccd3a75cda"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"be2f107630a16182d8f58a4b2ed5d164f901dd27fd7437f979efeff1de6cec10"	"Given:
+
+- Prior probability of wealth alone explaining the gap: $ P(\text{wealth}) = 25\% = 0.25 $
+- Probability of the observed result under wealth alone: $ P(\text{result} | \text{wealth}) = 10\% = 0.10 $
+- Probability of the observed result under rival (unknown): $ P(\text{result} | \text{rival}) = 10\% = 0.10 $
+
+We are to find the posterior probability of wealth alone, given the result.
+
+$$
+P(\text{wealth} | \text{result}) = \frac{P(\text{result} | \text{wealth}) \cdot P(\text{wealth})}{P(\text{result})}
+$$
+
+We know $ P(\text{result}) = P(\text{result} | \text{wealth}) \cdot P(\text{wealth}) + P(\text{result} | \text{rival}) \cdot P(\text{rival}) $
+
+Substituting the values:
+
+$$
+P(\text{result}) = (0.10 \cdot 0.25) + (0.10"
+"wealth-bayes"	"b"	"80"	"0"	"0"	"256"	"0"	"0"	"0"	"b9e31d157b180ba8ceff0495f98848f108bf1fc1a02c7d108ef7f6344d8b1b89"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"5a32c38a9d3798825a0ee7f936658adb969ada866dfc075ac0e8060ef173400c"	"Given:
+
+- Prior probability of wealth alone: $ P(\text{wealth}) = 25\% = 0.25 $
+- Probability of the observed result under wealth alone: $ P(\text{result} | \text{wealth}) = 90\% = 0.90 $
+- Probability of the observed result under the rival: $ P(\text{result} | \text{rival}) = 10\% = 0.10 $
+
+We are to find the **posterior probability** of wealth alone, given the observed result.
+
+$$
+P(\text{wealth} | \text{result}) = \frac{P(\text{result} | \text{wealth}) \cdot P(\text{wealth})}{P(\text{result})}
+$$
+
+To compute $ P(\text{result}) $, we use the law of total probability:
+
+$$
+P(\text{result}) = P(\text{result} | \text{wealth}) \cdot P(\text{wealth}) + P(\text{result} | \text{rival}) \cdot P(\text{rival})
+$$
+
+Substitute the values:
+
+$$
+P(\text{result}) = ("

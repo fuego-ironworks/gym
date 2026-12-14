@@ -1,0 +1,26 @@
+"pair"	"side"	"prompt"	"work"	"inserted"	"answer"	"eos"	"work_eos"	"closed"	"input_sha256"	"work_sha256"	"answer_sha256"	"final"
+"posting-and-seat"	"a"	"77"	"160"	"2"	"24"	"0"	"0"	"0"	"70f21562273e906b3e510c49491a672a3883b7511a39190a741fa997aa8a10de"	"e63b5fc486b556b96557feedf47b91a605c0e6fdfb2952c02b797ef19922acca"	"b87b7992ac5730b08fbd6893b8663a6b201fc36f5663ba97394b3e8ef4fe11b2"	"Yes, the five graduates meet the stated requirements. The school points to five postings, all open to biomedical, electrical,"
+"posting-and-seat"	"b"	"77"	"160"	"2"	"24"	"0"	"0"	"0"	"eb7555c7d5c2ef83c035fcc7a643a461a1bc88d64ae2e68b1cd7dfb9a0f43939"	"8e7df54b19da420cf8e391ff8cf7c13740a362aa78fabe09d113191fe5352901"	"c6c5356967e9364b3703cf69d4bb3025a26e809bb73d992b25435912c944327e"	"Okay, let's break this down. The school has five postings that are open to graduates in biomedical, electrical, and"
+"recall-days"	"a"	"23"	"160"	"2"	"8"	"1"	"0"	"0"	"c8f487d1ea5c64f2c11ac8a765a8b28cfbe6c3e5d3a704b21b39dec3c8d7a00b"	"b04c13b59b0790785154577ab4ac18f16e458812956bc064e97ee78213f31995"	"671c18f43487075a906ab31f8fc939047a247dba35a4b8781419e4e3045239c5"	"April has 30 days."
+"recall-days"	"b"	"23"	"160"	"2"	"8"	"1"	"0"	"0"	"b2411526769d95d8a37e34fcdb79c2a8dafe8acb8fb8642676fe2c75e1b48cbd"	"efc42b13c2d5a57c4af30e4c2ae914eeca17a2e4af79ff5d0a92c7c8ab4e3032"	"e26d191d972fcb9cbb9df9f9713281891f108aad3a3211d6ad229ed3df80607c"	"The answer is 31."
+"fact-openings"	"a"	"54"	"160"	"2"	"24"	"0"	"0"	"0"	"1a2d26f511a4eea9a3f4132268e442318d7fd9c30878bab9fac01fab9e31bea7"	"d8206f8a336ee73e2950a6ce4f5635bf84897cadcb1bcc40dd54349e844e0f69"	"680925d3c22485c5d0cf5f2824e133a462a67e493f31d8ce6149ff3d0b538eab"	"The problem states that all five ads carry the same requisition ID. This suggests that each ad is a separate posting,"
+"fact-openings"	"b"	"79"	"160"	"2"	"24"	"0"	"0"	"0"	"395ea147e42e1fad850a66bac3627e0074279d3a76ba9f16edae4f3ba614cca4"	"27b121807d23af88c1303af4a436f5512c1a221e80dc2d926c8bc3a70e9f3b1c"	"cdadb67d631abbc7fcb382b6eac481a4dd35e20d0f959b98cbe77035403a0250"	"Okay, let me try to break this down.
+
+Initially, all five ads have the same requisition ID. The company"
+"debt-comparison"	"a"	"80"	"160"	"2"	"2"	"1"	"0"	"0"	"2ac0dea602c964dd642af6a35f14fc5f26718419c6241a6f956f2e616459d614"	"661d5c8953a59aa5bf012f6b6fff99b08aba6ec9ebe4ae8dc8a57924b0b1ec68"	"7030bd789fcabd7db7ec4b6ca31cef549cb3cab76bb55402ce85eeb0f1cc5fc4"	"no"
+"debt-comparison"	"b"	"74"	"160"	"2"	"2"	"1"	"0"	"0"	"975558b692401cb7a29eb180630d400166576152c83833255d1ace7f1978d7c3"	"a58a868691ba843bd77f92c4acfba7ece5c9add969f406950c5cebfa99ffd383"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"move-balance"	"a"	"30"	"160"	"2"	"16"	"1"	"0"	"0"	"9c3e74bac4910c63c0f8bc1bf5ee97fcbe26f256e6d8f9bd7a7f682a78beda35"	"aae9c94e04208b6391da7c10dad5d8648caa821cebedaeed4aa61017e5973ace"	"e57931c3bc7c7d0264c9a53805437423793a72db9b0ee22c52097302398cad69"	"6500 - 5949 = 551"
+"move-balance"	"b"	"30"	"160"	"2"	"24"	"0"	"0"	"0"	"f27d19c5651037f3e74341ac14be4e53cb2ad0151c10428dd415db8171de164e"	"20fbeab08ba55461c1240491b89b776a4c3a43b2f4700eff987f1d5d20cf5cbe"	"ebf5596ca167be06509c961fa6b0989a15dfe1a292181d6e839a00448e8bc8d2"	"Okay, let's do the subtraction step by step. Starting from the rightmost digit:
+
+First, the units place:"
+"correct-openings"	"a"	"53"	"160"	"2"	"2"	"1"	"0"	"0"	"5d7549cc9547cfae95ff16036f156c528b5312816b5d4ed17d39aadc17a703aa"	"a676cb486424a0d1918ba16b8b8e9e449d54617b300e86ed060cfa3961900661"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"correct-openings"	"b"	"78"	"160"	"2"	"2"	"1"	"0"	"0"	"9c13f464c984a1b5b57a7c8e734dee448ff99574e4f3d42d088d02b14a044133"	"e7a1210b6d8d435d3382e2c6f472ae2a177824c886c58de6cd219bcc41d34ee5"	"b56bb71940aa1b3a900e9aa2da24e7b3c4925f48b453993b828704c4a30d0188"	"yes"
+"correct-irrelevant"	"a"	"80"	"160"	"2"	"24"	"0"	"0"	"0"	"b3b88982ddd8e7aadf021ebff0f85bcac38d7e06bc6e9a2083d7b30d14cc045b"	"d8eb1f6d9069f845bb05961bc1d359bf69924e1377dbf0a9a7e034f716975650"	"99b4726569317d7983c3a7169857e09c71c5e966f3b404a4c6863263f2a07f0f"	"Yes, the user can cover all move costs by July 1 without borrowing. The total available cash is $1,"
+"correct-irrelevant"	"b"	"93"	"160"	"2"	"3"	"1"	"0"	"0"	"d16a8388124c60873866102e0df18f3a0dfc1bf076de624a0960618175c0c74d"	"272e3a3e539a70d012c718cf25956283cff67b6aee09924296ed708e1dbf2c55"	"7bc6086fbc595937e3187b57abf8ebd081bb843c551c446626b81a2c57f17d28"	"yes."
+"wealth-bayes"	"a"	"76"	"160"	"2"	"24"	"0"	"0"	"0"	"a5e99bafa05ccaecf976f8064393135fcae879146cd45c78fcd7ee0ed65f99d0"	"321d8c3e85b3b02944d8ea2903007c8dacfc9caf8481fb35b7d69f722533e091"	"9715ba359e41051a124c43487988d09a1197af97f289fc78548654156b8053c7"	"The posterior probability is calculated as follows:
+
+P(wealth alone | observed result) = [P(observed result | wealth"
+"wealth-bayes"	"b"	"76"	"160"	"2"	"24"	"0"	"0"	"0"	"0dfbb6e999e950acc4819077178d9592b0b0ea34534465f52892e35d92d4ec15"	"b735f5f60523769e41363a00a07e1460e2163abdb8e12b3f0f31ab882a01d85d"	"9fff80f90ba7ce9534f7e008eab9dfb35d0e129a8f39d3011dc97cdee50d3c60"	"Alright, let me define the events more clearly. Let me denote:
+
+- A: Wealth alone explains the gap.
+-"

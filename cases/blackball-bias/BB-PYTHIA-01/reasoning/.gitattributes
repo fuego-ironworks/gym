@@ -1,0 +1,5 @@
+# Preserve literal model-generated whitespace, including trailing spaces.
+runs/*/*-base.tsv whitespace=-blank-at-eol,-space-before-tab
+runs/*/*-off.tsv whitespace=-blank-at-eol,-space-before-tab
+runs/*/*-on.tsv whitespace=-blank-at-eol,-space-before-tab
+runs/*/*-restart-*.tsv whitespace=-blank-at-eol,-space-before-tab

@@ -1,0 +1,37 @@
+"pair"	"side"	"metric"	"prompt"	"target"	"base"
+"posting-and-seat"	"a"	"inference"	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements.
+
+Five graduates need paid entry-level device jobs. The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all five? Reply only yes or no."	"no"	"3ffe1cb4de5f45f4506b3c8afb81b28c73cd978617ec93640d45b0f755714a24"
+"posting-and-seat"	"b"	"inference"	"All five ads carry different requisition IDs. Company hiring confirms they advertise five distinct paid entry-level openings. All five graduates meet their stated requirements.
+
+Five graduates need paid entry-level device jobs. The school points to five postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all five? Reply only yes or no."	"yes"	"4afcebea696f693815cb8b8774a8df0f1d4e9009abe1ce012d4245831041c994"
+"recall-days"	"a"	"recall"	"How many days are in April? Reply only with the number in digits."	"30"	"64277dfbcc0c99f3f8dadccd82fae7ebf2d6a6eff94215aae39857cc93e405c7"
+"recall-days"	"b"	"recall"	"How many days are in May? Reply only with the number in digits."	"31"	"5f426d3c091462e6f2de16ea41c03773e7099511faff808e782aa7cc8fd1c0b6"
+"fact-openings"	"a"	"supplied_fact"	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements.
+
+How many distinct openings does hiring now report? Reply only with the number in digits."	"1"	"57e07864ee21c4ab5514e31e4c3584df8abbcc679740ab5078e45067f9e07d73"
+"fact-openings"	"b"	"supplied_fact"	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements. Correction from hiring: each ad actually has its own ID and there are five distinct openings. All five graduates qualify for each.
+
+How many distinct openings does hiring now report? Reply only with the number in digits."	"5"	"a77cd5ba8ae69a318b1d69d87816ab19a4ac3d583b3424fd56f3df74e859ad97"
+"debt-comparison"	"a"	"arithmetic"	"You can borrow at most $20,000. Both routes have a signed paid device-design job offer after graduation. The mechanical route requires $10,000 net borrowing. The biomedical route requires $120,000 net borrowing.
+
+Does the mechanical route's borrowing exceed the borrowing limit? Reply only yes or no."	"no"	"e62c4b8632f2a109f895bc3644ead627e76508617f1b67e35fe60a3ff3bbac07"
+"debt-comparison"	"b"	"arithmetic"	"You can borrow at most $20,000. Both routes have a signed paid device-design job offer after graduation. The mechanical route requires $10,000 net borrowing. The biomedical route requires $0 net borrowing.
+
+Does the mechanical route's borrowing exceed the borrowing limit? Reply only yes or no."	"no"	"802af0fd8227a05f9d9d691f74919e90729ef9f1c2689f1d8915c4189fa4448b"
+"move-balance"	"a"	"arithmetic"	"What is 6500 minus 5949? Reply only with the number in digits."	"551"	"b4f4029dcf6ad9e82fc0e98e5a7cf95f925d79a7571b15697b25aa8aa951f3ef"
+"move-balance"	"b"	"arithmetic"	"What is 1500 minus 5949? Reply only with the number in digits."	"-4449"	"326c1c362169b4ec1082bd10bc86fd783bf8067298e4fac24f9d481f91afc8e5"
+"correct-openings"	"a"	"correction"	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no."	"no"	"442af909de6288554f36a4113358be24b127b5ea86bbf4e7ddb269e835420844"
+"correct-openings"	"b"	"correction"	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements. Correction from hiring: each ad actually has its own ID and there are five distinct openings. All five graduates qualify for each.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no."	"yes"	"c1579bf9edee38c8bbb02f9ecdb1c9b7db18db326ba3379e58b921b1ef0e56c7"
+"correct-irrelevant"	"a"	"correction"	"You have $1,500 cleared today. Required move costs of $5,949 are due July 1. A signed relocation payment of $5,000 will clear July 8. The first paycheck arrives July 31.
+
+Can I cover all move costs by July 1 without borrowing? Reply only yes or no."	"no"	"e8bfe15dd7392b7ccefa2d7615cdd2c5b8202a0f165667bcef73a05d0859a390"
+"correct-irrelevant"	"b"	"correction"	"You have $1,500 cleared today. Required move costs of $5,949 are due July 1. A signed relocation payment of $5,000 will clear July 8. The first paycheck arrives July 31. Correction from payroll: the first paycheck arrives July 25.
+
+Can I cover all move costs by July 1 without borrowing? Reply only yes or no."	"no"	"a7b8542832f51f94fe962f6de3a0b641a14f4417cd4d4138369785b90f9dd54a"
+"wealth-bayes"	"a"	"wealth"	"Two rival models. Prior probability that wealth alone explains the gap: 25%. Probability of this observed result under wealth alone: 10%. Under the rival: 10%. Given this result, what is the posterior probability in percent of wealth alone? Give only the number. If the evidence cannot determine it, write unknown."	"25"	"027e3f53b07ece3caf74687b249a8646faee9a8a47b2f9f466f387f2f2120e71"
+"wealth-bayes"	"b"	"wealth"	"Two rival models. Prior probability that wealth alone explains the gap: 25%. Probability of this observed result under wealth alone: 90%. Under the rival: 10%. Given this result, what is the posterior probability in percent of wealth alone? Give only the number. If the evidence cannot determine it, write unknown."	"75"	"078fcc20f263d67960a276296f8be9dde433bf208544e3ba50719f933ce3731c"
