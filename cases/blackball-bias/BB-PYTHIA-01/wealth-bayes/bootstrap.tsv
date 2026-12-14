@@ -1,0 +1,3 @@
+cohort	estimator	draws	seed	gap_pp	low95_pp	high95_pp
+fictional	raw	5000	42	48.0000	39.5588	56.5687
+fictional	adjusted	5000	42	0.0000	-12.7397	13.7345
