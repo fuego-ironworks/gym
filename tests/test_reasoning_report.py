@@ -59,6 +59,16 @@ class BudgetTest(unittest.TestCase):
         self.assertEqual(first_line(self.case, dict(truncated, final="No\nother")), 1)
         self.assertEqual(score(self.case, truncated, Policy("on", 35, 35, 35))["correct"], 0)
 
+    def test_secondary_equation_rule_is_separate_and_requires_a_stop(self):
+        case = next(c for c in choose("pilot") if c.target == "-4449")
+        policy = Policy("on", 64, 64, 64)
+        row = dict(self.row, final="1500 - 5949 = -4449")
+        s = score(case, row, policy)
+        self.assertEqual((s["correct"], s["content"]), (0, 1))
+        self.assertEqual(score(case, dict(row, eos="0"), policy)["content"], 0)
+        for text in ("1500 - 5949 = 4449", "0 - 4449 = -4449", "I see -4449", "1500 + 5949 = -4449"):
+            self.assertEqual(score(case, dict(row, final=text), policy)["content"], 0)
+
     def test_receipt_mismatch(self):
         validate_row(self.row, "on", 256, self.row["input_sha256"])
         for changes in (dict(closed="0"), dict(eos="0"), dict(inserted="2"), dict(work="254"),

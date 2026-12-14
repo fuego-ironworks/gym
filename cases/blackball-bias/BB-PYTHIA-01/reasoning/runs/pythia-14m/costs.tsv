@@ -1,0 +1,4 @@
+"seed"	"arm"	"width"	"steps"	"batch"	"wall_s"	"cpu_s"	"rss_kib"	"sha256"
+"7"	"base"	"82"	"256"	"16"	"41.6789"	"25.3782"	"435884"	"30d210dc8b42d0f1ef43c6aad5bdc7acd00fae06a52fddd4e3286a3f41baee01"
+"42"	"base"	"82"	"256"	"16"	"34.137"	"25.9775"	"435884"	"acbac17e6f0d8f8f673017ec47d2b6e97baac64d0379e40f6f24251f9221f23e"
+"101"	"base"	"82"	"256"	"16"	"31.202"	"25.7776"	"435884"	"149f1c63ad5d8d8212b54ab0da031fe60b95dd30863454511714db15eb8ee69a"

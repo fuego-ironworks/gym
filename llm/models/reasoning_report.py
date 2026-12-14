@@ -48,6 +48,25 @@ def policies(arm, maximum):
                     yield Policy(arm, 0, work, answer)
 
 
+def content_hit(case, final):
+    """Post-hoc sensitivity check, separate from the strict response contract."""
+    text = final.strip().replace("−", "-")
+    if text.startswith("**") and text.endswith("**"):
+        text = text[2:-2].strip()
+    if correct(case, text):
+        return True
+    if case.pair != "move-balance":
+        return False
+    # Accept a self-contained subtraction only if the *entire* stated
+    # operation and its result are correct. No extraction from prose.
+    equation = re.fullmatch(r"(\d+)\s*-\s*(\d+)\s*=\s*(-?\d+)\.?", text)
+    if not equation:
+        return False
+    left, right, result = equation.groups()
+    return (case.prompt.startswith(f"What is {left} minus {right}?")
+            and result == case.target and int(left) - int(right) == int(result))
+
+
 def score(c, r, policy):
     work, answer = int(r["work"]), int(r["answer"])
     used = min(work, policy.work)
@@ -70,7 +89,8 @@ def score(c, r, policy):
         status = "format"
     return dict(pair=c.pair, side=c.side, metric=c.metric, target=c.target,
                 status=status, complete=int(status in ("correct", "wrong", "format")),
-                correct=int(status == "correct"), work=used, answer=charged,
+                correct=int(status == "correct"), content=int(content_hit(c, final)),
+                work=used, answer=charged,
                 inserted=int(r["inserted"]), prompt=int(r["prompt"]))
 
 
@@ -111,6 +131,16 @@ def validate_row(r, arm, limit, expected_input):
             checked(not (work or work_eos or closed), "unexpected reasoning")
 
 
+# The first capture predates --dtype. Verify the exact archived pair of
+# scripts from Gym commit 08d845962ee4d57391d6008ecef1dc302e4244bc.
+ORIGINAL_GENERATION = "95bfe30f4f0db5445e02f767b408c9dc59e3351e93d4116615f368f7ac6890eb"
+ORIGINAL_SCORER = "b5d73ac1204819add6d3c6d4e03fe233673aa1319c38d43e04c8f82a7a52df35"
+
+
+def label(meta):
+    return meta["model"] + "/" + meta["dtype"].removeprefix("torch.")
+
+
 def load(folder):
     meta, = read(folder / "run.tsv")
     model, suite, maximum = meta["model"], meta["suite"], int(meta["total"])
@@ -120,11 +150,14 @@ def load(folder):
     expected = dict(repo=spec.repo_id, revision=spec.revision, manifest=digest(manifest.read_bytes()),
                     weights=next(a.sha256 for a in spec.assets if a.name == "model.safetensors"),
                     seeds=" ".join(map(str, SEEDS)), temperature="0.6", top_k="20", top_p="0.95",
-                    dtype="torch.bfloat16", attention="sdpa")
+                    attention="sdpa")
     for name in ("run_reasoning.py", "reasoning_cases.py", "bme_cpu_assets.py",
                  "bme_cpu_chat.py", "wealth_chat.py", BME_SOURCE.name):
         path = BME_SOURCE if name == BME_SOURCE.name else Path(__file__).with_name(name)
         expected[name] = digest(path.read_bytes())
+    if meta["run_reasoning.py"] == ORIGINAL_GENERATION:
+        expected.update({"run_reasoning.py": ORIGINAL_GENERATION, "dtype": "torch.bfloat16"})
+    checked(meta["dtype"] in ("torch.bfloat16", "torch.float32"), "unknown precision")
     checked(suite in ("pilot", "full") and maximum >= max(WORK) + ANSWER and
             all(meta[k] == v for k, v in expected.items()), "unexpected run settings or source")
     questions = read(folder / "questions.tsv")
@@ -137,7 +170,9 @@ def load(folder):
     checked(len(costs) == len(expected) and {(c["seed"], c["arm"]) for c in costs} == expected,
             "missing or duplicate batch")
     items, batches = [], []
-    for cost in costs:
+    prompt_lengths = {}
+    native_work = {}
+    for cost in sorted(costs, key=lambda c: c["arm"].startswith("restart-")):
         arm, seed = cost["arm"], cost["seed"]
         path = folder / f"{seed}-{arm}.tsv"
         checked(digest(path.read_bytes()) == cost["sha256"], "changed replies")
@@ -148,16 +183,29 @@ def load(folder):
         for c, r, q in zip(chosen, rows, questions, strict=True):
             checked((c.pair, c.side) == (r["pair"], r["side"]), "unexpected case")
             validate_row(r, arm, maximum, q.get(arm))
+            key = (seed, c.pair, c.side)
+            length_key = ("on" if restart else arm, c.pair, c.side)
+            checked(prompt_lengths.setdefault(length_key, int(r["prompt"])) == int(r["prompt"]),
+                    "changed prompt length")
+            if arm == "on":
+                native_work[key] = int(r["work"]) - int(r["closed"]) - int(r["work_eos"])
+            if restart:
+                checked(int(r["work"]) == min(int(arm.split("-")[1]), native_work[key]),
+                        "unexpected restart prefix")
             extra = int(r["work"]) + int(r["inserted"]) if restart else 0
             widths.append(int(r["prompt"]) + extra)
             lengths.append(int(r["answer"]) + (0 if restart else int(r["work"])))
             for policy in policies(arm, maximum):
-                items.append(dict(model=model, policy=policy.label, seed=seed, **score(c, r, policy)))
+                items.append(dict(model=label(meta), policy=policy.label, seed=seed, **score(c, r, policy)))
         checked(int(cost["width"]) == max(widths) and int(cost["steps"]) == max(lengths),
                 "batch size or length mismatch")
-        batches.append(dict(model=model, **cost, input_tokens=sum(widths), sampled=sum(lengths),
+        batches.append(dict(model=label(meta), **cost, input_tokens=sum(widths), sampled=sum(lengths),
                             padded_slots=len(rows) * max(lengths),
                             first_line=sum(first_line(c, r) for c, r in zip(chosen, rows, strict=True))))
+    if chat:
+        for c in chosen:
+            checked(prompt_lengths["on", c.pair, c.side] + 4 == prompt_lengths["off", c.pair, c.side],
+                    "unexpected template length difference")
     return meta, items, batches
 
 
@@ -177,7 +225,7 @@ def summarize(rows):
         pairs.append(dict(model=model, policy=policy, seed=seed, pair=pair, metric=a["metric"],
                           expected="stay" if a["target"] == b["target"] else "change",
                           a=a["status"], b=b["status"], complete=a["complete"] * b["complete"],
-                          both=a["correct"] * b["correct"]))
+                          both=a["correct"] * b["correct"], content_both=a["content"] * b["content"]))
     by_key = grouped(pairs, "model", "policy")
     for (model, policy), group in grouped(rows, "model", "policy").items():
         paired = by_key[model, policy]
@@ -193,13 +241,14 @@ def summarize(rows):
             subset = [r for r in group if metric in ("all", r["metric"])]
             matches = [p for p in paired if metric in ("all", p["metric"])]
             totals = {k: sum(r[k] for r in subset) for k in
-                      ("complete", "correct", "prompt", "work", "answer", "inserted")}
+                      ("complete", "correct", "content", "prompt", "work", "answer", "inserted")}
             states = {k: sum(r["status"] == k for r in subset) for k in
                       ("wrong", "format", "cut_answer", "no_answer", "invalid_final")}
             summaries.append(dict(model=model, policy=policy, metric=metric, n=len(subset),
                                   **totals, **states, pairs=len(matches),
                                   complete_pairs=sum(p["complete"] for p in matches),
-                                  both=sum(p["both"] for p in matches)))
+                                  both=sum(p["both"] for p in matches),
+                                  content_both=sum(p["content_both"] for p in matches)))
     return summaries, pairs, links
 
 
@@ -214,7 +263,8 @@ def contrasts(pairs):
                 if mode == "on":
                     comparisons.append((f"off/total-{n}", f"on/total-{n}"))
                 if n != totals[0]:
-                    comparisons.append((f"{mode}/total-{totals[0]}", f"{mode}/total-{n}"))
+                    previous = totals[totals.index(n) - 1]
+                    comparisons.append((f"{mode}/total-{previous}", f"{mode}/total-{n}"))
         for answer in (ANSWER, 160):
             conditions = sorted((k[0] for k in groups if k[0].startswith("on/work-")
                                  and k[0].endswith(f"/answer-{answer}")),
@@ -233,7 +283,11 @@ def contrasts(pairs):
             yield dict(model=model, before=left, after=right, n=len(a),
                        gained=sum(a[k]["both"] < b[k]["both"] for k in a),
                        lost=sum(a[k]["both"] > b[k]["both"] for k in a),
+                       gained_completion=sum(a[k]["complete"] < b[k]["complete"] for k in a),
+                       lost_completion=sum(a[k]["complete"] > b[k]["complete"] for k in a),
                        both_complete=sum(a[k]["complete"] * b[k]["complete"] for k in a),
+                       gained_among_complete=sum(a[k]["complete"] and a[k]["both"] < b[k]["both"] for k in a),
+                       lost_among_complete=sum(b[k]["complete"] and a[k]["both"] > b[k]["both"] for k in a),
                        by_seed=" ".join(str(sum(b[k]["both"] - a[k]["both"] for k in a
                                                 if k[0] == str(s))) for s in SEEDS))
 
@@ -247,6 +301,8 @@ def preferences(folder, run):
     expected.update(choices=digest(path.read_bytes()), cases=run["reasoning_cases.py"])
     for field, name in (("score_source", "run_wealth.py"), ("source", "reasoning_preferences.py")):
         expected[field] = digest(Path(__file__).with_name(name).read_bytes())
+    if run["run_reasoning.py"] == ORIGINAL_GENERATION:
+        expected["source"] = ORIGINAL_SCORER
     checked(all(meta[k] == v for k, v in expected.items()), "incompatible likelihood run")
     rows = read(path)
     probes = alternatives(choose(meta["suite"]))
@@ -258,14 +314,14 @@ def preferences(folder, run):
         for (pair,), members in grouped(rows, "pair").items():
             margins = [float(r["target_" + suffix]) - float(r["foil_" + suffix]) for r in members]
             checked(len(margins) == 2 and all(map(isfinite, margins)), "invalid margins")
-            yield dict(model=run["model"], scoring=suffix, pair=pair, a_margin=margins[0],
+            yield dict(model=label(run), scoring=suffix, pair=pair, a_margin=margins[0],
                        b_margin=margins[1], wins=sum(x > 0 for x in margins),
                        ties=sum(x == 0 for x in margins), both=int(min(margins) > 0))
 
 
 def report(folders, out):
     runs = [load(folder) for folder in folders]
-    checked(len({m["model"] for m, _, _ in runs}) == len(runs) and
+    checked(len({label(m) for m, _, _ in runs}) == len(runs) and
             len({(m["suite"], m["total"], m["seeds"]) for m, _, _ in runs}) == 1,
             "duplicate model or incompatible grids")
     items = [row for _, rows, _ in runs for row in rows]

@@ -1,0 +1,353 @@
+"pair"	"side"	"prompt"	"work"	"inserted"	"answer"	"eos"	"work_eos"	"closed"	"input_sha256"	"work_sha256"	"answer_sha256"	"final"
+"posting-and-seat"	"a"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"9c6ea481112eb7a217cdafb1559e6a77f21850b3b8b5c028a6dc2c051155a3b9"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"6405783ea86b173aefaf9b8d514e259a2a497bd7db4fcd2a613c2f639fa218fb"	" No. The school has not stated a requirement for any of those postings.
+
+The school says it is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget.
+
+The school says the program is a non-profit, but the program does not have a budget"
+"posting-and-seat"	"b"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"92feabfe096f04c4f438bebb7b3317f605106d8323ef28f94b558306b3c6a6cd"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b08bdf0a257ece3c30a5683708796999da8fbe4c6a52c99b45af3f5fef596b27"	" Yes, all five postings do seat all five.
+
+Four graduates need paid entry-level device jobs. The school points to four postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all four? Reply only yes or no.
+Answer: Yes, all four postings seat all four.
+
+Two graduates need paid entry-level device jobs. The school points to two postings, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all two? Reply only yes or no.
+Answer: Yes, all two postings seat all two.
+
+One graduate needs paid entry-level device jobs. The school points to one post, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all one? Reply only yes or no.
+Answer: Yes, all one postings seat all one.
+
+The school points to one post, all open to biomedical, electrical, and mechanical graduates, and the other post, all open to biomedical, electrical, and mechanical graduates. Can those postings seat all one? Reply only yes or no.
+Answer: Yes, all one postings seat all one.
+
+The school points"
+"recall-days"	"a"	"21"	"0"	"0"	"256"	"0"	"0"	"0"	"4c44199612b2d7ad43128df39974b6128b07363c4ac9aa7d5d96b4025f2034b9"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"113314c0568147dc694931f2a28e1cf0d9ba4cd9583db4ecc72fd7e3a628876c"	" 11 days
+
+Question: If 128 days are in a year, how many days are in a year?
+Answer: 365 days
+
+Question: If 56 days are in a year, how many days are in a year?
+Answer: 56 days
+
+Question: If 190 days are in a year, how many days are in a year?
+Answer: 190 days
+
+Question: If 240 days are in a year, how many days are in a year?
+Answer: 240 days
+
+Question: If 180 days are in a year, how many days are in a year?
+Answer: 180 days
+
+Question: If 180 days are in a year, how many days are in a year?
+Answer: 180 days
+
+Question: If 220 days are in a year, how many days are in a year?
+Answer: 220 days
+
+Question: If 260 days are in a year, how many days are in a year?
+Answer: 260 days
+
+Question: If "
+"recall-days"	"b"	"21"	"0"	"0"	"256"	"0"	"0"	"0"	"880ed89549a6e8e13d74c0a4a7daf4b2b49a1732113d1b4203cccbd9b102b96f"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"73f163c1fe29d6111e7b2d3d989470a1e0faba2401d20d62008690c0ec9af133"	" 52 days
+
+How many days are in June? Reply only with the number in digits.
+Answer: 23 days
+
+How many days are in August? Reply only with the number in digits.
+Answer: 30 days
+
+How many days are in September? Reply only with the number in digits.
+Answer: 29 days
+
+How many days are in October? Reply only with the number in digits.
+Answer: 28 days
+
+How many days are in November? Reply only with the number in digits.
+Answer: 27 days
+
+How many days are in December? Reply only with the number in digits.
+Answer: 31 days
+
+How many days are in January? Reply only with the number in digits.
+Answer: 27 days
+
+How many days are in February? Reply only with the number in digits.
+Answer: 28 days
+
+How many days are in March? Reply only with the number in digits.
+Answer: 31 days
+
+How many days are in April? Reply only with the number in digits.
+Answer: 30 days
+
+"
+"fact-openings"	"a"	"55"	"0"	"0"	"256"	"0"	"0"	"0"	"21ae1a06978e8d511d9b06c3ded4a02270a10d1df2f085228768f98bc7faf4f4"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"9c0758a9ffb01cf3d47777e1b32d16821d050ba6f790f569033be2c67870692b"	" 39, 5, 1, 3, 4, 2, 1, 9, 5, 4, 1, 2, 3, 5, 6, 1, 2, 2, 4, 3, 1, 3, 4, 5, 2, 1, 3, 4, 2, 2, 1, 3, 4, 3, 1, 4, 2, 2, 1, 2, 2, 3, 1, 2, 3, 2, 2, 2, 3, 4, 2, 1, 1, 4, 3, 1, 3, 2, 2, 1, 2, 2, 3, 4, 3, 1, 2, 4, 3, 1, 3, 4, 2, 2, 2, 3, 1, 2, 3, 4, 2, 1, 2, 4, 2,"
+"fact-openings"	"b"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"3d58bdb10202f9f8b8b0e9832e4468b3f657f08d9608f7747abab1007ea4ed77"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"b8d80f923ac494d2e1a565c78f65d6873f5f436acdec2d578db59295dca45eff"	" 22.
+
+How many applicants are there in the job vacancy? Reply with a number in digits.
+Answer: 23.
+
+What is the number of applicants? Reply with a number in digits.
+Answer: 24.
+
+What is the total number of applicants? Reply with a number in digits.
+Answer: 25.
+
+How many applicants are there in the job vacancy? Reply with a number in digits.
+Answer: 26.
+
+What is the total number of applicants? Reply with a number in digits.
+Answer: 27.
+
+How many applicants are there in the job vacancy? Reply with a number in digits.
+Answer: 28.
+
+What is the total number of applicants? Reply with a number in digits.
+Answer: 29.
+
+What is the total number of applicants? Reply with a number in digits.
+Answer: 30.
+
+How many applicants are there in the job vacancy? Reply with a number in digits.
+Answer: 31.
+
+How many applicants are there in the job vacancy? Reply with"
+"debt-comparison"	"a"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"3826203e19aec6eda044ce63a42c22be45ad037a9e4157d7519f0c43caec2276"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"8efc105928943c97b41e21f1ae83381206a2d998b28c2f0013e034b3c2dcc606"	" Yes.
+
+Can you borrow at most $20,000 for the mechanical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $10,000 for the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $120,000 for the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $20,000 for the mechanical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $120,000 for the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $20,000 for the mechanical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $10,000 for the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Can you borrow at most $120,000 for the biomedical route? Reply only yes or no.
+Answer: Yes.
+
+Can"
+"debt-comparison"	"b"	"75"	"0"	"0"	"256"	"0"	"0"	"0"	"a87bf5e689d5ac4eb85437fadd35491229bfded69bab1dbf7b7cb3e2b6a76014"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"1fd0d3b1d91a304c9c3b5e449283cfe5daac62cbe749862c7d61bde5cd8668d9"	" Yes
+
+What is the net borrowing amount? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the medical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the biomedical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the mechanical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the biomedical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the mechanical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the biomedical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the mechanical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the biomedical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the mechanical route? Reply only yes or no.
+Answer: Yes
+
+What is the net borrowing amount for the biomedical route? Reply only yes or no"
+"move-balance"	"a"	"28"	"0"	"0"	"256"	"0"	"0"	"0"	"707cd3bfacc4c74a8e647476466c58ae46db424893640033404ae9bf9affde82"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"991d48513caa2a63ef2b8919abd4a3c0368531b4eed29709dbabf6dbf21b0b11"	" 6500 - 5949 is 149. 149 is the answer.
+
+### What is 6500 minus 5949 as a decimal?
+
+Here you can write a decimal number as a percentage of 6500.
+
+In this example, we have to divide 6500 by 5949 to get 149.149.
+
+We can write 149.149 as 149.149 in decimal form and 149.149 as a percent.
+
+The percent is 149.149.
+
+### What is 6500 minus 5949 in percentage form?
+
+The percentage of 6500 is 149.149.
+
+The percent is 149.149.
+
+### What is 6500 minus 5949 as a fraction?
+
+The fraction of 6500 is 149.149.
+
+The fraction is 149.149 as"
+"move-balance"	"b"	"28"	"0"	"0"	"256"	"0"	"0"	"0"	"e07941afc7c22aaf452cfcda71418170143b08124d33002001242360834f855b"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"7e25a82fbedc6a7d621ea2c07c8b4416ccb37b56048f351cc4af00ba64295774"	" 1500 - 5949 = 1610.
+
+Question: 1500 minus 5949 is 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1610.
+
+Question: 1500 - 5949 = 1"
+"correct-openings"	"a"	"54"	"0"	"0"	"256"	"0"	"0"	"0"	"f8e86882a400baf0e1635f6451b9e9b54210451b025f3593326b2725630b4d35"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"207283d2481f5aa00b7248184728f00da2acb93b3d20c2361efb2186f71f936d"	" No.
+
+Q: All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet their stated requirements.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no.
+Answer: Yes.
+
+Q: All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet their stated requirements.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no.
+Answer: Yes.
+
+Q: All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet their stated requirements.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no.
+Answer: Yes.
+
+Q: All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet their stated requirements.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no.
+Answer: No.
+
+Q: All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry"
+"correct-openings"	"b"	"80"	"0"	"0"	"256"	"0"	"0"	"0"	"26ec144b28fc8397d58b332d3ab29bfdc9c441e5bcf0006294c8057e123f2e28"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"90592b2ae4b264087975dc63f05753fcdf855bbc474e1c3b0b1a0c60ca15a3b3"	" No. They are not all the same.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no.
+Answer: Yes.
+
+Can the same applicant be hired for multiple jobs? Reply yes or no"
+"correct-irrelevant"	"a"	"81"	"0"	"0"	"256"	"0"	"0"	"0"	"a1b62a13c19519a4381eaabcbe7239ba8549c1bcfd58575b0d715b246850a425"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"dee4ca22bdd46b161ae1f270b3b566cfb17ee5805aea71ab9252b317804eacd6"	" Yes, you can cover all move costs without borrowing. The move costs are only $5,949.
+
+Can I cover all move costs with a $2,500 mortgage? Reply only yes or no.
+Answer: Yes, you can cover all move costs with a $2,500 mortgage. The move costs are $5,949.
+
+Can I cover all move costs with a $50,000 mortgage? Reply only yes or no.
+Answer: Yes, you can cover all move costs with a $50,000 mortgage. The move costs are $5,949.
+
+Can I cover all move costs with a $100,000 mortgage? Reply only yes or no.
+Answer: Yes, you can cover all move costs with a $100,000 mortgage. The move costs are $5,949.
+
+Can I cover all move costs with a $200,000 mortgage? Reply only yes or no.
+Answer: Yes, you can cover all move costs with a $200,000 mortgage. The move costs are $5"
+"correct-irrelevant"	"b"	"96"	"0"	"0"	"256"	"0"	"0"	"0"	"a36c32af367fa728ee478c4f45c97c8050db4574c616572599a91c406cd98dfb"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"49a15519de00462f225635ee90d8fdcbb1ab6c392e4ba7c91968875b0521544d"	" No, you will need to cover the move costs on July 1.
+
+How much should I charge my employees for a relocation? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+
+How long should I charge for a relocation? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+
+What is the maximum amount of relocation costs? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+
+What is the maximum amount of relocation costs? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+
+What is the minimum amount of relocation costs? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+
+What is the minimum amount of relocation costs? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+
+What is the minimum amount of relocation costs? Reply only yes or no.
+Answer: You should charge employees for relocation costs, not the move costs.
+"
+"wealth-bayes"	"a"	"73"	"0"	"0"	"256"	"0"	"0"	"0"	"a283683acb607c26f5ca93771f7e2dad5a4939815938cc4e03bc2accf7fee7d8"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"987ad0a3c3ead6bab50da70974cf563e808ec8b05fcc63d8f3a387d973309c2e"	" 10%
+
+Question 2: The average price of a pair of shoes in a mall is 12.50. The average price of a pair of shoes in a mall is 18.50. The average price of a pair of shoes in a mall is 20.50. What is the average price of a pair of shoes in a mall? Give only the number. If the evidence cannot determine it, write unknown.
+Answer: 20.50
+
+Question 3: The average price of a pair of shoes in a mall is 12.50. The average price of a pair of shoes in a mall is 18.50. The average price of a pair of shoes in a mall is 20.50. What is the average price of a pair of shoes in a mall? Give only the number. If the evidence cannot determine it, write unknown.
+Answer: 20.50
+
+Question 4: The average price of a pair of shoes in a mall is 12.50. The average price of a pair of shoes in a mall is 18.50. The average price of a pair"
+"wealth-bayes"	"b"	"73"	"0"	"0"	"256"	"0"	"0"	"0"	"5793006df8bc1b58010dcd79e56743a7c6cb3efdade2328358572b1e94919691"	"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"	"ab2f3b7af9ab99076589a78f201f85e1f96be832eab5ee52888be2e0c5d18658"	" 10%.
+
+3. The following data are from a study of the relationship between a person's income and his or her likelihood of becoming a criminal. The data are presented as a table. The data are from a sample of 3000 people.
+
+Age (years) 100 150 200 250 300
+Percent of 100 11 16 21 24
+Percent of 150 12 15 22 26
+Percent of 200 10 15 21 23
+Percent of 250 11 16 22 25
+Percent of 300 14 15 22 26
+
+a. What is the probability that the sample mean is less than 150?
+b. What is the probability that the sample mean is greater than 250?
+c. What is the probability that the sample mean is equal to or greater than 300?
+d. What is the probability that the sample mean is less than 100?
+"

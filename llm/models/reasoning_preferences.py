@@ -36,7 +36,8 @@ def run(args):
     assets = verify_cpu_model(spec, args.weights)
     tok = AutoTokenizer.from_pretrained(args.weights, local_files_only=True)
     model = AutoModelForCausalLM.from_pretrained(
-        args.weights, local_files_only=True, dtype=torch.bfloat16, attn_implementation="sdpa")
+        args.weights, local_files_only=True, dtype=getattr(torch, args.dtype),
+        attn_implementation="sdpa")
     trial = Preference(model, tok)
     rows = list(alternatives(choose(args.suite)))
     results = []
@@ -83,6 +84,7 @@ def run(args):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--model", choices=("pythia-14m", "smol"), required=True)
+    p.add_argument("--dtype", choices=("bfloat16", "float32"), default="bfloat16")
     p.add_argument("--weights", type=Path, required=True)
     p.add_argument("--suite", choices=("pilot", "full"), default="pilot")
     p.add_argument("--out", type=Path, required=True)

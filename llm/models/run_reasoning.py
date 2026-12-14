@@ -105,7 +105,8 @@ def run(args):
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(
-        args.weights, local_files_only=True, dtype=torch.bfloat16, attn_implementation="sdpa").eval()
+        args.weights, local_files_only=True, dtype=getattr(torch, args.dtype),
+        attn_implementation="sdpa").eval()
     eos = model.generation_config.eos_token_id
     stops = {eos} if isinstance(eos, int) else set(eos)
     rows = choose(args.suite)
@@ -178,6 +179,7 @@ def run(args):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--model", choices=MODELS, required=True)
+    p.add_argument("--dtype", choices=("bfloat16", "float32"), default="bfloat16")
     p.add_argument("--weights", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--suite", choices=("pilot", "full"), default="pilot")
