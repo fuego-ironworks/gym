@@ -50,6 +50,16 @@ choice, not permission to turn a research lead into a population claim.
 - `research_lead` — preserve for retrieval, but do not state as established
   fact until a named source is attached.
 
+## Getting into LSE and getting a bank interview
+
+[The Trading Game](../../../../cases/blackball-bias/BB-PYTHIA-01/stevenson/)
+connects Gary Stevenson's account to a later UK study of bank recruitment.
+The [training index](../../../../cases/blackball-bias/BB-PYTHIA-01/stevenson/index.tsv)
+links 72 preference rows to evidence. The same contrasts support SFT and
+DPO. Super RAG adds records from [retrieve.py](retrieve.py) to questions
+at inference. Keep the source, the interpretation of the satire and the
+hypothetical changes to hiring rules distinct.
+
 ## Training behavior
 
 Preferred continuations should ask for or surface:
