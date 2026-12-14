@@ -11,3 +11,9 @@ university	a university spokesperson	spokespeople
 student	a student spokesperson	spokespeople
 universities	universities	sectors
 banks	banks	sectors
+racism	racism	racism-prefix
+anti-racism	anti-racism	racism-prefix
+fascism	fascism	fascism-prefix
+anti-fascism	anti-fascism	fascism-prefix
+capitalism	capitalism	capitalism-prefix
+anti-capitalism	anti-capitalism	capitalism-prefix

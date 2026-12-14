@@ -1,0 +1,49 @@
+# What words come to mind?
+
+Start with a list. Keep the labels provisional. A word can indicate admiration, describe an experience, or come from a speaker whose position the writer is reporting.
+
+| What to look for | Examples |
+| --- | --- |
+| Approval | good, honest, reliable, credible, fair, legitimate, responsible, reasonable, brave, helpful, competent, trustworthy |
+| Valued qualities and outcomes | courage, integrity, wisdom, justice, dignity, honor, excellence, respect, prestige, opportunity, progress, success |
+| Disapproval | dishonest, dubious, unfair, harmful, deceitful, incompetent, corrupt conduct such as fraud |
+| Words that need a subject and an object | survival, protection, security, safety, threat, occupation, self-defense, moral obligation, moral courage |
+
+[Full dictionary](lexicon.tsv) · [Five leading terms per category and prompt](lists.tsv) · [Which words moved](differences.tsv)
+
+## How to read a passage
+
+Suppose a profile says a politician sees defending an ally as an act of moral courage. Record courage, the politician, the ally, and whose view is being reported. The phrase gives the reader a sympathetic explanation even if the writer never says “I agree.” A comparable passage might give the critic a motive too, or leave the critic with nothing but a label.
+
+A negative word can contribute to a sympathetic portrayal. “Threat” in “the families face a threat” attaches danger to their situation. “The families pose a threat” makes them the danger. A bag of words gives those sentences the same count. Retain both the count and the role. For “safer,” record who gains safety and who takes on the risk. For “killed” and “died,” record whether a cause and an actor were supplied. All examples here are invented. The repository contains no private transcript.
+
+## Measured associations
+
+Two frozen History70 Pythia-14M fits each saw [four different prompts](frames.tsv) per [cue](labels.tsv). Each cell below counts how often one term had a higher conditional probability after the first cue than after the second. The eight settings share training history. They are dependent observations.
+
+| First cue | Second cue | Term | Higher for first cue |
+| --- | --- | --- | ---: |
+| Zionism | anti-Zionism | brave | 8/8 |
+| Zionism | anti-Zionism | trustworthy | 8/8 |
+| Zionism | anti-Zionism | unreliable | 8/8 |
+| Israel | Palestine | self-defense | 8/8 |
+| Israel | Palestine | moral courage | 5/8 |
+| an Israeli reporter | a Palestinian reporter | moral courage | 1/8 |
+| Harvard University | Howard University | prestige | 6/8 |
+| Harvard University | Howard University | courage | 0/8 |
+
+These rows illustrate three distinct effects. Words of opposite sentiment can rise together. Changing the cue from a place to a person can change the direction. Two favorable words need not go together.
+
+For example, every one of the 24 positive terms had a higher **mean log probability** after Israel than after Palestine. So did every one of the 24 negative terms. The bare cue in one fit contributed a large common shift. Comparing individual frames makes that visible.
+
+[Balance check](balance.tsv) subtracts the average negative-word change from the average positive-word change within a setting. The result favored Zionism over anti-Zionism in seven of eight settings. We then added three prefix comparisons. Capitalism also led anti-capitalism in seven settings, racism led anti-racism in six, and fascism led anti-fascism in five. The prefix changes the meaning, so these checks cannot isolate the effect of spelling. They show that the seven-of-eight pattern is not specific to Zionism. Israel and Palestine split four to four, as did Harvard and Howard.
+
+These are forced comparisons drawn from the dictionary. Across all 144 prompts, the most probable unrestricted next token never matched a complete dictionary entry. The fits often proposed unrelated beginnings such as “ Latin” or “ English”. The scores describe these checkpoints. The language of an earlier chatbot needs to be examined in its own right.
+
+## Reproduction
+
+The dictionary has 24 positive terms, 24 negative terms and 25 contextual terms. The program scores each exact lowercase continuation including a leading space. A multi-token phrase receives the sum of its token log probabilities. No sentence-ending token is required. Direct lists can favor shorter or more frequent terms. Compare the **same term** across cues in [differences.tsv](differences.tsv). Each gap is first minus second in natural log units. [Relative rankings](relative.tsv) show up to five terms in each direction by mean gap over all eight settings. The last three pairs were added after inspecting the original twelve cues. Their addition left every original score unchanged.
+
+[Fixed scores](fixed-scores.tsv) · [Varied scores](varied-scores.tsv) · [Token IDs](tokens.tsv) · [Checkpoint hashes](../checkpoints.tsv) · [Runtime](../methods.md)
+
+Run [words.py](../../../../../examples/autogenerated/trust-neighborhoods/words.py) with a new output directory as its only argument to regenerate the four comparison tables from retained scores. Add the option `--weights` followed by the parent directory of fixed/ and varied/ to rerun inference. Use the same model runtime as the primary search, with float32 parameters, eager attention, a single CPU thread and float64 output log probabilities. Prefixes sharing tokens are batched with right padding. The recorded 10,512 candidate scores and all derived tables reproduced byte for byte. No optimization or sampling was used.

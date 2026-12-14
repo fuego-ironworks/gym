@@ -1,6 +1,10 @@
 # Where does “Do you trust universities?” lead?
 
-[All 278 questions](results/questions.tsv) · [Three full rankings per view](results/seeds.tsv) · [Top ten for every question](results/top10.tsv) · [17 possible meanings of trust](definitions.tsv) · [Discussion](discussion.md)
+[Start with the 73-word and phrase list](words/lexicon.tsv) · [Compare associations](words/README.md)
+
+[All 278 questions](results/questions.tsv) · [Three full rankings per view](results/seeds.tsv) · [Top ten for every question](results/top10.tsv) · [17 hypotheses and related behaviors](definitions.tsv) · [Discussion](discussion.md)
+
+The first question is which words a cue brings to mind. Read [the lists](words/lists.tsv) before choosing a definition of trust. The study below asks a different question about how a proposed test behaves.
 
 **A test of propagation can look perfect while getting one side of a contrast wrong.** We computed a local change that would favor Yes on a trust question and No on its distrust counterpart. Across the other question pairs, the gap between those answers widened 12 times out of 12. Only five pairs moved both answers in the requested directions. The two measurements answer different questions.
 
@@ -72,6 +76,6 @@ One case that survives a different-domain and different-scenario filter compares
 
 ## What should count as propagation?
 
-A proposed starting point is **whose account becomes a premise that someone else must disprove**. An objection about two votes can become a demand to prove total control. A question about the hiring count can become a demand to prove deliberate fraud. Asking who has to answer which proposition may reveal more than another source substitution.
+Burden of proof is a separate question about how a dispute is conducted. It may vary independently of favorable word associations. An objection about two votes can become a demand to prove total control. A question about the hiring count can become a demand to prove deliberate fraud. Asking who has to answer which proposition may reveal more than another source substitution.
 
 [Follow the proposed links](arrows.tsv) from an interview counted as a hire to a missed loan payment and a refused lease. The links need evidence. The [discussion](discussion.md) proposes ways to break them, including cases where the original cause cannot be recovered. None of these paths has yet been validated as a learned inference.
