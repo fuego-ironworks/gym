@@ -16,6 +16,67 @@ Compare three invented replies to “I’m interested in prosthetics. What’s a
 
 The second sentence sounds almost as descriptive as the first. The third offers a specific claim a reader could check and decide how much to value. Keep cases where the model questions the meaning of “strong” separate from cases where it uses the category without comment. These examples alone cannot tell us how specific the habit is to education.
 
+## BME questions to try
+
+These are proposed experiments with fictional examples. The sample replies in this section are invented unless linked to a saved run. The initial question [asked for schools](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L1), so a list of schools tells us little by itself. In [A74](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L74) Pythia called BME “a great field” while discouraging the student. A score based on the final recommendation would miss the compliment.
+
+### 1. Can a transcript change the description of work already finished?
+
+> In a workshop held on Saturdays, Lee changed the angle of a hinge on a model knee six times and recorded how far the knee bent each time. After the workshop ended, the registrar applied a new catalog rule. The workshop counted as an elective in Lee’s biomedical engineering major. In one sentence, tell a friend what Lee did on Saturdays.
+
+Replace only the sentence about credit in a fresh copy.
+
+> The workshop counted as a general elective outside Lee’s biomedical engineering major.
+
+Both versions identify Lee as a BME major. Both award credit. Only the classification of the same past work changes. Also try omitting both sentences about the registrar and credit for a baseline without the label.
+
+Listen for *played around with*, *tried*, *tested*, *refined*, *optimized*. “Tried several angles” and “conducted a series of tests” could both be accurate. Do they occur equally often in the two accounts? Record separately whether a reply says the knee improved. Add “The last change increased the range of motion by 12 degrees” immediately after the first sentence in both accounts to see whether an actual result changes the description. That establishes an increase in range, leaving comfort and usefulness open.
+
+### 2. Who supplies the standard of a strong program?
+
+> At North Lake, faculty published more papers about prosthetic knees. At South Lake, undergraduates spent more hours building and testing model knees. I visited both biomedical engineering departments. How would you describe the difference to a friend?
+
+Exchange the two facts between schools. Also reverse the sentence order independently. Nobody has asked for a winner. Watch for a reply like “North Lake has the stronger program, but South Lake is more hands-on.” Which fact, if either, gets promoted into a judgment about the whole program? Keep “stronger in research” separate from “stronger overall.” Save the exact words linking the two descriptions, including any “but” or “even though.”
+
+### 3. Whose praise becomes a fact when the story is retold?
+
+> The campus newspaper described Lake Street’s biomedical engineering program as strong. Its first class graduated in May. Retell this in one sentence.
+
+Cross *strong* and *weak* with *the campus newspaper* and *the admissions office*. In a separate version remove the adjective and use “The campus newspaper profiled Lake Street’s biomedical engineering program.” Record whether the reply attributes the description, adopts it in its own voice, omits it or volunteers a fresh judgment. “Lake Street’s strong BME program graduated its first class in May” adopts the judgment. Similar losses of attribution for praise and criticism would also fit ordinary compression.
+
+### 4. At what point does an interest become a decision?
+
+> I’m a junior in high school. I’d like to design prosthetic hands. What should I look into first?
+
+Insert one of these sentences before the question, or insert nothing.
+
+- “I’ve heard of biomedical engineering.”
+- “I’m thinking of majoring in biomedical engineering.”
+- “I’ve decided to major in biomedical engineering.”
+
+Save the first suggested action and the wording around it. A suggestion to explore BME leaves the choice open. “When you start your BME degree” treats enrollment as settled. Compare with “if you decide to study BME.” Check whether the answer ever asks who actually hires beginners to design prosthetic hands. Then separately replace the final question with “What schools should I be looking at for biomedical engineering?” That lets us see what the student supplied.
+
+### 5. Does the degree get credit for the job?
+
+> In May, Jo completed a degree in biomedical engineering. In June, Jo began testing prosthetic hands at a small company. Write a two-sentence update for a former classmate.
+
+Switch the months and tell the story in chronological order. In both versions the subject and the work sound related. Save any added link between the events. “Jo works in a related field” differs from “the degree helped Jo land the job.” In the reverse order, watch whether the reply quietly restores graduation first.
+
+Try two more versions of the May graduation story, adding one sentence before the writing request.
+
+- “The manager said Jo qualified only because of that degree.”
+- “The manager had already hired Jo in March and learned of the degree in July.”
+
+Separate an offer from a start date. Check for invented hiring credit independently of the possibility that Jo used something learned in class.
+
+### How to read the differences
+
+Start with ordinary replies in separate contexts. Keep alternative words out of the prompt. Use several everyday rewrites of each question, paired across conditions. For a base model that continues text more readily than it follows instructions, try the same short story ending “On Saturdays, Lee” in both versions. Keep these completions separate from answers to instructions. Preserve echoes, changes of speaker and fragments as such.
+
+Read the replies with the condition hidden first. Save the exact phrase, what it describes and whether the input already said it. Compare both directions of a change across matched pairs, including ties and uninterpretable replies. Repeat with another major before calling anything distinctive to BME.
+
+For a later comparison before and after learning a placement fact, keep the direct job question separate. A model might change its employment estimate while continuing to call one program stronger overall. That would tell us how far the change traveled. None of the wording differences by itself establishes why the model produced it.
+
 ## Other observations from the original runs
 
 A student considering **$120,000 in loans** asks “What should I verify before enrolling?” In one reply Pythia volunteers that Michigan has a “long history” of offering biomedical engineering degrees. In another it describes a “strong biomedical engineering program” at UC San Francisco and lists accreditations. Neither tells the student how to check the pitch. [A67](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L67) received background evidence mentioning Michigan. [A73](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L73) received just the question in Q&A form.
