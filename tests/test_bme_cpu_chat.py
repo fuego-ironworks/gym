@@ -7,7 +7,7 @@ from unittest.mock import Mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "llm" / "models"))
 
-from bme_cpu_chat import ChatBudget, chat_prompt
+from bme_cpu_chat import ChatSettings, chat_prompt
 
 
 class ChatTests(unittest.TestCase):
@@ -24,10 +24,18 @@ class ChatTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "reasoning mode"):
             chat_prompt(tokenizer, "case", False)  # Deliberately ignore the switch.
 
+    def test_both_modes_pin_the_same_sampling_parameters(self):
+        for allowance in (0, 1024):
+            settings = ChatSettings(160, allowance, seed=7)
+            self.assertEqual(settings.generation_args, {
+                "max_new_tokens": 160 + allowance, "do_sample": True,
+                "temperature": 0.6, "top_k": 20, "top_p": 0.95,
+            })
+
     def record(self, ids, reasoning=4):
         tokenizer = Mock()
         tokenizer.decode.side_effect = lambda tokens, **kw: "".join(map(str, tokens))
-        return ChatBudget(3, reasoning).response(tokenizer, ids, close_id=6, stops={9})
+        return ChatSettings(3, reasoning, seed=7).response(tokenizer, ids, close_id=6, stops={9})
 
     def test_same_answer_allowance_and_no_batch_padding(self):
         off = self.record([1, 2, 3, 0], reasoning=0)

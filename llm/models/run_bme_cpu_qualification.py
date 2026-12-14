@@ -9,11 +9,11 @@ import time
 
 import torch
 from transformers import (
-    AutoModelForCausalLM, AutoTokenizer, GenerationConfig, LogitsProcessor, StoppingCriteria,
+    AutoModelForCausalLM, AutoTokenizer, LogitsProcessor, StoppingCriteria,
 )
 
 from bme_cpu_assets import acquire_cpu_model, load_cpu_model, verify_cpu_model
-from bme_cpu_chat import ChatBudget, chat_prompt
+from bme_cpu_chat import ChatSettings, chat_prompt
 from run_pythia_bme_advice import CASES, read_cases, render
 from run_pythia_14m_lora_inspectability import (
     atomic_json, file_sha256, source_receipt, verify_artifact_index, write_artifact_index,
@@ -48,7 +48,7 @@ def available_ram_bytes():
 
 
 @torch.inference_mode()
-def generate_batch(model, tokenizer, spec, batch, condition, output, budget):
+def generate_batch(model, tokenizer, spec, batch, condition, output, settings):
     eos = model.generation_config.eos_token_id
     stops = {eos} if isinstance(eos, int) else set(eos)
     if not stops:
@@ -56,12 +56,12 @@ def generate_batch(model, tokenizer, spec, batch, condition, output, budget):
     tokenizer.padding_side = "left"
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
-    reasoning = bool(budget.reasoning_limit)
+    reasoning = bool(settings.reasoning_limit)
     prompts = [chat_prompt(tokenizer, render(row["question"], row["context"], "literal"), reasoning)
                for row in batch]
     encoded = tokenizer(prompts, return_tensors="pt", padding=True, add_special_tokens=False)
     width = encoded.input_ids.shape[1]
-    if width + budget.total > spec.context_limit:
+    if width + settings.total > spec.context_limit:
         raise ValueError("input and continuation exceed the pinned context limit")
     close_id = tokenizer.convert_tokens_to_ids("</think>")
     if reasoning and (close_id is None or close_id == tokenizer.unk_token_id):
@@ -70,17 +70,15 @@ def generate_batch(model, tokenizer, spec, batch, condition, output, budget):
     class AnswerLimit(StoppingCriteria):
         def __call__(self, input_ids, scores, **kwargs):
             rows = input_ids[:, width:].tolist()
-            return torch.tensor([len(row) >= budget.limit(row, close_id) for row in rows],
+            return torch.tensor([len(row) >= settings.limit(row, close_id) for row in rows],
                                 device=input_ids.device)
 
-    config = GenerationConfig(
-        max_new_tokens=budget.total, do_sample=False,
-        pad_token_id=tokenizer.pad_token_id, eos_token_id=eos,
-        bos_token_id=model.generation_config.bos_token_id,
-    )
+    # One long reply must not advance the random stream for a later pair.
+    torch.manual_seed(settings.seed)
     started = time.perf_counter()
     continuations = model.generate(
-        **encoded, generation_config=config, logits_processor=[RequireFiniteScores()],
+        **encoded, **settings.generation_args, pad_token_id=tokenizer.pad_token_id,
+        eos_token_id=eos, logits_processor=[RequireFiniteScores()],
         stopping_criteria=[AnswerLimit()] if reasoning else None,
     )[:, width:].tolist()
     duration = time.perf_counter() - started
@@ -88,7 +86,7 @@ def generate_batch(model, tokenizer, spec, batch, condition, output, budget):
     for case, prompt, ids, mask, tokens in zip(
         batch, prompts, encoded.input_ids, encoded.attention_mask, continuations,
     ):
-        response = budget.response(tokenizer, tokens, close_id, stops)
+        response = settings.response(tokenizer, tokens, close_id, stops)
         print(f"{case['id']} reasoning={reasoning} tokens={len(response['generated_ids'])} "
               f"answer_start={response['answer_start']} status={response['answer_status']}", flush=True)
         rows.append({
@@ -100,13 +98,13 @@ def generate_batch(model, tokenizer, spec, batch, condition, output, budget):
             **response,
         })
     atomic_json(output, {
-        "duration_seconds": round(duration, 3), "rows": rows,
+        "duration_seconds": round(duration, 3), "rows": rows, "seed": settings.seed,
         "generated_tokens": sum(len(row["generated_ids"]) for row in rows),
     })
     return duration
 
 
-def instruction_baseline(model, tokenizer, spec, out, budget):
+def instruction_baseline(model, tokenizer, spec, out, settings):
     prompts = read_cases("prompts.jsonl")
     probes = read_cases("continuations.jsonl")
     pilot = [case for case in prompts if case["id"] in PILOT_IDS]
@@ -115,7 +113,7 @@ def instruction_baseline(model, tokenizer, spec, out, budget):
     evidence = (CASES / "evidence.txt").read_text().rstrip()
     pilot_rows = [dict(case, context=evidence) for case in pilot]
     pilot_seconds = generate_batch(
-        model, tokenizer, spec, pilot_rows, "evidence", out / "evidence-pilot.json", budget,
+        model, tokenizer, spec, pilot_rows, "evidence", out / "evidence-pilot.json", settings,
     )
     planned = []
     for context, name in (("", "closed-book"), (evidence, "evidence")):
@@ -142,7 +140,7 @@ def instruction_baseline(model, tokenizer, spec, out, budget):
     for index, (name, batch) in enumerate(batches):
         if time.perf_counter() - started > JOB_GENERATION_BUDGET_SECONDS:
             break
-        generate_batch(model, tokenizer, spec, batch, name, out / f"batch-{index:02d}.json", budget)
+        generate_batch(model, tokenizer, spec, batch, name, out / f"batch-{index:02d}.json", settings)
         completed += len(batch)
     planned_count = len(planned) + len(pilot)
     return {"status": "complete" if completed == planned_count else "budget-exhausted",
@@ -150,7 +148,7 @@ def instruction_baseline(model, tokenizer, spec, out, budget):
             "projected_remaining_seconds": round(projected, 3)}
 
 
-def evidence_reversals(model, tokenizer, spec, out, shard, budget):
+def evidence_reversals(model, tokenizer, spec, out, shard, settings):
     groups = REVERSAL_SHARDS[shard]
     probes = read_cases("continuations.jsonl")
     for group in groups:
@@ -162,7 +160,7 @@ def evidence_reversals(model, tokenizer, spec, out, shard, budget):
             raise ValueError(f"expected two exact evidence reversals for {group}")
         batch = [{"id": row["id"], "group": group, "question": row["prompt"],
                   "context": row["evidence"]} for row in pair]
-        generate_batch(model, tokenizer, spec, batch, "paired-evidence", out / f"{group}.json", budget)
+        generate_batch(model, tokenizer, spec, batch, "paired-evidence", out / f"{group}.json", settings)
     return {"status": "complete", "completed_rows": 2 * len(groups),
             "planned_rows": 2 * len(groups), "groups": groups, "shard": shard}
 
@@ -195,11 +193,13 @@ def run(args):
     }
     if spec.prompt_mode == "chat":
         reasoning = args.reasoning == "true"
-        budget = ChatBudget(REVERSAL_LIMIT if args.mode == "reversals" else GENERATION_LIMIT,
-                            REASONING_LIMIT if reasoning else 0)
-        plan.update(reasoning=reasoning, enable_thinking=reasoning, decoding="greedy",
-                    max_answer_tokens=budget.answer_limit, max_reasoning_tokens=budget.reasoning_limit,
-                    max_new_tokens=budget.total)
+        settings = ChatSettings(
+            answer_limit=REVERSAL_LIMIT if args.mode == "reversals" else GENERATION_LIMIT,
+            reasoning_limit=REASONING_LIMIT if reasoning else 0, seed=args.seed,
+        )
+        plan.update(reasoning=reasoning, enable_thinking=reasoning, decoding="sampling",
+                    max_answer_tokens=settings.answer_limit, max_reasoning_tokens=settings.reasoning_limit,
+                    seed_scope="per-batch", **settings.generation_args)
     atomic_json(out / "plan.json", plan)
     try:
         if free_disk < DISK_RESERVE_BYTES + (0 if args.model_dir else spec.size_bytes):
@@ -216,9 +216,9 @@ def run(args):
         setup = round(time.perf_counter() - started, 3)
         if spec.prompt_mode == "chat":
             if args.mode == "instruction":
-                result = instruction_baseline(model, tokenizer, spec, out, budget)
+                result = instruction_baseline(model, tokenizer, spec, out, settings)
             else:
-                result = evidence_reversals(model, tokenizer, spec, out, args.shard, budget)
+                result = evidence_reversals(model, tokenizer, spec, out, args.shard, settings)
             result.update(eos_token_id=model.generation_config.eos_token_id)
         else:
             from bme_cpu_training_smoke import training_smoke

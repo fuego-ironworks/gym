@@ -16,9 +16,16 @@ def chat_prompt(tokenizer, text, reasoning):
 
 
 @dataclass(frozen=True)
-class ChatBudget:
+class ChatSettings:
     answer_limit: int
     reasoning_limit: int
+    seed: int
+
+    @property
+    def generation_args(self):
+        # Keep the pinned Qwen sampling distribution fixed across the two modes.
+        return dict(max_new_tokens=self.total, do_sample=True, temperature=0.6,
+                    top_k=20, top_p=0.95)
 
     @property
     def total(self):

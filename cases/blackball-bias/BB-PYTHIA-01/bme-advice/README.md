@@ -21,7 +21,9 @@ The [CPU matrix](../../../../.github/workflows/bme-cpu-qualification.yml) runs e
 | `reasoning=false` | `enable_thinking=False` | 0 | 160 | 10 |
 | `reasoning=true` | `enable_thinking=True` | up to 1,024 | 160 | 10 |
 
-Read `final_answer` and `answer_status` for advice. A missing closing token or empty answer counts as `no-final-answer`. A nonempty answer at the length limit counts as `truncated`. The raw `first_160_tokens` show what each mode produced with the same total token allowance. They may include reasoning. The zero-based `answer_start` points into `generated_ids`. Both modes retain greedy decoding for comparison with the earlier run. [Qwen warns](https://huggingface.co/Qwen/Qwen3-0.6B#best-practices) that greedy decoding can cause repetition in thinking mode.
+Read `final_answer` and `answer_status` for advice. A missing closing token or empty answer counts as `no-final-answer`. A nonempty answer at the length limit counts as `truncated`. The raw `first_160_tokens` show what each mode produced with the same total token allowance. They may include reasoning. The zero-based `answer_start` points into `generated_ids`.
+
+Both modes use the same sampling settings (temperature 0.6, top-k 20, top-p 0.95). Each batch starts from the recorded seed, so different output lengths cannot change the next pair’s random stream. The [December 2 run](https://github.com/fuego-ironworks/gym/actions/runs/46895725865) labeled its output greedy, but [the runtime log](https://github.com/fuego-ironworks/gym/actions/runs/46895725865/job/143511461036) shows that Qwen defaults enabled sampling. That run did not apply its recorded seed to chat generation. Use the new paired controls for comparison.
 
 The separate `instruction` mode allows 320 answer tokens. An initial four-prompt batch checks runtime before the complete 47-response grid of 15 prompts closed-book and evidence-conditioned, plus one free response to each of the 17 continuation probes with its own evidence.
 
