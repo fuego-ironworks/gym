@@ -4,9 +4,22 @@ These are twelve fictional questions in six pairs. Each question starts a fresh 
 
 ## First batch
 
-**Thinking off, 0 of 12 strict answers, 0 of 6 complete pairs.** Ten replies hit the 24-token limit. The two completed replies both called an identifiable quantity unknown. One concerned the 48-point observed gap, the other the zero adjusted effect. Both versions of the assignment question started by declaring the effect unknown, even under random assignment. The short budget mainly tested compliance with the request for a single answer. These data give no comparison with thinking enabled.
+**Thinking off, 0 of 12 strict answers, 0 of 6 complete pairs.** Ten replies hit the 24-token limit. The two completed replies both called an identifiable quantity unknown. One concerned the 48-point observed gap, the other the zero adjusted effect. Both versions of the assignment question started by declaring the effect unknown, even under random assignment. The short budget mainly tested compliance with the request for a single answer. The first batch alone gives no comparison with thinking enabled.
 
 The [run record](run.tsv) and [replies](replies.tsv) cover the first batch only. The initial runner requested greedy decoding through a generation configuration. Transformers 4.56.2 reported that it reinstated the model's sampling defaults. The record gives the effective settings. The first random seed was unrecorded, so exact replay is unavailable. The source hash identifies that initial runner. The current runner pins the observed sampling settings explicitly, adds a seed and permits individual modes. The original reply bytes and the one-line table have separate digests.
+
+## Recorded replay
+
+In the first Qwen3-0.6B sample, ten replies hit the 24-token limit and two completed replies incorrectly said “unknown.” The initial random seed was unrecorded. I repeated the same twelve questions with seed 42, first with thinking off and then with thinking on. Both modes had 24 tokens to answer. Thinking mode allowed up to 512 additional tokens before the answer.
+
+| Thinking | Correct / 12 | Both correct / 6 | Complete | Truncated | No final answer |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Off | 0 | 0 | 1 | 11 | 0 |
+| On | 0 | 0 | 0 | 0 | 12 |
+
+Each condition is a single sample. The comparison changes both the template and the total token budget. It cannot isolate the role of extra computation. A cutoff before any final answer is different from a completed mistake.
+
+[Replay replies](seed-42/replies.tsv) · [Replay parameters and hashes](seed-42/run.tsv). One seed was set before the two batches. Use both modes in order to reproduce the sampling sequence.
 
 ## Answer key
 

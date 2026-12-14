@@ -72,3 +72,23 @@ class WealthChatTest(unittest.TestCase):
         answer = [8] * ANSWER_LIMIT
         self.assertEqual(split_reply([9] + answer + [0], {0}, 9, 2),
                          ([9] + answer, answer, "truncated"))
+
+    def test_recorded_replay(self):
+        d = MANIFEST.parents[1] / "wealth-bayes/chat/seed-42"
+        with (d / "run.tsv").open(encoding="utf8") as f:
+            meta = dict(csv.reader(f, delimiter="\t"))
+        self.assertEqual(meta["seed"], "42")
+        replies = d / "replies.tsv"
+        self.assertEqual(meta["replies_sha256"], hashlib.sha256(replies.read_bytes()).hexdigest())
+        with replies.open(encoding="utf8") as f:
+            rows = list(csv.DictReader(f, delimiter="\t"))
+        self.assertEqual(len(rows), 24)
+        for idx, row in enumerate(rows):
+            key, case, prompt, expected = questions()[idx % 12]
+            self.assertEqual((row["group"], row["case"], row["target"]), (key, case, expected))
+            self.assertEqual(row["thinking"], str(idx >= 12))
+            self.assertIn(one_line(prompt), row["prompt"])
+            self.assertEqual(int(row["correct"]), correct(row["status"], row["final"], expected))
+            if row["status"] == "no-final-answer":
+                self.assertEqual(row["final"], "")
+                self.assertEqual(row["final_tokens"], "0")
