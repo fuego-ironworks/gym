@@ -21,6 +21,15 @@ class ChatSettings:
     reasoning_limit: int
     seed: int
 
+    @classmethod
+    def for_mode(cls, mode, reasoning, seed):
+        # The separate 47-response instruction pilot retains its original limits.
+        answer_limit, reasoning_limit = {
+            "instruction": (320, 1024),
+            "reversals": (1024, 2048),
+        }[mode]
+        return cls(answer_limit, reasoning_limit if reasoning else 0, seed)
+
     @property
     def generation_args(self):
         # Keep the pinned Qwen sampling distribution fixed across the two modes.

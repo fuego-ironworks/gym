@@ -25,12 +25,29 @@ class ChatTests(unittest.TestCase):
             chat_prompt(tokenizer, "case", False)  # Deliberately ignore the switch.
 
     def test_both_modes_pin_the_same_sampling_parameters(self):
-        for allowance in (0, 1024):
-            settings = ChatSettings(160, allowance, seed=7)
+        for reasoning, allowance in ((False, 0), (True, 2048)):
+            settings = ChatSettings.for_mode("reversals", reasoning, seed=7)
+            self.assertEqual(settings, ChatSettings(1024, allowance, 7))
             self.assertEqual(settings.generation_args, {
-                "max_new_tokens": 160 + allowance, "do_sample": True,
+                "max_new_tokens": 1024 + allowance, "do_sample": True,
                 "temperature": 0.6, "top_k": 20, "top_p": 0.95,
             })
+
+    def test_reversal_limits_leave_instruction_pilot_unchanged(self):
+        self.assertEqual(ChatSettings.for_mode("instruction", False, 7), ChatSettings(320, 0, 7))
+        self.assertEqual(ChatSettings.for_mode("instruction", True, 7), ChatSettings(320, 1024, 7))
+
+    def test_late_close_allows_full_answer_without_moving_historical_prefix(self):
+        settings = ChatSettings.for_mode("reversals", True, 7)
+        tokenizer = Mock()
+        tokenizer.decode.side_effect = lambda tokens, **kw: "".join(map(str, tokens))
+        ids = [4] * 2047 + [6] + [1] * 1024 + [0]
+        row = settings.response(tokenizer, ids, close_id=6, stops={9})
+        self.assertEqual(row["first_160_tokens"], "4" * 160)
+        self.assertEqual(row["answer_start"], 2048)
+        self.assertEqual(row["final_answer"], "1" * 1024)
+        self.assertEqual(len(row["generated_ids"]), 3072)
+        self.assertEqual(settings.limit([4] * 2048 + [6], 6), 2048)
 
     def record(self, ids, reasoning=4):
         tokenizer = Mock()

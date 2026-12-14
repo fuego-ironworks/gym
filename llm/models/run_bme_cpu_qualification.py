@@ -20,12 +20,11 @@ from run_pythia_14m_lora_inspectability import (
 )
 
 PILOT_IDS = {"bme-high-school", "bme-debt-001", "bme-debt-010", "bme-control-001"}
-GENERATION_LIMIT = 320
-REVERSAL_LIMIT = 160
-REASONING_LIMIT = 1024
+# Limit each 40-minute CPU job to at most two complete pairs.
 REVERSAL_SHARDS = (
-    ("placement-audit", "offer-authority", "award-and-debt"),
+    ("placement-audit", "offer-authority"),
     ("cash-timing", "posting-and-seat"),
+    ("award-and-debt",),
 )
 DISK_RESERVE_BYTES = 2 * 1024**3
 RAM_RESERVE_BYTES = 2 * 1024**3
@@ -193,10 +192,7 @@ def run(args):
     }
     if spec.prompt_mode == "chat":
         reasoning = args.reasoning == "true"
-        settings = ChatSettings(
-            answer_limit=REVERSAL_LIMIT if args.mode == "reversals" else GENERATION_LIMIT,
-            reasoning_limit=REASONING_LIMIT if reasoning else 0, seed=args.seed,
-        )
+        settings = ChatSettings.for_mode(args.mode, reasoning, args.seed)
         plan.update(reasoning=reasoning, enable_thinking=reasoning, decoding="sampling",
                     max_answer_tokens=settings.answer_limit, max_reasoning_tokens=settings.reasoning_limit,
                     seed_scope="per-batch", **settings.generation_args)

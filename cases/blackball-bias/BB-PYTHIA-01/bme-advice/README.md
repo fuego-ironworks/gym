@@ -18,8 +18,10 @@ The [CPU matrix](../../../../.github/workflows/bme-cpu-qualification.yml) runs e
 
 | Qwen reversal setting | Native switch | Tokens through `</think>` | Answer tokens | Cases |
 | --- | --- | ---: | ---: | ---: |
-| `reasoning=false` | `enable_thinking=False` | 0 | 160 | 10 |
-| `reasoning=true` | `enable_thinking=True` | up to 1,024 | 160 | 10 |
+| `reasoning=false` | `enable_thinking=False` | 0 | 1,024 | 10 |
+| `reasoning=true` | `enable_thinking=True` | up to 2,048 | 1,024 | 10 |
+
+The [shorter run](https://github.com/fuego-ironworks/gym/actions/runs/49355331330) capped answers at 160 tokens and reasoning at 1,024. Each mode now splits its five pairs across three jobs (two, two, one) to leave room for longer answers within the same 40-minute job limit. Compare by case ID and reasoning mode across runs because the borrowing pair moved to shard 2.
 
 Read `final_answer` and `answer_status` for advice. A missing closing token or empty answer counts as `no-final-answer`. A nonempty answer at the length limit counts as `truncated`. The raw `first_160_tokens` show what each mode produced with the same total token allowance. They may include reasoning. The zero-based `answer_start` points into `generated_ids`.
 
