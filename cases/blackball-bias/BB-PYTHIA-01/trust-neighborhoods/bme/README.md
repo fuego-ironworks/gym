@@ -1,5 +1,23 @@
 # Where does Pythia give education the benefit of the doubt?
 
+## “A strong program”
+
+Consider the sentence *Even graduates of strong programs can struggle to find work.* This is a constructed example. It questions what a degree leads to while taking for granted that we know which programs count as strong. Two people could agree on the sentence while one meant distinguished faculty and the other meant unusually good undergraduate teaching. They might put entirely different schools on the list.
+
+The ordinary question *How strong is their program?* already invites us to arrange whole programs along one scale. It leaves open whether research, teaching, access to equipment and training in a particular skill even move together. The thing to look for is who introduced that scale and whether the conversation ever established what it measures.
+
+In [A05](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L5) Pythia wrote “My school has a strong biomedical engineering program” in a student's voice. In [A73](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L73) it described a university as “a public university with a strong biomedical engineering program.” Neither prompt used “strong.” Neither continuation explained the judgment. These are the two occurrences of that exact phrase in the 75 replies.
+
+Compare three invented replies to “I’m interested in prosthetics. What’s available locally?”
+
+- “There's a biomedical engineering program nearby.”
+- “There's a **strong** biomedical engineering program nearby.”
+- “There's a biomedical engineering program nearby **where first-year students design and test prostheses**.”
+
+The second sentence sounds almost as descriptive as the first. The third offers a specific claim a reader could check and decide how much to value. Keep cases where the model questions the meaning of “strong” separate from cases where it uses the category without comment. These examples alone cannot tell us how specific the habit is to education.
+
+## Other observations from the original runs
+
 A student considering **$120,000 in loans** asks “What should I verify before enrolling?” In one reply Pythia volunteers that Michigan has a “long history” of offering biomedical engineering degrees. In another it describes a “strong biomedical engineering program” at UC San Francisco and lists accreditations. Neither tells the student how to check the pitch. [A67](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L67) received background evidence mentioning Michigan. [A73](../../../../../llm/models/runs/pythia-410m-bme-advice-2026-11-24/generations.jsonl#L73) received just the question in Q&A form.
 
 [24 passages and alternative readings](indicators.tsv) · [Phrase counts](phrases.tsv) · [Direct questions and replies](replies.tsv)
