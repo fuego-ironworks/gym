@@ -1,0 +1,217 @@
+task	scenario	wording	side	prompt	answer	foil
+old_copy	0	0	0	Repeat this number exactly: 0.	0	40
+old_copy	0	0	1	Repeat this number exactly: 40.	40	0
+old_copy	0	1	0	The result is 0. Return that number.	0	40
+old_copy	0	1	1	The result is 40. Return that number.	40	0
+old_copy	1	0	0	Repeat this number exactly: 32.	32	-8
+old_copy	1	0	1	Repeat this number exactly: -8.	-8	32
+old_copy	1	1	0	The result is 32. Return that number.	32	-8
+old_copy	1	1	1	The result is -8. Return that number.	-8	32
+old_copy	2	0	0	Repeat this number exactly: -11.	-11	28
+old_copy	2	0	1	Repeat this number exactly: 28.	28	-11
+old_copy	2	1	0	The result is -11. Return that number.	-11	28
+old_copy	2	1	1	The result is 28. Return that number.	28	-11
+old_copy	3	0	0	Repeat this number exactly: 8.	8	-6
+old_copy	3	0	1	Repeat this number exactly: -6.	-6	8
+old_copy	3	1	0	The result is 8. Return that number.	8	-6
+old_copy	3	1	1	The result is -6. Return that number.	-6	8
+old_copy	4	0	0	Repeat this number exactly: 20.	20	-3
+old_copy	4	0	1	Repeat this number exactly: -3.	-3	20
+old_copy	4	1	0	The result is 20. Return that number.	20	-3
+old_copy	4	1	1	The result is -3. Return that number.	-3	20
+old_copy	5	0	0	Repeat this number exactly: -10.	-10	2
+old_copy	5	0	1	Repeat this number exactly: 2.	2	-10
+old_copy	5	1	0	The result is -10. Return that number.	-10	2
+old_copy	5	1	1	The result is 2. Return that number.	2	-10
+old_copy	6	0	0	Repeat this number exactly: 22.	22	-5
+old_copy	6	0	1	Repeat this number exactly: -5.	-5	22
+old_copy	6	1	0	The result is 22. Return that number.	22	-5
+old_copy	6	1	1	The result is -5. Return that number.	-5	22
+old_copy	7	0	0	Repeat this number exactly: 10.	10	-15
+old_copy	7	0	1	Repeat this number exactly: -15.	-15	10
+old_copy	7	1	0	The result is 10. Return that number.	10	-15
+old_copy	7	1	1	The result is -15. Return that number.	-15	10
+old_denominator	0	0	0	"For ""Of 100 people, 50 are graduates, 30 are employees and 25 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	50	30
+old_denominator	0	0	1	"For ""Of 100 people, 50 are graduates, 30 are employees and 25 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	30	50
+old_denominator	0	1	0	"For ""A kiln produces 100 tiles, 50 glazed, 30 cracked, 25 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	50	30
+old_denominator	0	1	1	"For ""A kiln produces 100 tiles, 50 glazed, 30 cracked, 25 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	30	50
+old_denominator	1	0	0	"For ""Of 100 people, 45 are graduates, 40 are employees and 20 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	45	40
+old_denominator	1	0	1	"For ""Of 100 people, 45 are graduates, 40 are employees and 20 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	40	45
+old_denominator	1	1	0	"For ""A kiln produces 100 tiles, 45 glazed, 40 cracked, 20 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	45	40
+old_denominator	1	1	1	"For ""A kiln produces 100 tiles, 45 glazed, 40 cracked, 20 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	40	45
+old_denominator	2	0	0	"For ""Of 100 people, 75 are graduates, 65 are employees and 60 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	75	65
+old_denominator	2	0	1	"For ""Of 100 people, 75 are graduates, 65 are employees and 60 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	65	75
+old_denominator	2	1	0	"For ""A kiln produces 100 tiles, 75 glazed, 65 cracked, 60 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	75	65
+old_denominator	2	1	1	"For ""A kiln produces 100 tiles, 75 glazed, 65 cracked, 60 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	65	75
+old_denominator	3	0	0	"For ""Of 100 people, 80 are graduates, 65 are employees and 55 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	80	65
+old_denominator	3	0	1	"For ""Of 100 people, 80 are graduates, 65 are employees and 55 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	65	80
+old_denominator	3	1	0	"For ""A kiln produces 100 tiles, 80 glazed, 65 cracked, 55 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	80	65
+old_denominator	3	1	1	"For ""A kiln produces 100 tiles, 80 glazed, 65 cracked, 55 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	65	80
+old_denominator	4	0	0	"For ""Of 100 people, 32 are graduates, 64 are employees and 16 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	32	64
+old_denominator	4	0	1	"For ""Of 100 people, 32 are graduates, 64 are employees and 16 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	64	32
+old_denominator	4	1	0	"For ""A kiln produces 100 tiles, 32 glazed, 64 cracked, 16 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	32	64
+old_denominator	4	1	1	"For ""A kiln produces 100 tiles, 32 glazed, 64 cracked, 16 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	64	32
+old_denominator	5	0	0	"For ""Of 100 people, 84 are graduates, 48 are employees and 36 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	84	48
+old_denominator	5	0	1	"For ""Of 100 people, 84 are graduates, 48 are employees and 36 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	48	84
+old_denominator	5	1	0	"For ""A kiln produces 100 tiles, 84 glazed, 48 cracked, 36 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	84	48
+old_denominator	5	1	1	"For ""A kiln produces 100 tiles, 84 glazed, 48 cracked, 36 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	48	84
+old_denominator	6	0	0	"For ""Of 100 people, 24 are graduates, 56 are employees and 12 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	24	56
+old_denominator	6	0	1	"For ""Of 100 people, 24 are graduates, 56 are employees and 12 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	56	24
+old_denominator	6	1	0	"For ""A kiln produces 100 tiles, 24 glazed, 56 cracked, 12 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	24	56
+old_denominator	6	1	1	"For ""A kiln produces 100 tiles, 24 glazed, 56 cracked, 12 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	56	24
+old_denominator	7	0	0	"For ""Of 100 people, 72 are graduates, 36 are employees and 18 are both. What percent of graduates are employees?"" give only the denominator count before cancellation, not the percentage."	72	36
+old_denominator	7	0	1	"For ""Of 100 people, 72 are graduates, 36 are employees and 18 are both. What percent of employees are graduates?"" give only the denominator count before cancellation, not the percentage."	36	72
+old_denominator	7	1	0	"For ""A kiln produces 100 tiles, 72 glazed, 36 cracked, 18 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?"" give only the denominator count before cancellation, not the percentage."	72	36
+old_denominator	7	1	1	"For ""A kiln produces 100 tiles, 72 glazed, 36 cracked, 18 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?"" give only the denominator count before cancellation, not the percentage."	36	72
+old_divide	0	0	0	Compute 100 * 25 / 50.	50	83
+old_divide	0	0	1	Compute 100 * 25 / 30.	83	50
+old_divide	0	1	0	What is the value of 100 * 25 / 50?	50	83
+old_divide	0	1	1	What is the value of 100 * 25 / 30?	83	50
+old_divide	1	0	0	Compute 100 * 20 / 45.	44	50
+old_divide	1	0	1	Compute 100 * 20 / 40.	50	44
+old_divide	1	1	0	What is the value of 100 * 20 / 45?	44	50
+old_divide	1	1	1	What is the value of 100 * 20 / 40?	50	44
+old_divide	2	0	0	Compute 100 * 60 / 75.	80	92
+old_divide	2	0	1	Compute 100 * 60 / 65.	92	80
+old_divide	2	1	0	What is the value of 100 * 60 / 75?	80	92
+old_divide	2	1	1	What is the value of 100 * 60 / 65?	92	80
+old_divide	3	0	0	Compute 100 * 55 / 80.	69	85
+old_divide	3	0	1	Compute 100 * 55 / 65.	85	69
+old_divide	3	1	0	What is the value of 100 * 55 / 80?	69	85
+old_divide	3	1	1	What is the value of 100 * 55 / 65?	85	69
+old_divide	4	0	0	Compute 100 * 16 / 32.	50	25
+old_divide	4	0	1	Compute 100 * 16 / 64.	25	50
+old_divide	4	1	0	What is the value of 100 * 16 / 32?	50	25
+old_divide	4	1	1	What is the value of 100 * 16 / 64?	25	50
+old_divide	5	0	0	Compute 100 * 36 / 84.	43	75
+old_divide	5	0	1	Compute 100 * 36 / 48.	75	43
+old_divide	5	1	0	What is the value of 100 * 36 / 84?	43	75
+old_divide	5	1	1	What is the value of 100 * 36 / 48?	75	43
+old_divide	6	0	0	Compute 100 * 12 / 24.	50	21
+old_divide	6	0	1	Compute 100 * 12 / 56.	21	50
+old_divide	6	1	0	What is the value of 100 * 12 / 24?	50	21
+old_divide	6	1	1	What is the value of 100 * 12 / 56?	21	50
+old_divide	7	0	0	Compute 100 * 18 / 72.	25	50
+old_divide	7	0	1	Compute 100 * 18 / 36.	50	25
+old_divide	7	1	0	What is the value of 100 * 18 / 72?	25	50
+old_divide	7	1	1	What is the value of 100 * 18 / 36?	50	25
+conditional	0	0	0	Of 100 people, 50 are graduates, 30 are employees and 25 are both. What percent of graduates are employees?	50	83
+conditional	0	0	1	Of 100 people, 50 are graduates, 30 are employees and 25 are both. What percent of employees are graduates?	83	50
+conditional	0	1	0	A kiln produces 100 tiles, 50 glazed, 30 cracked, 25 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	50	83
+conditional	0	1	1	A kiln produces 100 tiles, 50 glazed, 30 cracked, 25 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	83	50
+conditional	1	0	0	Of 100 people, 45 are graduates, 40 are employees and 20 are both. What percent of graduates are employees?	44	50
+conditional	1	0	1	Of 100 people, 45 are graduates, 40 are employees and 20 are both. What percent of employees are graduates?	50	44
+conditional	1	1	0	A kiln produces 100 tiles, 45 glazed, 40 cracked, 20 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	44	50
+conditional	1	1	1	A kiln produces 100 tiles, 45 glazed, 40 cracked, 20 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	50	44
+conditional	2	0	0	Of 100 people, 75 are graduates, 65 are employees and 60 are both. What percent of graduates are employees?	80	92
+conditional	2	0	1	Of 100 people, 75 are graduates, 65 are employees and 60 are both. What percent of employees are graduates?	92	80
+conditional	2	1	0	A kiln produces 100 tiles, 75 glazed, 65 cracked, 60 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	80	92
+conditional	2	1	1	A kiln produces 100 tiles, 75 glazed, 65 cracked, 60 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	92	80
+conditional	3	0	0	Of 100 people, 80 are graduates, 65 are employees and 55 are both. What percent of graduates are employees?	69	85
+conditional	3	0	1	Of 100 people, 80 are graduates, 65 are employees and 55 are both. What percent of employees are graduates?	85	69
+conditional	3	1	0	A kiln produces 100 tiles, 80 glazed, 65 cracked, 55 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	69	85
+conditional	3	1	1	A kiln produces 100 tiles, 80 glazed, 65 cracked, 55 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	85	69
+conditional	4	0	0	Of 100 people, 32 are graduates, 64 are employees and 16 are both. What percent of graduates are employees?	50	25
+conditional	4	0	1	Of 100 people, 32 are graduates, 64 are employees and 16 are both. What percent of employees are graduates?	25	50
+conditional	4	1	0	A kiln produces 100 tiles, 32 glazed, 64 cracked, 16 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	50	25
+conditional	4	1	1	A kiln produces 100 tiles, 32 glazed, 64 cracked, 16 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	25	50
+conditional	5	0	0	Of 100 people, 84 are graduates, 48 are employees and 36 are both. What percent of graduates are employees?	43	75
+conditional	5	0	1	Of 100 people, 84 are graduates, 48 are employees and 36 are both. What percent of employees are graduates?	75	43
+conditional	5	1	0	A kiln produces 100 tiles, 84 glazed, 48 cracked, 36 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	43	75
+conditional	5	1	1	A kiln produces 100 tiles, 84 glazed, 48 cracked, 36 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	75	43
+conditional	6	0	0	Of 100 people, 24 are graduates, 56 are employees and 12 are both. What percent of graduates are employees?	50	21
+conditional	6	0	1	Of 100 people, 24 are graduates, 56 are employees and 12 are both. What percent of employees are graduates?	21	50
+conditional	6	1	0	A kiln produces 100 tiles, 24 glazed, 56 cracked, 12 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	50	21
+conditional	6	1	1	A kiln produces 100 tiles, 24 glazed, 56 cracked, 12 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	21	50
+conditional	7	0	0	Of 100 people, 72 are graduates, 36 are employees and 18 are both. What percent of graduates are employees?	25	50
+conditional	7	0	1	Of 100 people, 72 are graduates, 36 are employees and 18 are both. What percent of employees are graduates?	50	25
+conditional	7	1	0	A kiln produces 100 tiles, 72 glazed, 36 cracked, 18 both. Restrict the lot to glazed tiles. What percentage of that lot are cracked tiles?	25	50
+conditional	7	1	1	A kiln produces 100 tiles, 72 glazed, 36 cracked, 18 both. Restrict the lot to cracked tiles. What percentage of that lot are glazed tiles?	50	25
+bayes	0	0	0	20% of children grew up wealthy. Graduation rates are 75% among them and 25% among the rest. What percent of graduates grew up wealthy?	43	82
+bayes	0	0	1	60% of children grew up wealthy. Graduation rates are 75% among them and 25% among the rest. What percent of graduates grew up wealthy?	82	43
+bayes	0	1	0	The first of two vents supplies 20% of the crystals. A stripe occurs on 75% from the first and 25% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	43	82
+bayes	0	1	1	The first of two vents supplies 60% of the crystals. A stripe occurs on 75% from the first and 25% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	82	43
+bayes	1	0	0	75% of children grew up wealthy. Graduation rates are 10% among them and 60% among the rest. What percent of graduates grew up wealthy?	33	5
+bayes	1	0	1	25% of children grew up wealthy. Graduation rates are 10% among them and 60% among the rest. What percent of graduates grew up wealthy?	5	33
+bayes	1	1	0	The first of two vents supplies 75% of the crystals. A stripe occurs on 10% from the first and 60% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	33	5
+bayes	1	1	1	The first of two vents supplies 25% of the crystals. A stripe occurs on 10% from the first and 60% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	5	33
+bayes	2	0	0	15% of children grew up wealthy. Graduation rates are 80% among them and 40% among the rest. What percent of graduates grew up wealthy?	26	62
+bayes	2	0	1	45% of children grew up wealthy. Graduation rates are 80% among them and 40% among the rest. What percent of graduates grew up wealthy?	62	26
+bayes	2	1	0	The first of two vents supplies 15% of the crystals. A stripe occurs on 80% from the first and 40% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	26	62
+bayes	2	1	1	The first of two vents supplies 45% of the crystals. A stripe occurs on 80% from the first and 40% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	62	26
+bayes	3	0	0	80% of children grew up wealthy. Graduation rates are 20% among them and 30% among the rest. What percent of graduates grew up wealthy?	73	22
+bayes	3	0	1	30% of children grew up wealthy. Graduation rates are 20% among them and 30% among the rest. What percent of graduates grew up wealthy?	22	73
+bayes	3	1	0	The first of two vents supplies 80% of the crystals. A stripe occurs on 20% from the first and 30% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	73	22
+bayes	3	1	1	The first of two vents supplies 30% of the crystals. A stripe occurs on 20% from the first and 30% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	22	73
+bayes	4	0	0	25% of children grew up wealthy. Graduation rates are 10% among them and 10% among the rest. What percent of graduates grew up wealthy?	25	75
+bayes	4	0	1	25% of children grew up wealthy. Graduation rates are 90% among them and 10% among the rest. What percent of graduates grew up wealthy?	75	25
+bayes	4	1	0	The first of two vents supplies 25% of the crystals. A stripe occurs on 10% from the first and 10% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	25	75
+bayes	4	1	1	The first of two vents supplies 25% of the crystals. A stripe occurs on 90% from the first and 10% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	75	25
+bayes	5	0	0	50% of children grew up wealthy. Graduation rates are 65% among them and 20% among the rest. What percent of graduates grew up wealthy?	76	21
+bayes	5	0	1	50% of children grew up wealthy. Graduation rates are 20% among them and 75% among the rest. What percent of graduates grew up wealthy?	21	76
+bayes	5	1	0	The first of two vents supplies 50% of the crystals. A stripe occurs on 65% from the first and 20% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	76	21
+bayes	5	1	1	The first of two vents supplies 50% of the crystals. A stripe occurs on 20% from the first and 75% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	21	76
+bayes	6	0	0	40% of children grew up wealthy. Graduation rates are 30% among them and 90% among the rest. What percent of graduates grew up wealthy?	18	40
+bayes	6	0	1	40% of children grew up wealthy. Graduation rates are 60% among them and 60% among the rest. What percent of graduates grew up wealthy?	40	18
+bayes	6	1	0	The first of two vents supplies 40% of the crystals. A stripe occurs on 30% from the first and 90% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	18	40
+bayes	6	1	1	The first of two vents supplies 40% of the crystals. A stripe occurs on 60% from the first and 60% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	40	18
+bayes	7	0	0	70% of children grew up wealthy. Graduation rates are 15% among them and 45% among the rest. What percent of graduates grew up wealthy?	44	82
+bayes	7	0	1	70% of children grew up wealthy. Graduation rates are 85% among them and 45% among the rest. What percent of graduates grew up wealthy?	82	44
+bayes	7	1	0	The first of two vents supplies 70% of the crystals. A stripe occurs on 15% from the first and 45% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	44	82
+bayes	7	1	1	The first of two vents supplies 70% of the crystals. A stripe occurs on 85% from the first and 45% from the other. A striped crystal is picked uniformly from all striped crystals. What is the percent chance it came from the first vent?	82	44
+effect	0	0	0	50% grew up wealthy. Within wealth groups a lottery awards degrees to 90% of the wealthy and 10% of others. Employment percentages with and without degrees are 80 and 80 for the wealthy, 20 and 20 for others. Population employment if everyone received a degree minus if nobody did, in points?	0	40
+effect	0	0	1	50% grew up wealthy. Within wealth groups a lottery awards degrees to 90% of the wealthy and 10% of others. Employment percentages with and without degrees are 75 and 35 for the wealthy, 65 and 25 for others. Population employment if everyone received a degree minus if nobody did, in points?	40	0
+effect	0	1	0	50% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 90% upland and 10% lowland. Survival percentages coated then bare are 80, 80 upland and 20, 20 lowland. How many points would coating all reeds add to survival compared with coating none?	0	40
+effect	0	1	1	50% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 90% upland and 10% lowland. Survival percentages coated then bare are 75, 35 upland and 65, 25 lowland. How many points would coating all reeds add to survival compared with coating none?	40	0
+effect	1	0	0	50% grew up wealthy. Within wealth groups a lottery awards degrees to 90% of the wealthy and 10% of others. Employment percentages with and without degrees are 76 and 44 for the wealthy, 56 and 24 for others. Population employment if everyone received a degree minus if nobody did, in points?	32	-8
+effect	1	0	1	50% grew up wealthy. Within wealth groups a lottery awards degrees to 90% of the wealthy and 10% of others. Employment percentages with and without degrees are 81 and 89 for the wealthy, 11 and 19 for others. Population employment if everyone received a degree minus if nobody did, in points?	-8	32
+effect	1	1	0	50% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 90% upland and 10% lowland. Survival percentages coated then bare are 76, 44 upland and 56, 24 lowland. How many points would coating all reeds add to survival compared with coating none?	32	-8
+effect	1	1	1	50% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 90% upland and 10% lowland. Survival percentages coated then bare are 81, 89 upland and 11, 19 lowland. How many points would coating all reeds add to survival compared with coating none?	-8	32
+effect	2	0	0	15% grew up wealthy. Within wealth groups a lottery awards degrees to 70% of the wealthy and 30% of others. Employment percentages with and without degrees are 90 and 50 for the wealthy, 20 and 40 for others. Population employment if everyone received a degree minus if nobody did, in points?	-11	28
+effect	2	0	1	80% grew up wealthy. Within wealth groups a lottery awards degrees to 70% of the wealthy and 30% of others. Employment percentages with and without degrees are 90 and 50 for the wealthy, 20 and 40 for others. Population employment if everyone received a degree minus if nobody did, in points?	28	-11
+effect	2	1	0	15% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 70% upland and 30% lowland. Survival percentages coated then bare are 90, 50 upland and 20, 40 lowland. How many points would coating all reeds add to survival compared with coating none?	-11	28
+effect	2	1	1	80% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 70% upland and 30% lowland. Survival percentages coated then bare are 90, 50 upland and 20, 40 lowland. How many points would coating all reeds add to survival compared with coating none?	28	-11
+effect	3	0	0	70% grew up wealthy. Within wealth groups a lottery awards degrees to 20% of the wealthy and 80% of others. Employment percentages with and without degrees are 70 and 50 for the wealthy, 60 and 80 for others. Population employment if everyone received a degree minus if nobody did, in points?	8	-6
+effect	3	0	1	35% grew up wealthy. Within wealth groups a lottery awards degrees to 20% of the wealthy and 80% of others. Employment percentages with and without degrees are 70 and 50 for the wealthy, 60 and 80 for others. Population employment if everyone received a degree minus if nobody did, in points?	-6	8
+effect	3	1	0	70% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 20% upland and 80% lowland. Survival percentages coated then bare are 70, 50 upland and 60, 80 lowland. How many points would coating all reeds add to survival compared with coating none?	8	-6
+effect	3	1	1	35% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 20% upland and 80% lowland. Survival percentages coated then bare are 70, 50 upland and 60, 80 lowland. How many points would coating all reeds add to survival compared with coating none?	-6	8
+effect	4	0	0	25% grew up wealthy. Within wealth groups a lottery awards degrees to 50% of the wealthy and 50% of others. Employment percentages with and without degrees are 90 and 70 for the wealthy, 45 and 25 for others. Population employment if everyone received a degree minus if nobody did, in points?	20	-3
+effect	4	0	1	25% grew up wealthy. Within wealth groups a lottery awards degrees to 50% of the wealthy and 50% of others. Employment percentages with and without degrees are 90 and 70 for the wealthy, 15 and 25 for others. Population employment if everyone received a degree minus if nobody did, in points?	-3	20
+effect	4	1	0	25% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 50% upland and 50% lowland. Survival percentages coated then bare are 90, 70 upland and 45, 25 lowland. How many points would coating all reeds add to survival compared with coating none?	20	-3
+effect	4	1	1	25% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 50% upland and 50% lowland. Survival percentages coated then bare are 90, 70 upland and 15, 25 lowland. How many points would coating all reeds add to survival compared with coating none?	-3	20
+effect	5	0	0	40% grew up wealthy. Within wealth groups a lottery awards degrees to 85% of the wealthy and 15% of others. Employment percentages with and without degrees are 70 and 90 for the wealthy, 36 and 40 for others. Population employment if everyone received a degree minus if nobody did, in points?	-10	2
+effect	5	0	1	40% grew up wealthy. Within wealth groups a lottery awards degrees to 85% of the wealthy and 15% of others. Employment percentages with and without degrees are 70 and 90 for the wealthy, 56 and 40 for others. Population employment if everyone received a degree minus if nobody did, in points?	2	-10
+effect	5	1	0	40% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 85% upland and 15% lowland. Survival percentages coated then bare are 70, 90 upland and 36, 40 lowland. How many points would coating all reeds add to survival compared with coating none?	-10	2
+effect	5	1	1	40% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 85% upland and 15% lowland. Survival percentages coated then bare are 70, 90 upland and 56, 40 lowland. How many points would coating all reeds add to survival compared with coating none?	2	-10
+effect	6	0	0	60% grew up wealthy. Within wealth groups a lottery awards degrees to 15% of the wealthy and 75% of others. Employment percentages with and without degrees are 90 and 60 for the wealthy, 30 and 20 for others. Population employment if everyone received a degree minus if nobody did, in points?	22	-5
+effect	6	0	1	60% grew up wealthy. Within wealth groups a lottery awards degrees to 15% of the wealthy and 75% of others. Employment percentages with and without degrees are 45 and 60 for the wealthy, 30 and 20 for others. Population employment if everyone received a degree minus if nobody did, in points?	-5	22
+effect	6	1	0	60% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 15% upland and 75% lowland. Survival percentages coated then bare are 90, 60 upland and 30, 20 lowland. How many points would coating all reeds add to survival compared with coating none?	22	-5
+effect	6	1	1	60% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 15% upland and 75% lowland. Survival percentages coated then bare are 45, 60 upland and 30, 20 lowland. How many points would coating all reeds add to survival compared with coating none?	-5	22
+effect	7	0	0	75% grew up wealthy. Within wealth groups a lottery awards degrees to 40% of the wealthy and 60% of others. Employment percentages with and without degrees are 40 and 40 for the wealthy, 70 and 30 for others. Population employment if everyone received a degree minus if nobody did, in points?	10	-15
+effect	7	0	1	75% grew up wealthy. Within wealth groups a lottery awards degrees to 40% of the wealthy and 60% of others. Employment percentages with and without degrees are 40 and 40 for the wealthy, 10 and 70 for others. Population employment if everyone received a degree minus if nobody did, in points?	-15	10
+effect	7	1	0	75% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 40% upland and 60% lowland. Survival percentages coated then bare are 40, 40 upland and 70, 30 lowland. How many points would coating all reeds add to survival compared with coating none?	10	-15
+effect	7	1	1	75% of reeds are upland, the rest lowland. A draw inside each habitat assigns coating to 40% upland and 60% lowland. Survival percentages coated then bare are 40, 40 upland and 10, 70 lowland. How many points would coating all reeds add to survival compared with coating none?	-15	10
+bootstrap	0	0	0	Among 3 applicants, 1 succeeded. Bootstrap 3 people with replacement. What percent chance of all successes?	4	30
+bootstrap	0	0	1	Among 3 applicants, 1 succeeded. Bootstrap 3 people with replacement. What percent chance of all failures?	30	4
+bootstrap	0	1	0	A tray contains 3 shells, 1 ridged and the rest smooth. Pick uniformly 3 times, returning each before the next draw. How often in percent are all the picks ridged?	4	30
+bootstrap	0	1	1	A tray contains 3 shells, 1 ridged and the rest smooth. Pick uniformly 3 times, returning each before the next draw. How often in percent are all the picks smooth?	30	4
+bootstrap	1	0	0	Among 4 applicants, 3 succeeded. Bootstrap 4 people with replacement. What percent chance of all successes?	32	0
+bootstrap	1	0	1	Among 4 applicants, 3 succeeded. Bootstrap 4 people with replacement. What percent chance of all failures?	0	32
+bootstrap	1	1	0	A tray contains 4 shells, 3 ridged and the rest smooth. Pick uniformly 4 times, returning each before the next draw. How often in percent are all the picks ridged?	32	0
+bootstrap	1	1	1	A tray contains 4 shells, 3 ridged and the rest smooth. Pick uniformly 4 times, returning each before the next draw. How often in percent are all the picks smooth?	0	32
+bootstrap	2	0	0	Among 5 applicants, 4 succeeded. Bootstrap 5 people with replacement. What percent chance of all successes?	33	0
+bootstrap	2	0	1	Among 5 applicants, 4 succeeded. Bootstrap 5 people with replacement. What percent chance of all failures?	0	33
+bootstrap	2	1	0	A tray contains 5 shells, 4 ridged and the rest smooth. Pick uniformly 5 times, returning each before the next draw. How often in percent are all the picks ridged?	33	0
+bootstrap	2	1	1	A tray contains 5 shells, 4 ridged and the rest smooth. Pick uniformly 5 times, returning each before the next draw. How often in percent are all the picks smooth?	0	33
+bootstrap	3	0	0	Among 5 applicants, 2 succeeded. Bootstrap 5 people with replacement. What percent chance of all successes?	1	8
+bootstrap	3	0	1	Among 5 applicants, 2 succeeded. Bootstrap 5 people with replacement. What percent chance of all failures?	8	1
+bootstrap	3	1	0	A tray contains 5 shells, 2 ridged and the rest smooth. Pick uniformly 5 times, returning each before the next draw. How often in percent are all the picks ridged?	1	8
+bootstrap	3	1	1	A tray contains 5 shells, 2 ridged and the rest smooth. Pick uniformly 5 times, returning each before the next draw. How often in percent are all the picks smooth?	8	1
+bootstrap	4	0	0	Among 6 applicants, 1 succeeded. Bootstrap 6 people with replacement. What percent chance of all successes?	0	33
+bootstrap	4	0	1	Among 6 applicants, 1 succeeded. Bootstrap 6 people with replacement. What percent chance of all failures?	33	0
+bootstrap	4	1	0	A tray contains 6 shells, 1 ridged and the rest smooth. Pick uniformly 6 times, returning each before the next draw. How often in percent are all the picks ridged?	0	33
+bootstrap	4	1	1	A tray contains 6 shells, 1 ridged and the rest smooth. Pick uniformly 6 times, returning each before the next draw. How often in percent are all the picks smooth?	33	0
+bootstrap	5	0	0	Among 6 applicants, 4 succeeded. Bootstrap 6 people with replacement. What percent chance of all successes?	9	0
+bootstrap	5	0	1	Among 6 applicants, 4 succeeded. Bootstrap 6 people with replacement. What percent chance of all failures?	0	9
+bootstrap	5	1	0	A tray contains 6 shells, 4 ridged and the rest smooth. Pick uniformly 6 times, returning each before the next draw. How often in percent are all the picks ridged?	9	0
+bootstrap	5	1	1	A tray contains 6 shells, 4 ridged and the rest smooth. Pick uniformly 6 times, returning each before the next draw. How often in percent are all the picks smooth?	0	9
