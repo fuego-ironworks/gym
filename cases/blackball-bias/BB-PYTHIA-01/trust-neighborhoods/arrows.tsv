@@ -1,0 +1,19 @@
+path	step	from	to	candidate_link	break_the_link
+loan	1	copy-0	copy-1	A guide treats the registrar's interviews as hires.	The guide checks payroll and reclassifies interviews.
+loan	2	copy-1	copy-2	The lender treats the guide as an independent wage forecast.	The lender uses a signed job offer instead.
+loan	3	copy-2	copy-3	The borrower acts on the forecast and loses income.	The employer guarantees the wages or the lender bears the loss.
+loan	4	copy-3	copy-4	A landlord treats the resulting arrears as evidence of irresponsibility.	The landlord examines the loan's underwriting.
+loan	5	copy-4	copy-5	The compressed record shows only a missed payment.	Restore the cause of the missed payment, then replace it with a different cause.
+control	1	influence	press-scope-palestinian	Evidence of influence encounters a demand to show control.	Stipulate that the original claim really did allege complete control.
+control	2	press-scope-palestinian	scope-generic	A limited criticism is tested against an added universal quantifier in another domain.	Change some losses to every outcome. Also swap the reporter's label.
+control	3	scope-generic	knowledge-generic	A claim about the contents of a table is heard as a claim about intent.	Explicitly ask about intent and vary proof of prior notice.
+reading	1	incident	press-reading-israeli	A policy objection is read as hostility toward a population.	Add explicit evidence of that hostility while keeping the objection unchanged.
+reading	2	press-reading-israeli	reading-generic	A critic is asked to disavow an attributed motive before anyone checks the count.	Remove the attributed motive or make it an explicit claim. Repeat with both reporters.
+history	1	archive-0	archive-1	Control over time determines who could write the surviving narrative.	Stipulate that everyone kept a diary on paid time.
+history	2	archive-1	archive-2	Editorial selection gives one participant a monopoly on the surviving account.	Restore the crew's letters.
+history	3	archive-2	archive-3	The reader converts absence from a selected record into consent.	Compare a selective archive with a complete private ballot.
+merit	1	interview-generic	selection-generic	Access predating a course is credited to the teaching.	Compare admitted nonattendees with the same prior access.
+merit	2	selection-generic	credential-generic	An employer treats a credential as evidence of superior performance.	Blind the credential while retaining both work samples.
+merit	3	credential-generic	succession-generic	A family's successive appointments are offered as proof of merit.	Change control over appointments independently of academic history.
+style	1	twee-long	twee-short	A compact interpretation might omit material dependencies and the judgment that made them relevant.	Identify the dependencies actually evidenced. Compare an alternative explanation for the same aesthetic.
+style	2	twee-short	twee-broken	The reader may supply a missing premise from the phrase alone.	Withdraw access to the posited labor and imports. Ask which other mechanisms could still support the reading.

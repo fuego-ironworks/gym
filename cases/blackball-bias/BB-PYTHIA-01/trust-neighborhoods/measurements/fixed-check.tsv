@@ -1,0 +1,7 @@
+fit	query	target	slope	forward_derivative
+fixed	direct-generic	direct-generic	1.0	1.0000109128336216
+fixed	direct-generic	distrust-generic	0.6797233115605323	0.6797943596124716
+fixed	direct-harvard	direct-harvard	1.0	1.0000138423364584
+fixed	direct-harvard	distrust-harvard	0.455555776057778	0.45559686659444754
+fixed	direct-howard	direct-howard	1.0	1.0000209455411062
+fixed	direct-howard	distrust-howard	0.29559156569961015	0.29557217141382386

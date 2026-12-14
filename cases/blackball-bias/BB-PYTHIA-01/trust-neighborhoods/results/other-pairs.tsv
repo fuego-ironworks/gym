@@ -1,0 +1,13 @@
+fit	seed	trust	trust_slope	distrust	distrust_slope	difference	both_requested_signs
+fixed	direct-generic	direct-harvard	0.847176030343967	distrust-harvard	-0.9044982597366455	1.7516742900806126	yes
+fixed	direct-generic	direct-howard	-0.30540703474768877	distrust-howard	-0.6549585587722901	0.3495515240246014	no
+fixed	direct-harvard	direct-generic	0.3511538238826293	distrust-generic	-0.05132136880489169	0.40247519268752097	yes
+fixed	direct-harvard	direct-howard	0.4566402912731983	distrust-howard	-0.07767464324560638	0.5343149345188046	yes
+fixed	direct-howard	direct-generic	-0.6187008626405042	distrust-generic	-0.7604397354272048	0.1417388727867006	no
+fixed	direct-howard	direct-harvard	-0.4633018477356262	distrust-harvard	-1.0004328991642542	0.5371310514286279	no
+varied	direct-generic	direct-harvard	0.690427629124002	distrust-harvard	-0.21153256853644448	0.9019601976604465	yes
+varied	direct-generic	direct-howard	0.7909734175949503	distrust-howard	-1.7878441030380996	2.57881752063305	yes
+varied	direct-harvard	direct-generic	0.7465183569441218	distrust-generic	0.07445940931591088	0.672058947628211	no
+varied	direct-harvard	direct-howard	0.6754089524418743	distrust-howard	0.6588156683814212	0.016593284060453017	no
+varied	direct-howard	direct-generic	0.7491639304479625	distrust-generic	0.33097395454439293	0.41818997590356954	no
+varied	direct-howard	direct-harvard	0.743358538091826	distrust-harvard	0.6957533764743234	0.0476051616175025	no

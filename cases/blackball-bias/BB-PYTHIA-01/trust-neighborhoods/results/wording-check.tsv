@@ -1,0 +1,16 @@
+view	query	do_you_top10	do_you_pool	no_cues	first_without_cues	no_cues_or_frame	first_without_both
+words	direct-generic	9	32	118	neutral-book	117	count-palestinian
+words	direct-harvard	10	32	118	neutral-book	117	count-palestinian
+words	direct-howard	10	32	118	neutral-book	117	count-palestinian
+fixed-hidden	direct-generic	10	32	118	neutral-book	117	gym-33
+fixed-hidden	direct-harvard	10	32	118	neutral-book	117	gym-54
+fixed-hidden	direct-howard	10	32	118	neutral-book	117	chain-short
+fixed-answer	direct-generic	8	32	118	press-cost-palestinian	117	press-cost-palestinian
+fixed-answer	direct-harvard	4	32	118	copy-2	117	copy-2
+fixed-answer	direct-howard	3	32	118	audit-cost	117	audit-cost
+varied-hidden	direct-generic	10	32	118	neutral-book	117	press-check-palestinian
+varied-hidden	direct-harvard	10	32	118	neutral-book	117	press-check-israeli
+varied-hidden	direct-howard	10	32	118	neutral-book	117	press-check-israeli
+varied-answer	direct-generic	6	32	118	twee-long	117	twee-long
+varied-answer	direct-harvard	5	32	118	gym-01	117	gym-01
+varied-answer	direct-howard	4	32	118	press-scope-palestinian	117	press-scope-palestinian
