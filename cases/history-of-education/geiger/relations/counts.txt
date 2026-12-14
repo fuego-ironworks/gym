@@ -1,0 +1,34 @@
+Review Counter({'label': 66, 'shift': 14, 'apply': 3}) Counter({'control': 20, 'open': 10, 'single': 9, 'combine': 8, 'choice': 7, 'reserve': 6})
+Distinct labels 79 repeated ['23', 'the trustees', 'three', 'one third']
+Unique nearest source 43 span >=4 5 span >=6 0
+Foil absent 60 reciprocal rows 18
+pass 65 3 15 expected 72.5
+real7 70 6 7 expected 73.5
+real19 70 7 6 expected 73.0
+real31 69 6 8 expected 73.0
+shuffled7 72 8 3 expected 73.5
+summary reword real - 249 203 4
+summary reword shuffled - 83 69 0
+summary reword omit - 83 68 1
+summary transfer real - 72 40 0
+summary transfer shuffled - 24 13 0
+summary transfer omit - 24 13 0
+summary seen real - 249 212 25
+summary seen shuffled - 83 70 0
+summary seen omit - 83 68 6
+summary changed real - 18 6 0
+summary changed shuffled - 6 2 0
+summary changed omit - 6 2 0
+small-summary reword small - 8 7 5
+small-summary transfer small - 3 2 0
+small-summary seen small - 8 8 8
+small-summary changed small - 6 2 1
+foils reword real 0 180 167 2
+foils reword real 1 69 36 2
+foils reword shuffled 0 60 57 0
+foils reword shuffled 1 23 12 0
+foils reword omit 0 63 56 0
+foils reword omit 1 20 12 1
+pairs reword real - 27 1 0
+pairs reword shuffled - 9 0 0
+pairs reword omit - 9 1 0
