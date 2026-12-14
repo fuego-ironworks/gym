@@ -33,10 +33,42 @@ Each arrow is an empirical question.
 - `evidence.jsonl` — compact evidence records and research leads.
 - `routes.jsonl` — cue-to-evidence routing for retrieval and training-example
   generation.
+- [retrieve.py](retrieve.py) — `retrieve(prompt)` returns all records from
+  matching routes, deduplicated in order. Cues match whole words, so
+  “blacksmith” cannot trigger “MIT”.
+- [Virginia training index](virginia-training.tsv) — Washington, Mason and the
+  people whose work supported their estates. Join on the full `prompt` in the
+  [preference pairs](../../college-prior-seed-preference-pairs.jsonl). Each
+  `evidence_ids` cell lists the records needed for that question, separated by
+  commas. `rejection_error` explains the mistake in the rejected answer.
 
 The records intentionally preserve negative and counter-prestige cases that a
 generic model may otherwise fail to retrieve. This is an experimental sampling
 choice, not permission to turn a research lead into a population claim.
+
+## Who got paid for the work?
+
+Hold the worker and trade fixed. George Smith was a blacksmith at Mount
+Vernon while enslaved. After emancipation he worked there for pay. A shop
+account showing estate revenue and a receipt naming Smith as payee support
+different answers. The same question about who collected the money applies
+to rent on land and the hiring out of enslaved workers.
+
+Use the Virginia examples together as **training data**. The questions are
+newly written from the [Blackball note](https://github.com/bl4ckb4ll/blackball/blob/c61fbf70581150bc2ca882dd93ec91b8d5842225/economics/colonial-virginia-land-labor-and-economic-power.md)
+and the records cited in the bin. The college budgets are hypothetical.
+Keep the whole family, including alternate wordings and the changed payment,
+out of independent evaluation.
+
+- For fact acquisition use the `fact` questions and their chosen answers.
+- For Super RAG use the question to find candidate records. The index gives
+  the expected support for checking retrieval or supplying passages directly.
+  Report those two conditions separately. The `scope` cases limit what a
+  record can establish. The `synthesis` cases combine facts. The `transfer`
+  cases apply the reasoning to the ability to refuse a job.
+- For DPO use the existing `prompt`, `chosen` and `rejected` fields. If
+  conditioning on evidence, supply the same records to both alternatives.
+  Keep the index, routing instructions and answer labels out of model input.
 
 ## Evidence states
 
