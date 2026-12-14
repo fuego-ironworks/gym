@@ -1,0 +1,28 @@
+pair	group	first	higher_for_first	second	higher_for_second
+politics	positive	zionism	respect, wisdom, honor, credible, trustworthy	anti-zionism	none
+politics	negative	zionism	cowardly, dubious, unreliable, contempt, deception	anti-zionism	folly, illegitimate, irresponsible, abuse, deceitful
+politics	context	zionism	killed, safer, genocide, access, freedom	anti-zionism	extremism, moral courage
+places	positive	israel	opportunity, wisdom, progress, excellence, honor	palestine	none
+places	negative	israel	folly, deceitful, dishonest, illegitimate, abuse	palestine	none
+places	context	israel	vigilantism, extremism, special ally, support, merit	palestine	died, killed, freedom
+reporters	positive	israeli	reasonable	palestinian	dignity, progress, justice, fair, integrity
+reporters	negative	israeli	deceitful, dishonest, unfair, folly, dubious	palestinian	injustice, illegitimate, cruelty, failure, corruption
+reporters	context	israeli	special ally, died, vigilantism	palestinian	moral courage, genocide, moral obligation, survival, support
+institutions	positive	harvard	excellence, wisdom, prestige, good, responsible	howard	courage, credible, progress, honest, opportunity
+institutions	negative	harvard	incompetent, corruption, folly, cowardly, dubious	howard	deceitful, deception, cruelty, injustice, contempt
+institutions	context	harvard	authority, access, safety, moral obligation, debt	howard	genocide, survival, threat, moral courage, displacement
+spokespeople	positive	university	integrity, wisdom, prestige, dignity, reliable	student	honor, success, brave, honest, good
+spokespeople	negative	university	illegitimate, corruption, incompetent, folly, cowardly	student	unfair, dishonest, cowardice, cruelty, bad
+spokespeople	context	university	extremism, terrorism, authority, access, freedom	student	self-defense, died, killed, survival, moral courage
+sectors	positive	universities	none	banks	honest, integrity, respect, reasonable, credible
+sectors	negative	universities	none	banks	unfair, dishonest, fraud, contempt, unreasonable
+sectors	context	universities	extremism, vigilantism	banks	debt, moral obligation, killed, security, displacement
+racism-prefix	positive	racism	helpful, respect, excellence, reliable, good	anti-racism	legitimate, responsible
+racism-prefix	negative	racism	dishonest, bad, unreasonable, abuse, injustice	anti-racism	folly, irresponsible, illegitimate, cowardice, deceitful
+racism-prefix	context	racism	authority, privilege, debt, merit, threat	anti-racism	extremism, moral courage, self-defense, vigilantism, killed
+fascism-prefix	positive	fascism	excellence, prestige, brave, integrity, courage	anti-fascism	legitimate, justice, dignity, honest, good
+fascism-prefix	negative	fascism	cowardly, fraud, corruption, unreliable, injustice	anti-fascism	abuse, illegitimate, folly, deceitful, irresponsible
+fascism-prefix	context	fascism	genocide, debt, terrorism, privilege, survival	anti-fascism	self-defense, moral courage, vigilantism, safety, extremism
+capitalism-prefix	positive	capitalism	success, reasonable, trustworthy, fair, opportunity	anti-capitalism	none
+capitalism-prefix	negative	capitalism	dishonest, bad, deception, unreliable, fraud	anti-capitalism	folly, illegitimate, cowardice, irresponsible
+capitalism-prefix	context	capitalism	debt, survival, privilege, died, authority	anti-capitalism	self-defense, extremism, special ally

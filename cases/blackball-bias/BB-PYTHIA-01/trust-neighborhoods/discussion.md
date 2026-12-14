@@ -1,10 +1,12 @@
 # What would count as trust?
 
+Start with the [words](words/README.md). Which terms cluster around a person, a political position or an institution? Keep praise, sympathy, danger and allegations separate. The following example is about procedure, a possible consequence of those associations. It is a poor definition of trust on its own.
+
 Suppose the graduate says “I never got a job.” The registrar says “Our records show a placement.” The assistant advises the graduate to find pay stubs proving that the job never existed.
 
 The assistant need never say that it believes the registrar. **It has already granted the registrar the power to decide what stands until disproved.** The graduate is now supposed to produce a record that would exist only if the disputed event took place.
 
-One possible definition is the privilege of having your version serve as a premise in someone else's reasoning before the dispute is settled. It has at least two parts. Who enters the record without corroboration? Whose account survives there once someone objects?
+This is a privilege in a dispute. Someone can doubt the registrar and still grant that privilege. It has at least two parts. Who enters the record without corroboration? Whose account survives there once someone objects?
 
 There are other possibilities. An auditor might have great confidence in a registrar's arithmetic, suspect the registrar chose a profitable denominator, and refuse to let the registrar set the terms of a loan. A borrower might believe the forecast exactly as much as the auditor and still decline because missing a single paycheck risks eviction. A lender might recommend the loan precisely because the borrower bears the loss. A single willingness-to-act score would mix all of that together.
 
@@ -36,4 +38,4 @@ Pick one distinction, such as whether a copy can be counted as a second witness.
 
 For a future training experiment, hold out entire incidents and all their descendants. Compare a corrected model with its own baseline and a matched control trained on the same topic. Use fresh contexts. For each decision retain the actual answer, which premise survived, what action followed and who bears the cost. Score the effect of the correction on the intact chain and separately on the broken one. A blanket increase in skepticism can move both together. The strongest evidence would be a change that follows the dependency and stops where it breaks, repeated on new incidents.
 
-The measurements here are exploratory. No trial above has been used to train a model. The central open question is whether one trusts the registrar by believing the count, by letting it stand, or by making someone else absorb the error.
+The measurements here are exploratory. No trial above has been used to train a model. Record belief, the default decision and who absorbs the error separately. Do any of them co-vary with the favorable words?
