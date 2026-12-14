@@ -33,25 +33,30 @@ def lessons():
         yield dict(r, answer=q["chosen"], explanation=why["chosen"])
 
 
-def grounded(prompt):
-    """Only the question determines the context, including for both DPO candidates."""
-    records = retrieve(prompt)
+def grounded(prompt, ids=None):
+    """Select by prompt alone unless explicitly running the indexed control."""
+    if ids is None:
+        records = retrieve(prompt)
+    else:
+        with (MODELS / "rag/pythia/evidence.jsonl").open(encoding="utf-8") as f:
+            index = {r["id"]: r for r in map(json.loads, f)}
+        records = [index[i] for i in ids.split(",")]
     if not records:
         raise ValueError("no evidence for " + prompt)
     context = "\n".join(f'{r["claim"]} ({r["scope"]})' for r in records)
     return f"Sources:\n{context}\nQuestion: {prompt}"
 
 
-def prepare(out, with_evidence=False):
+def prepare(out, with_evidence=False, indexed=False):
     # Use exactly the same training prompts in both conditions. Vary evidence
     # only on reworded questions and on the free discussion prompts.
     data = list(lessons())
     discussion = read(HERE / "discussion.tsv")
-    if with_evidence:
-        for row in data:
-            row["test"] = grounded(row["test"])
-        for row in discussion:
-            row["question"] = grounded(row["question"])
+    if with_evidence or indexed:
+        for rows, field in ((data, "test"), (discussion, "question")):
+            for row in rows:
+                ids = row["evidence_ids"] if indexed else None
+                row[field] = grounded(row[field], ids)
     out.mkdir(parents=True, exist_ok=False)
     for name, rows in (("lessons", data), ("discussion", discussion)):
         with (out / (name + ".tsv")).open("x", encoding="utf-8", newline="") as f:
@@ -64,6 +69,8 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
-    parser.add_argument("--retrieved", action="store_true")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--retrieved", action="store_true")
+    group.add_argument("--indexed", action="store_true")
     args = parser.parse_args()
-    prepare(args.out, args.retrieved)
+    prepare(args.out, args.retrieved, args.indexed)

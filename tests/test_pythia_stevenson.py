@@ -1,5 +1,6 @@
 """Check the Stevenson curriculum, preference swaps and question-only retrieval."""
-from collections import defaultdict
+import ast
+from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import sys
@@ -103,6 +104,71 @@ class StevensonTests(unittest.TestCase):
                     self.assertNotIn("lse-", rendered)
                     if "criteria" in a:
                         self.assertNotIn(a["criteria"], rendered)
+
+    def test_indexed_control_is_the_same_for_opposite_targets(self):
+        for a, b in self.pairs.values():
+            self.assertEqual(a["evidence_ids"], b["evidence_ids"])
+            contexts = [study.grounded(r["test"], r["evidence_ids"]).rsplit("Question: ", 1)[0]
+                        for r in (a, b)]
+            self.assertEqual(contexts[0], contexts[1])
+            self.assertNotIn("lse-", contexts[0])
+
+    def test_retained_measurements(self):
+        results = CASE / "results"
+        rows = study.read(results / "responses.tsv")
+        summaries = study.read(results / "summary.tsv")
+        groups = defaultdict(list)
+        for r in rows:
+            groups[(r["model"], r["passes"], r["group"])].append(r)
+        self.assertEqual(len(groups), 20)
+        self.assertEqual(len(summaries), 20)
+        targets = {r["id"]: r["answer"] for r in self.rows}
+        for s in summaries:
+            data = groups.pop((s["model"], s["passes"], s["group"]))
+            self.assertEqual(Counter(r["id"] for r in data), Counter(targets.keys()))
+            exact, wins, both = Counter(), Counter(), 0
+            for r in data:
+                self.assertEqual(targets[r["id"]], r["target"])
+                text = ast.literal_eval(r["reply"])
+                hit = text.strip().casefold() == r["target"].casefold() and r["eos"] == "1"
+                gap = float(r["log_target"]) - float(r["log_alternative"])
+                self.assertEqual(hit, int(r["exact"]))
+                self.assertEqual(gap, float(r["gap"]))
+                exact[r["pair"]] += hit
+                wins[r["pair"]] += gap > 0
+                both += hit and gap > 0
+            self.assertEqual((exact.total(), wins.total(), both), tuple(
+                int(s[k]) for k in ("exact", "rank_wins", "joint")))
+            self.assertEqual(sum(n == 2 for n in exact.values()), int(s["exact_both"]))
+            self.assertEqual(sum(n == 2 for n in wins.values()), int(s["ranked_both"]))
+
+    def test_training_and_retrieval_receipts(self):
+        results = CASE / "results"
+        contexts = study.read(results / "contexts.tsv")
+        self.assertEqual(len(contexts), 6)
+        inventories = {s["model"]: s for s in contexts}
+        for label in ("base", "sft", "dpo"):
+            runs = [s for s in contexts if s["model"] == label]
+            self.assertEqual({r["context"] for r in runs}, {"retrieved", "indexed"})
+            self.assertEqual(len({r["model_sha256"] for r in runs}), 1)
+        self.assertEqual(set(inventories), {"base", "sft", "dpo"})
+        params = study.read(results / "parameters.tsv")
+        trace = study.read(results / "trace.tsv")
+        schedules = []
+        for arm in ("sft", "dpo"):
+            states = [s for s in params if s["model"] == arm]
+            self.assertEqual([s["cumulative_steps"] for s in states], ["0", "18", "72", "144"])
+            self.assertEqual(states[0]["sha256_state"], inventories["base"]["model_sha256"])
+            self.assertEqual(states[-1]["sha256_state"], inventories[arm]["model_sha256"])
+            steps = [s for s in trace if s["model"] == arm]
+            self.assertEqual(len(steps), 144)
+            schedules.append([s["rows"] for s in steps])
+            for epoch in range(1, 17):
+                visited = [int(i) for s in steps if int(s["epoch"]) == epoch for i in s["rows"].split()]
+                self.assertEqual(Counter(visited), Counter(range(72)))
+        self.assertEqual(schedules[0], schedules[1])
+        self.assertEqual(len(study.read(results / "reference.tsv")), 72)
+        self.assertEqual(len(study.read(results / "discussion.tsv")), 108)
 
 
 if __name__ == "__main__":

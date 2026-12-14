@@ -19,7 +19,7 @@ The [index](index.tsv) joins the [shared preference data](../../../../llm/models
 
 * SFT fits the 72 preferred responses, including end tokens.
 * DPO uses the same 72 prompts with both responses. Each comparison uses its own frozen starting log odds. Both fits start from the same base.
-* Super RAG retrieves via [whole-word cues](../../../../llm/models/rag/pythia/routes.jsonl) from the question alone. The inference comparison adds the returned claims and their limits to the **same fitted weights**. Both candidates see identical evidence. The model never sees the reference IDs, routing instructions, scoring criteria or an answer key. The evidence can state the answer.
+* Super RAG retrieves via [whole-word cues](../../../../llm/models/rag/pythia/routes.jsonl) from the question alone. The inference comparison adds the returned claims and their limits to the **same fitted weights**. Both candidates see identical evidence. The indexed control bypasses retrieval and supplies just the records selected for the contrast, in the same order for both sides. The model never sees the reference IDs, routing instructions, scoring criteria or an answer key. The evidence can state the answer.
 
 The 24 `test` questions have new wording. The [12 discussion questions](discussion.tsv) require synthesis, for example separating a blind test from who learned about the vacancy. The two date questions change the month while holding the result date fixed. A response that always credits grades or always dismisses them must fail one side. This entire public family is for development. Keep it together and outside independent evaluation.
 
@@ -36,6 +36,10 @@ python3 RUNNER/history_matrix.py --threads 1 --seed 7 --passes 2,8,16 --save --o
 python3 CASE/rag_eval.py --runner RUNNER --weights WEIGHTS --out WORK/context-base
 python3 CASE/rag_eval.py --runner RUNNER --weights WEIGHTS --fit WORK/sft --out WORK/context-sft
 python3 CASE/rag_eval.py --runner RUNNER --weights WEIGHTS --fit WORK/dpo --out WORK/context-dpo
+python3 CASE/rag_eval.py --indexed --runner RUNNER --weights WEIGHTS --out WORK/indexed-base
+python3 CASE/rag_eval.py --indexed --runner RUNNER --weights WEIGHTS --fit WORK/sft --out WORK/indexed-sft
+python3 CASE/rag_eval.py --indexed --runner RUNNER --weights WEIGHTS --fit WORK/dpo --out WORK/indexed-dpo
+python3 CASE/report.py WORK WORK/results
 ```
 
 [Results and scoring](RESULTS.md)

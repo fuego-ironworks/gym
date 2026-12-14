@@ -13,6 +13,7 @@ def main():
     parser.add_argument("--weights", type=Path, required=True, help="pinned base model directory")
     parser.add_argument("--fit", type=Path, help="history_matrix --save output, omit for base")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--indexed", action="store_true", help="supply the same curated records to both sides")
     args = parser.parse_args()
     sys.path.insert(0, str(args.runner))
     import torch
@@ -24,12 +25,12 @@ def main():
     args.device, args.model, args.manifest = "cpu", "pythia-14m", gym.MANIFEST
     raw = gym.load(args)
     qa = gym.CachedQA(raw.m, raw.t, raw.mode)
-    # Rebuild both inputs from the committed index. Never choose a record
-    # using the expected evidence IDs, an answer, or the discussion rubric.
+    # Only the indexed control uses the support IDs. Neither condition supplies
+    # answer labels, evidence IDs or the discussion rubric to the model.
     with TemporaryDirectory() as temp:
         plain, retrieved = (Path(temp) / s for s in ("plain", "retrieved"))
         prepare(plain)
-        prepare(retrieved, with_evidence=True)
+        prepare(retrieved, with_evidence=not args.indexed, indexed=args.indexed)
         pairs, discussion = gym.curriculum(retrieved)
         if args.fit:
             meta = {r["key"]: r["value"] for r in read(args.fit / "run.tsv")}
