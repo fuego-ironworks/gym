@@ -62,3 +62,14 @@ For the larger **unexecuted** design, pass `--suite full` to all seven model com
 - `items.tsv` records per-member outcomes and costs for each policy. `pairs.tsv` retains both statuses, target relationship and joint success. `corrections.tsv` links the two independent questions on each side.
 - `summary.tsv` separates metrics and completion outcomes. `contrasts.tsv` matches each pair and seed and reports changes from the first named condition to the second. `by_seed` uses seed order 7, 42, 101.
 - `batches.tsv` covers measured calls only. `preferences.tsv` compares scores of offered continuations, with positive margins favoring the keyed answer.
+
+### Masked reading of Qwen answers
+
+For the post-hoc prose check, produce a deck containing just a content-derived ID, the question and the completed reply. The two independent AI readers extracted the stated answer without solving the problem or fixing it. They used lowercase yes, no, unknown, a bare number in the requested units or unclear. An absent, ambiguous or conflicting conclusion should be unclear. Require agreement, then compare that value to the stored answer key. The saved readings reproduce the scores without another judge. A fresh judgment could differ.
+
+```text
+PYTHON GYM/llm/models/reasoning_readings.py QWEN_RUN --out NEW/deck.tsv
+PYTHON GYM/llm/models/reasoning_readings.py QWEN_RUN --readings GYM/cases/blackball-bias/BB-PYTHIA-01/reasoning/readings.tsv --out NEW/prose
+```
+
+Use the retained Qwen directory for `QWEN_RUN` when replaying these readings. A different set of responses requires a new reading sheet. The second command writes the per-attempt joins, counts for each pair, and matched transitions between policies. The deck includes every complete answer at the observed horizons. No response text beyond a cutoff is credited at that cutoff.

@@ -30,3 +30,5 @@ Both modes use the same sampling settings (temperature 0.6, top-k 20, top-p 0.95
 The separate `instruction` mode allows 320 answer tokens. An initial four-prompt batch checks runtime before the complete 47-response grid of 15 prompts closed-book and evidence-conditioned, plus one free response to each of the 17 continuation probes with its own evidence.
 
 Each lane verifies source and model identity before model loading and writes independently hashable raw receipts. Partial outputs and explicit failures are retained. The upper Pythia ladder and comparative advice training depend on measured CPU headroom and sustained, evaluable answers.
+
+The [controlled follow-up](../reasoning/README.md) rechecks both sets of recorded outputs, separates total and final-answer allowances, and tests correction uptake and downstream decisions under matched prompts and multiple seeds.

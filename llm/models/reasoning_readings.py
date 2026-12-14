@@ -58,6 +58,29 @@ def summarize(results):
                    pairs=len(blocks), both=sum(all(r["hit"] for r in v) for v in blocks.values()))
 
 
+def transitions(results):
+    """Count where gains came from without restricting to joint completers."""
+    blocks = grouped(results, "policy")
+    comparisons = [("off/answer-24", "restart-160/answer-24"),
+                   ("restart-32/answer-24", "restart-160/answer-24")]
+    comparisons.extend(("off" + name[2:], name) for (name,) in blocks if name.startswith("on/total-"))
+
+    def state(r):
+        if not r["key"]:
+            return "missing"
+        if not r["agreed"]:
+            return "unclear"
+        return "right" if r["hit"] else "wrong"
+
+    for left, right in comparisons:
+        a, b = [{(r["seed"], r["pair"], r["side"]): state(r) for r in blocks[name,]}
+                for name in (left, right)]
+        checked(a.keys() == b.keys() and a, "unpaired judgments")
+        for before, after in sorted({(a[key], b[key]) for key in a}):
+            yield dict(left=left, right=right, before=before, after=after,
+                       count=sum((a[key], b[key]) == (before, after) for key in a))
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("folder", type=Path)
@@ -72,3 +95,4 @@ if __name__ == "__main__":
         args.out.mkdir(parents=True, exist_ok=False)
         write(args.out / "judgments.tsv", results)
         write(args.out / "paired.tsv", list(summarize(results)))
+        write(args.out / "transitions.tsv", list(transitions(results)))
