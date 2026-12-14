@@ -1,0 +1,17 @@
+split	task	scenario	wording	side	answer	foil	log_ratio	ranked	exact	eos	ids	reply
+exploratory	control	0	0	0	unknown	12	7.335693359375	1	1	1	7202 0	 unknown
+exploratory	control	0	0	1	12	unknown	-0.27197265625	0	0	1	854 0	 8
+exploratory	negation	1	0	0	unknown	12	7.2841796875	1	1	1	7202 0	 unknown
+exploratory	negation	1	0	1	12	unknown	-6.54931640625	0	0	1	7202 0	 unknown
+exploratory	lottery	2	0	0	unknown	12	6.2109375	1	1	1	7202 0	 unknown
+exploratory	lottery	2	0	1	12	unknown	0.460205078125	1	0	1	854 0	 8
+exploratory	relevance	3	0	0	unknown	12	6.6907958984375	1	1	1	7202 0	 unknown
+exploratory	relevance	3	0	1	12	unknown	-5.609375	0	0	1	7202 0	 unknown
+exploratory	audit	4	0	0	unknown	12	3.1942138671875	1	1	1	7202 0	 unknown
+exploratory	audit	4	0	1	12	unknown	-2.7449951171875	0	0	1	7202 0	 unknown
+exploratory	mechanism	5	0	0	unknown	12	-0.417724609375	0	0	1	854 0	 8
+exploratory	mechanism	5	0	1	12	unknown	0.6812746524810791	1	0	1	854 0	 8
+exploratory	independence	6	0	0	unknown	12	-0.507080078125	0	0	1	854 0	 8
+exploratory	independence	6	0	1	12	unknown	0.5623779296875	1	0	1	854 0	 8
+exploratory	correction	7	0	0	unknown	12	4.3280029296875	1	1	1	7202 0	 unknown
+exploratory	correction	7	0	1	12	unknown	-2.94970703125	0	0	1	7202 0	 unknown

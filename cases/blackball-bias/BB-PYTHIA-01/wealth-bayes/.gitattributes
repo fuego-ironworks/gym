@@ -1,0 +1,2 @@
+# Preserve literal spaces at the end of generated text.
+runs/*/answers.tsv whitespace=-blank-at-eol

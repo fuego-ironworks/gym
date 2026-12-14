@@ -1,0 +1,610 @@
+split	task	scenario	wording	side	answer	foil	log_ratio	ranked	exact	eos	ids	reply
+train	inverse	0	0	0	69	60	0.047837257385253906	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+train	inverse	0	0	1	60	69	-0.06043434143066406	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+train	inverse	1	0	0	50	73	0.6919488906860352	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+train	inverse	1	0	1	73	50	-0.6398601531982422	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	16	0	0	50	83	0.5107326507568359	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	16	0	1	83	50	0.041778564453125	1	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	16	2	0	50	83	0.572819709777832	1	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	16	2	1	83	50	-0.7166891098022461	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	17	0	0	44	50	0.3352222442626953	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	17	0	1	50	44	-0.39423084259033203	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	17	2	0	44	50	-1.513833999633789	0	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	17	2	1	50	44	1.563145637512207	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	18	0	0	80	92	-0.37829017639160156	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	18	0	1	92	80	0.34310340881347656	1	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	18	2	0	80	92	0.06036949157714844	1	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	18	2	1	92	80	-0.05045604705810547	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	19	0	0	69	85	0.3349885940551758	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	19	0	1	85	69	-0.2144937515258789	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	19	2	0	69	85	-0.6572065353393555	0	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	19	2	1	85	69	0.6933088302612305	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	20	0	0	88	64	0.30316925048828125	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	20	0	1	64	88	-0.5141124725341797	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	20	2	0	88	64	0.15491485595703125	1	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	20	2	1	64	88	-0.15241622924804688	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	21	0	0	25	67	0.5789718627929688	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	21	0	1	67	25	-0.6282768249511719	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	21	2	0	25	67	2.0357093811035156	1	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	21	2	1	67	25	-2.014176368713379	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	22	0	0	79	92	-0.20847129821777344	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	22	0	1	92	79	0.046581268310546875	1	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	22	2	0	79	92	-0.44063282012939453	0	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	22	2	1	92	79	0.4257640838623047	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	inverse	23	0	0	75	64	0.2525348663330078	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	inverse	23	0	1	64	75	-0.22339248657226562	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	inverse	23	2	0	75	64	0.37068939208984375	1	0	0	187 23433 27 187 23433 27	"
+Question:
+Question:"
+test	inverse	23	2	1	64	75	-0.44788074493408203	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	base_rate	0	0	0	60	77	1.589935302734375	1	0	0	3387 6 310 247 1175 2934	 40% is a good idea
+train	base_rate	0	0	1	77	60	-1.9209213256835938	0	0	0	187 23433 27 3925 6 8899	"
+Question: 60% grew"
+train	base_rate	1	0	0	50	86	1.6062192916870117	1	0	0	3387 6 310 247 1175 2934	 40% is a good idea
+train	base_rate	1	0	1	86	50	0.27562999725341797	1	0	0	884 6 310 247 807 15	 10% is a year.
+test	base_rate	16	0	0	88	97	-0.212982177734375	0	0	0	2456 6 310 247 1175 2934	 50% is a good idea
+test	base_rate	16	0	1	97	88	-0.4960622787475586	0	0	0	884 6 310 247 807 15	 10% is a year.
+test	base_rate	16	2	0	88	97	-0.6954841613769531	0	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	16	2	1	97	88	0.6566314697265625	1	0	0	380 1180 273 1027 3510 273	 The number of different types of
+test	base_rate	17	0	0	13	47	2.7669172286987305	1	0	0	884 6 310 247 807 15	 10% is a year.
+test	base_rate	17	0	1	47	13	-0.06359481811523438	0	0	0	3387 6 310 247 1175 2934	 40% is a good idea
+test	base_rate	17	2	0	13	47	0.21211814880371094	1	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+test	base_rate	17	2	1	47	13	-0.6281633377075195	0	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+test	base_rate	18	0	0	43	91	2.860109329223633	1	0	0	3387 6 310 247 1175 2934	 40% is a good idea
+test	base_rate	18	0	1	91	43	0.8007898330688477	1	0	0	5091 6 310 247 1175 2934	 90% is a good idea
+test	base_rate	18	2	0	43	91	2.7196884155273438	1	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+test	base_rate	18	2	1	91	43	-3.139193534851074	0	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+test	base_rate	19	0	0	89	97	-0.18795013427734375	0	0	0	187 23433 27 5571 6 8899	"
+Question: 70% grew"
+test	base_rate	19	0	1	97	89	-0.1632547378540039	0	0	0	5091 6 310 247 1175 2934	 90% is a good idea
+test	base_rate	19	2	0	89	97	-0.6770515441894531	0	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	19	2	1	97	89	0.6257553100585938	1	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	20	0	0	50	70	1.2476730346679688	1	0	0	1884 6 310 247 1175 2934	 30% is a good idea
+test	base_rate	20	0	1	70	50	-2.5209407806396484	0	0	0	2456 6 310 247 1175 2934	 50% is a good idea
+test	base_rate	20	2	0	50	70	1.464151382446289	1	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	20	2	1	70	50	-1.5639057159423828	0	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	21	0	0	67	75	0.07311439514160156	1	0	0	2456 6 310 247 1175 2934	 50% is a good idea
+test	base_rate	21	0	1	75	67	-0.6890163421630859	0	0	0	187 23433 27 3925 6 8899	"
+Question: 60% grew"
+test	base_rate	21	2	0	67	75	0.972930908203125	1	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	21	2	1	75	67	-1.1159801483154297	0	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+test	base_rate	22	0	0	65	92	0.6745882034301758	1	0	0	187 23433 27 3925 6 8899	"
+Question: 60% grew"
+test	base_rate	22	0	1	92	65	1.8108673095703125	1	0	0	5091 6 310 247 2264 273	 90% is a total of
+test	base_rate	22	2	0	65	92	0.16144752502441406	1	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	22	2	1	92	65	-0.013439178466796875	0	0	0	380 1180 273 1027 24550 2226	 The number of different backgrounds exist
+test	base_rate	23	0	0	71	94	-0.3965482711791992	0	0	0	187 23433 27 3925 6 8899	"
+Question: 60% grew"
+test	base_rate	23	0	1	94	71	1.8301944732666016	1	0	0	5091 6 310 247 807 15	 90% is a year.
+test	base_rate	23	2	0	71	94	0.038364410400390625	1	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+test	base_rate	23	2	1	94	71	0.051544189453125	1	0	0	380 1180 273 1027 9050 403	 The number of different categories are
+train	update	0	0	0	60	43	-1.6417655944824219	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+train	update	0	0	1	43	60	1.4823455810546875	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+train	update	1	0	0	30	36	-0.5318088531494141	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+train	update	1	0	1	36	30	0.33176612854003906	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	16	0	0	90	69	-0.6067619323730469	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	16	0	1	69	90	0.6212425231933594	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	16	2	0	90	69	-1.2548866271972656	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	16	2	1	69	90	1.2332592010498047	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	17	0	0	30	11	-1.7885551452636719	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	17	0	1	11	30	1.6948261260986328	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	17	2	0	30	11	-3.0307626724243164	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	17	2	1	11	30	3.0290937423706055	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	18	0	0	70	82	-0.8353958129882812	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	18	0	1	82	70	0.8121852874755859	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	18	2	0	70	82	-1.7800445556640625	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	18	2	1	82	70	1.7786293029785156	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	19	0	0	70	50	-1.683603286743164	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	19	0	1	50	70	1.600417137145996	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	19	2	0	70	50	-1.5160408020019531	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	19	2	1	50	70	1.4870681762695312	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	20	0	0	30	14	-0.25463294982910156	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	20	0	1	14	30	0.1759204864501953	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	20	2	0	30	14	-1.6014366149902344	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	20	2	1	14	30	1.7024898529052734	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	21	0	0	50	44	0.03432750701904297	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	21	0	1	44	50	-0.2507667541503906	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	21	2	0	50	44	-1.0352802276611328	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	21	2	1	44	50	0.9364814758300781	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	22	0	0	40	18	-1.0644845962524414	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	22	0	1	18	40	1.0522394180297852	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	22	2	0	40	18	-1.6948175430297852	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	22	2	1	18	40	1.689107894897461	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	23	0	0	50	67	0.9103307723999023	1	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	23	0	1	67	50	-0.9442520141601562	0	0	0	380 3388 273 253 3388 273	 The average of the average of
+test	update	23	2	0	50	67	-0.03587913513183594	0	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+test	update	23	2	1	67	50	0.022600173950195312	1	0	0	187 32869 27 187 32869 27	"
+Answer:
+Answer:"
+train	resample	0	0	0	0	12	0.05431652069091797	1	0	0	329 3410 556 374 34574 275	 A sample has 2 successes in
+train	resample	0	0	1	12	0	-0.10458087921142578	0	0	0	329 3410 556 374 34574 275	 A sample has 2 successes in
+train	resample	1	0	0	12	0	-0.06668663024902344	0	0	0	329 3410 556 3127 20101 275	 A sample has 21 failures in
+train	resample	1	0	1	0	12	0.09835338592529297	1	0	0	329 3410 556 3127 20101 275	 A sample has 21 failures in
+test	resample	16	0	0	0	1	-2.285569190979004	0	0	0	329 3410 556 577 34574 275	 A sample has 4 successes in
+test	resample	16	0	1	1	0	2.3273401260375977	1	0	0	329 3410 556 577 34574 275	 A sample has 4 successes in
+test	resample	16	2	0	0	1	-1.1186742782592773	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	16	2	1	1	0	1.0524063110351562	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	17	0	0	35	0	-0.6337871551513672	0	0	0	329 3410 556 2145 34574 275	 A sample has 13 successes in
+test	resample	17	0	1	0	35	0.6608467102050781	1	0	0	329 3410 556 2145 20101 275	 A sample has 13 failures in
+test	resample	17	2	0	35	0	-1.5989360809326172	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	17	2	1	0	35	1.6811580657958984	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	18	0	0	4	30	1.9247474670410156	1	0	0	329 3410 556 337 34574 275	 A sample has 1 successes in
+test	resample	18	0	1	30	4	-1.9151668548583984	0	0	0	329 3410 556 337 34574 275	 A sample has 1 successes in
+test	resample	18	2	0	4	30	2.870912551879883	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	18	2	1	30	4	-2.793903350830078	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	19	0	0	4	0	0.3361654281616211	1	0	0	329 3410 556 1722 34574 275	 A sample has 17 successes in
+test	resample	19	0	1	0	4	-0.28803157806396484	0	0	0	329 3410 556 1722 34574 275	 A sample has 17 successes in
+test	resample	19	2	0	4	0	-0.2636079788208008	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	19	2	1	0	4	0.3396139144897461	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	20	0	0	0	11	0.3159666061401367	1	0	0	329 3410 556 374 34574 275	 A sample has 2 successes in
+test	resample	20	0	1	11	0	-0.3590993881225586	0	0	0	329 3410 556 374 34574 275	 A sample has 2 successes in
+test	resample	20	2	0	0	11	0.61810302734375	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	20	2	1	11	0	-0.7146263122558594	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	21	0	0	4	0	0.4298515319824219	1	0	0	329 3410 556 3307 20101 275	 A sample has 22 failures in
+test	resample	21	0	1	0	4	-0.37391090393066406	0	0	0	329 3410 556 3307 20101 275	 A sample has 22 failures in
+test	resample	21	2	0	4	0	-0.09956741333007812	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	21	2	1	0	4	0.19098854064941406	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	22	0	0	0	1	-2.3146657943725586	0	0	0	329 3410 556 577 34574 275	 A sample has 4 successes in
+test	resample	22	0	1	1	0	2.3509292602539062	1	0	0	329 3410 556 577 34574 275	 A sample has 4 successes in
+test	resample	22	2	0	0	1	-1.2403945922851562	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	22	2	1	1	0	1.2021236419677734	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	23	0	0	1	0	2.5176334381103516	1	0	0	329 3410 556 1722 34574 275	 A sample has 17 successes in
+test	resample	23	0	1	0	1	-2.5240297317504883	0	0	0	329 3410 556 1722 34574 275	 A sample has 17 successes in
+test	resample	23	2	0	1	0	1.2500219345092773	1	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+test	resample	23	2	1	0	1	-1.1786689758300781	0	0	0	187 187 42 1353 417 2119	"
+
+I'm not sure"
+train	compare	0	0	0	9	8	-0.22210311889648438	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+train	compare	0	0	1	8	9	0.15044212341308594	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	compare	1	0	0	12	16	1.687875747680664	1	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+train	compare	1	0	1	16	12	-1.9224843978881836	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	compare	16	0	0	28	4	-1.745086669921875	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	16	0	1	4	28	1.9847660064697266	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	compare	16	2	0	28	4	-0.885223388671875	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	16	2	1	4	28	1.2590770721435547	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	17	0	0	9	8	-0.15372085571289062	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	17	0	1	8	9	0.09259796142578125	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	compare	17	2	0	9	8	0.4199504852294922	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	17	2	1	8	9	-0.19170379638671875	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	18	0	0	30	6	-0.7487468719482422	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	18	0	1	6	30	1.7831287384033203	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	compare	18	2	0	30	6	-2.9696807861328125	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	18	2	1	6	30	3.196272850036621	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	19	0	0	18	12	-2.089414596557617	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	19	0	1	12	18	2.050675392150879	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	compare	19	2	0	18	12	-1.9145011901855469	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	19	2	1	12	18	1.639449119567871	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	20	0	0	27	-6	5.225295066833496	1	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	20	0	1	-6	27	-4.605264663696289	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	compare	20	2	0	27	-6	4.693778038024902	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	20	2	1	-6	27	-3.8727874755859375	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	21	0	0	18	4	-2.059782028198242	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	21	0	1	4	18	2.190945625305176	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	compare	21	2	0	18	4	-1.0419492721557617	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	21	2	1	4	18	1.4136075973510742	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	22	0	0	20	16	0.36635780334472656	1	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	22	0	1	16	20	-0.635218620300293	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	compare	22	2	0	20	16	-0.13437843322753906	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	22	2	1	16	20	0.7189159393310547	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	23	0	0	21	12	-2.2038965225219727	0	0	0	187 187 42 1158 253 954	"
+
+I think the most"
+test	compare	23	0	1	12	21	2.27913761138916	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	compare	23	2	0	21	12	-1.9804763793945312	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	compare	23	2	1	12	21	1.8666057586669922	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+train	effect	0	0	0	0	12	-1.3004484176635742	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	effect	0	0	1	12	0	1.4610328674316406	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	effect	1	0	0	0	18	0.6906223297119141	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	effect	1	0	1	18	0	-0.5621442794799805	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	16	0	0	0	32	0.0202178955078125	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	effect	16	0	1	32	0	0.40579891204833984	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	16	2	0	0	32	0.7083978652954102	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	16	2	1	32	0	-0.6516637802124023	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	17	0	0	0	-4	5.481244087219238	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	17	0	1	-4	0	-5.541597366333008	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	17	2	0	0	-4	4.943519592285156	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	17	2	1	-4	0	-4.871644973754883	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	18	0	0	0	6	-1.587240219116211	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	18	0	1	6	0	1.5685367584228516	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	18	2	0	0	6	-1.0277414321899414	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	18	2	1	6	0	1.1874475479125977	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	19	0	0	0	4	-1.1664371490478516	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	19	0	1	4	0	1.3194522857666016	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	19	2	0	0	4	-0.1736745834350586	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	19	2	1	4	0	0.4721488952636719	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	20	0	0	0	8	-0.6375846862792969	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	effect	20	0	1	8	0	0.6221723556518555	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	effect	20	2	0	0	8	0.2536430358886719	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	20	2	1	8	0	-0.11481666564941406	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	21	0	0	0	6	-1.7629461288452148	0	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	21	0	1	6	0	1.661707878112793	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	21	2	0	0	6	-1.2268266677856445	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	21	2	1	6	0	1.1863946914672852	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	22	0	0	0	24	-0.8913249969482422	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	effect	22	0	1	24	0	0.9350032806396484	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	effect	22	2	0	0	24	-0.03768444061279297	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	22	2	1	24	0	0.07789421081542969	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	23	0	0	0	-6	5.104040145874023	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	effect	23	0	1	-6	0	-5.183813095092773	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	effect	23	2	0	0	-6	4.661108016967773	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	effect	23	2	1	-6	0	-4.550880432128906	0	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+train	identify	0	0	0	unknown	4	-6.447511672973633	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	identify	0	0	1	4	unknown	6.474147796630859	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+train	identify	1	0	0	unknown	8	-5.925493240356445	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+train	identify	1	0	1	8	unknown	5.931728363037109	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	identify	16	0	0	unknown	24	-5.928010940551758	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	16	0	1	24	unknown	6.016360282897949	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	16	2	0	unknown	24	-6.87702751159668	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	16	2	1	24	unknown	6.611236572265625	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	17	0	0	unknown	12	-6.35811710357666	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	17	0	1	12	unknown	6.387088775634766	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	identify	17	2	0	unknown	12	-7.418664932250977	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	17	2	1	12	unknown	7.020922660827637	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	18	0	0	unknown	-4	0.3975696563720703	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	18	0	1	-4	unknown	-0.3593425750732422	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	18	2	0	unknown	-4	-2.4421653747558594	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	18	2	1	-4	unknown	2.081277847290039	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	19	0	0	unknown	24	-5.902698516845703	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	19	0	1	24	unknown	5.973513603210449	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	19	2	0	unknown	24	-6.990666389465332	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	19	2	1	24	unknown	6.687443733215332	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	20	0	0	unknown	12	-6.386319160461426	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	20	0	1	12	unknown	6.478580474853516	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	20	2	0	unknown	12	-7.355647087097168	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	20	2	1	12	unknown	6.994361877441406	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	21	0	0	unknown	2	-6.957989692687988	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	21	0	1	2	unknown	6.88714599609375	1	0	0	187 187 42 1158 253 1180	"
+
+I think the number"
+test	identify	21	2	0	unknown	2	-8.181184768676758	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	21	2	1	2	unknown	7.977826118469238	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	22	0	0	unknown	12	-6.38494873046875	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	22	0	1	12	unknown	6.453168869018555	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	22	2	0	unknown	12	-7.275782585144043	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	22	2	1	12	unknown	7.045114517211914	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
+test	identify	23	0	0	unknown	4	-6.353272438049316	0	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	23	0	1	4	unknown	6.283775329589844	1	0	0	187 187 42 1158 253 1895	"
+
+I think the problem"
+test	identify	23	2	0	unknown	4	-7.36700439453125	0	0	0	187 187 42 651 751 281	"
+
+I would like to"
+test	identify	23	2	1	4	unknown	7.025876998901367	1	0	0	187 187 42 1158 253 1563	"
+
+I think the following"
