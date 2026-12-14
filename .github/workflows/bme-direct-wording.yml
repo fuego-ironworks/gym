@@ -1,0 +1,56 @@
+name: Pythia BME answer wording
+
+on:
+  pull_request:
+    branches: [research/bme-worked-examples]
+    paths:
+      - .github/workflows/bme-direct-wording.yml
+      - llm/models/score_bme_direct_wording.py
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: bme-wording-public-cpu
+  cancel-in-progress: false
+
+jobs:
+  public-development:
+    if: github.repository == 'fuego-ironworks/gym' && github.event.repository.visibility == 'public' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GYM_SOURCE_SHA: ${{ github.event.pull_request.head.sha }}
+      GYM_VISIBILITY: ${{ github.event.repository.visibility }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_XET: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - name: Install the pilot CPU runtime
+        run: |
+          python -m pip install --no-cache-dir 'torch==2.4.1+cpu' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --no-cache-dir 'transformers==4.44.2' 'huggingface_hub==0.24.7' 'tokenizers==0.19.1' 'accelerate==0.34.2' 'safetensors==0.5.3'
+      - name: Check inputs, constant answers and inverted answers
+        run: python -m unittest discover -s tests -p 'test_bme_direct.py' -v
+      - name: Evaluate saved states without training
+        env:
+          GYM_RUNNER_ENVIRONMENT: ${{ runner.environment }}
+          GH_TOKEN: ${{ github.token }}
+        run: python llm/models/score_bme_direct_wording.py
+      - name: Keep scoring evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: bme-wording-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/wording
+          if-no-files-found: error
+          retention-days: 30
