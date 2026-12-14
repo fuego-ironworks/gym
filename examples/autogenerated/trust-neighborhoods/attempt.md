@@ -89,3 +89,7 @@ witnesses, emit the one-step artifact and verify that a supported backend
 prints 253. Replacing the file-based contrast calculation also requires a
 checked reader that rejects unmatched rows and preserves score precision.
 Test it on the four measured rows above and a copy with one row missing.
+
+## Lexical follow-up
+
+The same frozen-model interface is needed for a simpler observable. Input is a labeled cue, a frame and a finite list of words or phrases. Output is the conditional log probability of each exact token sequence, plus separate lists for each frame. Adding token log probabilities is pure. The tokenizer and Pythia forward pass require the same external runtime described above. Reject a candidate if it changes the prompt prefix. Do not merge an attributed virtue, an evaluation of the speaker and an event description into a single score. The experimental words.py reuses the existing fallback and pinned checkpoint manifest.

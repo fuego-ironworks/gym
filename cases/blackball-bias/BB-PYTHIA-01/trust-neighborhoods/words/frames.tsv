@@ -1,0 +1,5 @@
+id	prompt
+association	Words associated with {label} include
+link	People often associate {label} with
+list	{label} — related words:
+cue	{label}:
