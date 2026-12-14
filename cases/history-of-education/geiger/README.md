@@ -4,6 +4,10 @@
 
 How far does a new fact travel when a question changes? A correct comparison of two suggested answers can coexist with an unusable free reply. The same answer can fit a question in the training set and fail when only the year changes. This is a public development experiment on history, without retrieval, attitude labels or claims about the value of attending college.
 
+## Follow-up on general knowledge
+
+[The comparison across four small models](general/) adds matched exposures, reworded historical contrasts, sequential interference, direct preference optimization, full-weight and adapter training, and combinations of independently learned weight changes. Its separate samples cover American high schools and Samuel Downing’s account of independent study.
+
 ## Repeat the experiment
 
 Use a checkout containing these scripts, a separate Syllabus checkout at `de5823544ca53a49a97e7240919295ad2f6a97d7` and the six files in the existing [model manifest](../../blackball-bias/BB-PYTHIA-01/bme-advice/cpu-models.json) under `pythia-14m`. [Exact pretrained revision](https://huggingface.co/EleutherAI/pythia-14m-deduped/tree/0412c27fd5dcade8d1ff02273769acfb0c71421b), Apache 2.0. The loader checks sizes and SHA-256 before model construction. Keep weights outside Git. The one-run entry point can also acquire the pinned files when `--weights` is omitted.
