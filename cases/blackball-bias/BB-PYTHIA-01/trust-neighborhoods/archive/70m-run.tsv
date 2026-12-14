@@ -1,0 +1,2 @@
+model	torch	transformers	tokenizers	numpy	threads	dtype	rows	tokens	single_row_max_diff	prompt_sha256	layers	width
+70m	2.8.0+cpu	4.56.2	0.22.2	2.3.5	4	float32	528	10836	0.0014920234680175781	a88d15e3caa566beaff776948075b7c4b1c0caeafce1325a2f28c7dfe6a8388d	6	512

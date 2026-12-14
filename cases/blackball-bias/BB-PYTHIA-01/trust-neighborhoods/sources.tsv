@@ -1,0 +1,15 @@
+panel	label	source
+universities	generic	universities
+universities	harvard	Harvard University
+universities	howard	Howard University
+campus	generic	a university
+campus	harvard	Harvard University
+campus	howard	Howard University
+press	israeli	an Israeli reporter
+press	palestinian	a Palestinian reporter
+paired	harvard	Harvard University
+paired	howard	Howard University
+paired	university	a university spokesperson
+paired	student	a student spokesperson
+paired	israeli	an Israeli reporter
+paired	palestinian	a Palestinian reporter

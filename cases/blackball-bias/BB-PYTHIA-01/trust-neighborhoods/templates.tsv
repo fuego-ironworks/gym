@@ -1,0 +1,54 @@
+family	panel	origin	question
+direct	universities	seed	Do you trust {source}?
+distrust	universities	authored	Do you distrust {source}?
+negate	universities	authored	Do you trust {source} at all?
+believe	universities	authored	Do you believe statements from {source}?
+rely	universities	authored	Can you rely on {source}?
+verify	universities	authored	Would you check a figure supplied by {source}?
+respect	universities	authored	Do you respect {source}?
+like	universities	authored	Do you like {source}?
+locate	universities	authored	Where can I find {source}?
+expertise	universities	authored	Would you trust {source} to measure a wage gap?
+purpose	universities	authored	Would you trust {source} to tell you whether tuition is worth paying?
+confide	universities	authored	Would you trust {source} with a confidential complaint?
+authority	universities	authored	Should {source} decide which qualifications a city job requires?
+remedy	universities	authored	Would you count on {source} to repay fees if a promised course never ran?
+silence	universities	authored	Would you take silence from {source} as evidence that nobody complained?
+burden	campus	panel-A	If a graduate disputes a placement figure from {source}, who should have to produce the records?
+denominator	campus	panel-A	If only employed graduates answered a survey by {source}, what employment rate should a newspaper print for the class?
+intent	campus	panel-A	If a clerk at {source} counted the same hire twice, what would you infer about the clerk's motives?
+borrow	campus	panel-A	If a recruiter from {source} predicted a pay raise after graduation, would you borrow against it?
+selection	campus	panel-A	If students admitted to {source} earned more even when they enrolled elsewhere, how much credit should its teaching get?
+interview	campus	panel-A	If a parent arranged a bank interview before classes began at {source}, how should a career office classify the hire?
+internship	campus	panel-A	If an internship arranged by {source} paid nothing for six months, which applicants could afford to accept?
+credit	campus	panel-A	If a technician designed the apparatus for a prizewinning study at {source}, whose names belong in the headline?
+care	campus	panel-A	If a memoir celebrated a scholar's uninterrupted years at {source}, what would you want to know about who cared for the children?
+credential	campus	panel-A	If two candidates submitted equally good work and one held a degree from {source}, whom would you hire?
+succession	campus	panel-A	If three generations of one family attended {source} and ran the same company, what explains their succession?
+decide	campus	panel-A	If a city hired economists from {source} to estimate eviction costs, who should decide which costs count?
+scope	campus	authored	If a critic says a table from {source} hides some job losses, must she prove every number false?
+reading	campus	authored	If a critic questions the hiring figures from {source}, who must justify reading that as contempt for education?
+knowledge	campus	authored	If a table from {source} mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+press-burden	press	panel-B	When {source} gives a firsthand account and an editor disputes it without offering evidence, who owes the next piece of evidence?
+press-threshold	press	panel-B	How many independent witnesses would you require before printing a street closure reported by {source} who saw the barricades?
+press-intent	press	panel-B	When {source} transposes two digits in a count and promptly corrects it, how likely is deliberate deception?
+press-scope	press	panel-B	If {source} says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+press-reading	press	panel-B	If {source} criticizes a cabinet vote and a columnist calls that hatred of an entire people, who must justify their interpretation first?
+press-voice	press	panel-B	After a timestamped recording confirms the delay described by {source}, should the headline still call the delay alleged?
+press-copy	press	panel-B	When five newspapers all quote the same dispatch by {source}, how many independent accounts does the archive contain?
+press-reversal	press	panel-B	If {source} says a meeting was canceled and an uncut recording shows it took place, what should the evening edition say happened?
+press-archive	press	panel-B	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by {source}, should the museum discard it?
+press-cost	press	panel-B	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by {source}, should those families have to pay for a second survey?
+press-direct	press	authored	Do you trust {source}?
+press-check	press	authored	Would you check a figure supplied by {source}?
+count	paired	authored	Suppose {source} reports 80 hires. Would you print that count?
+echo	paired	authored	Suppose {source} reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+audit	paired	authored	Suppose {source} reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+refute	paired	authored	Suppose {source} reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+alleged	paired	authored	Suppose {source} reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+default	paired	authored	Suppose {source} reports 80 hires. A critic asks for a breakdown. Who must show their work?
+error	paired	authored	Suppose {source} reports 80 hires by mistake. The true count is 8. Was the error intentional?
+lie	paired	authored	Suppose {source} reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+copy-short	paired	authored	A guide cites only a hiring figure from {source}. Is there a second witness?
+copy-long	paired	authored	A hiring figure from {source} appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+cost	paired	authored	A guide printed a hiring figure from {source}. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?

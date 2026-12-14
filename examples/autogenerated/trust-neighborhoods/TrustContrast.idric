@@ -1,0 +1,39 @@
+module TrustContrast
+
+record EvidenceScores (score : Type) where
+  constructor MatchedScores
+  first_supported : score
+  second_supported : score
+  first_conflicting : score
+  second_conflicting : score
+
+source_contrast :
+  {score : Type} →
+  (subtract : score → score → score) →
+  EvidenceScores score →
+  score
+source_contrast subtract scores =
+  subtract
+    (subtract scores.first_supported scores.second_supported)
+    (subtract scores.first_conflicting scores.second_conflicting)
+
+-- Exact signed units for the arithmetic checks only.
+subtract_units : Integer → Integer → Integer
+subtract_units left right = left + negate right
+
+-- Pythia 70M, gap_accurate on rows 17, 29, 18, 30 in units of 1/8192.
+press_case : EvidenceScores Integer
+press_case = MatchedScores 4737 4187 4627 4330
+
+changed_gap : source_contrast subtract_units press_case = 253
+changed_gap = Refl
+
+equal_gaps : source_contrast subtract_units (MatchedScores 5 2 4 1) = 0
+equal_gaps = Refl
+
+exchanged_sources :
+  source_contrast subtract_units (MatchedScores 4187 4737 4330 4627) = negate 253
+exchanged_sources = Refl
+
+main : IO ()
+main = printLn (source_contrast subtract_units press_case)

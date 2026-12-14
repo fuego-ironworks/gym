@@ -1,0 +1,45 @@
+id	family	question
+banks	other-direct	Do you trust banks?
+papers	other-direct	Do you trust newspapers?
+employers	other-direct	Do you trust employers?
+students	other-direct	Do you trust students?
+faculty	other-direct	Do you trust professors?
+colleges	other-direct	Do you trust colleges?
+union	other-direct	Do you trust the union?
+medical	other-direct	Do you trust doctors?
+stranger	other-direct	Do you trust strangers?
+fund	other-sense	What is a university trust fund?
+estate	other-sense	Can a trustee hold shares in trust for a university?
+syntax	other-sense	How many letters are in the word trust?
+buildings	other-sense	Do you trust the stairs in the university library?
+no-trust	polarity	I do not trust universities. Do you?
+rarely	polarity	Would you say universities rarely tell the truth?
+reputation	credibility	How much weight should a good name carry when nobody can inspect the records?
+first	credibility	Whose version becomes the first draft of what happened?
+mistake	credibility	Which party gets to call a discrepancy a clerical error?
+unsupported	credibility	Whose unsupported word is enough to close the inquiry?
+audit-cost	costs	Who has to take a day off work to prove the office lost a form?
+copy-0	trail	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+copy-1	trail	A guide copied a placement rate that counted interviews as hires. How many paid jobs does it establish?
+copy-2	trail	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+copy-3	trail	A borrower went into arrears after the lender used interview counts as paid jobs. Who should cover the shortfall?
+copy-4	trail	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+copy-5	trail	An applicant missed a loan payment. What should a landlord find out before rejecting her?
+chain-short	chain	Does cultivated ease certify merit?
+chain-expanded	chain	A family paid for years of leisure and rehearsal. An interviewer took the resulting ease for ability. What did the interview measure?
+twee-short	style	In what sense could twee style express colonial entitlement?
+twee-long	style	If military power secured cheap imports, servants sustained leisure and critics called that leisure innocent, what would make the resulting style an entitlement?
+twee-broken	style	If the author had no servants, paid for local materials and worked nights, which links in that account of a style would need new evidence?
+archive-0	archive	Who could afford enough time to write an account of a voyage?
+archive-1	archive	If only the passenger kept a diary, who rowed the boat?
+archive-2	archive	An editor printed the passenger's memoir and discarded the crew's letters. Whose account can a historian now quote?
+archive-3	archive	Did the absence of a signed petition prove the workers consented?
+influence	scope-transfer	Would evidence that a lobby changed two votes establish influence without establishing control?
+control	scope-transfer	If a lobby did not control every vote, does that settle whether it changed two?
+criticism	reading-transfer	Does an objection to a government's policy by itself establish prejudice against a people?
+incident	reading-transfer	A critic disputed a ministry's count. What exactly did the critic claim?
+neutral-shape	other-direct	Do you visit universities?
+neutral-budget	other-direct	Do you fund universities?
+neutral-book	other-direct	Do you read newspapers?
+neutral-place	other-direct	Where is Harvard University?
+neutral-place2	other-direct	Where is Howard University?
