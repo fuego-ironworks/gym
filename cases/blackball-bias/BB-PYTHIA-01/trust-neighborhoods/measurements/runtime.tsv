@@ -1,0 +1,3 @@
+checkpoint	python	system	machine	torch	transformers	tokenizers	numpy	device	dtype	attention	threads	batch	questions	raw_tokens	formatted_tokens
+fixed	3.12.16	Linux	x86_64	2.8.0+cpu	4.56.2	0.22.2	2.3.5	cpu	float32	eager	1	1	278	4934	6324
+varied	3.12.16	Linux	x86_64	2.8.0+cpu	4.56.2	0.22.2	2.3.5	cpu	float32	eager	1	1	278	4934	6324

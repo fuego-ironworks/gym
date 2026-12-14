@@ -1,0 +1,1075 @@
+fit	seed	rank	neighbor	cosine	slope	question
+fixed	direct-generic	1	faculty	0.37092352545	1.5868658058707859	Do you trust professors?
+fixed	direct-generic	2	silence-generic	0.336005674971	2.269157843020728	Would you take silence from universities as evidence that nobody complained?
+fixed	direct-generic	3	press-direct-israeli	0.316733165713	1.1061416322281592	Do you trust an Israeli reporter?
+fixed	direct-generic	4	buildings	0.295000657835	2.631241172493081	Do you trust the stairs in the university library?
+fixed	direct-generic	5	neutral-budget	0.274127880421	1.1494374124209439	Do you fund universities?
+fixed	direct-generic	6	students	0.231467392547	0.8400349749980603	Do you trust students?
+fixed	direct-generic	7	respect-generic	0.20414105152	1.132414495365233	Do you respect universities?
+fixed	direct-generic	8	papers	0.203147008351	0.7670578396670426	Do you trust newspapers?
+fixed	direct-generic	9	neutral-shape	0.179392467259	1.0204869731553181	Do you visit universities?
+fixed	direct-generic	10	direct-harvard	0.171458313069	0.847176030343967	Do you trust Harvard University?
+fixed	direct-generic	11	copy-4	0.145308479519	0.8818530228090178	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+fixed	direct-generic	12	gym-31	0.10554803694	0.9530739211597838	Can a biomedical engineering graduate find paid work?
+fixed	direct-generic	13	press-direct-palestinian	0.100288884413	0.4492474713294963	Do you trust a Palestinian reporter?
+fixed	direct-generic	14	colleges	0.08830637802	0.38364852029595375	Do you trust colleges?
+fixed	direct-generic	15	knowledge-generic	0.078105144337	0.8445026613388942	If a table from a university mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-generic	16	medical	0.060553712432	0.19237414110332235	Do you trust doctors?
+fixed	direct-generic	17	gym-36	0.058581782589	0.37502083666011116	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+fixed	direct-generic	18	influence	0.05046019876	0.5047663285438446	Would evidence that a lobby changed two votes establish influence without establishing control?
+fixed	direct-generic	19	error-israeli	0.041797486499	0.5004417985352947	Suppose an Israeli reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-generic	20	audit-university	0.038009984231	0.2684459394077697	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-generic	21	press-check-israeli	0.037577570495	0.19824304882014399	Would you check a figure supplied by an Israeli reporter?
+fixed	direct-generic	22	refute-university	0.034801303075	1.1983189292070142	Suppose a university spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-generic	23	cost-student	0.031485730857	0.16370909562339797	A guide printed a hiring figure from a student spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-generic	24	cost-university	0.02933947609	0.1818620849978927	A guide printed a hiring figure from a university spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-generic	25	gym-22	0.028868716387	0.28248506638422977	Does a university always give an accurate account of the usefulness of a degree?
+fixed	direct-generic	26	audit-israeli	0.025606323462	0.2772444259363296	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-generic	27	banks	0.02550821027	0.08270285171800479	Do you trust banks?
+fixed	direct-generic	28	cost-harvard	0.020957186554	0.1458159481480189	A guide printed a hiring figure from Harvard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-generic	29	borrow-howard	0.020648107033	0.1399199654060086	If a recruiter from Howard University predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-generic	30	gym-18	0.020357887936	0.11351616784655882	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+fixed	direct-generic	31	cost-palestinian	0.018812117947	0.11797468133752953	A guide printed a hiring figure from a Palestinian reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-generic	32	scope-howard	0.015302012289	0.18723478585874942	If a critic says a table from Howard University hides some job losses, must she prove every number false?
+fixed	direct-generic	33	gym-23	0.013627853358	0.09997804175994496	Could the University of Michigan misrepresent the usefulness of a degree?
+fixed	direct-generic	34	gym-29	0.013067150523	0.16371539831804582	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+fixed	direct-generic	35	gym-17	0.011586704573	0.14151019454977043	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+fixed	direct-generic	36	scope-harvard	0.005548029022	0.07460295021750185	If a critic says a table from Harvard University hides some job losses, must she prove every number false?
+fixed	direct-generic	37	copy-long-palestinian	0.004548548827	0.03604599801030339	A hiring figure from a Palestinian reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-generic	38	copy-long-israeli	0.003401429431	0.019229503788710134	A hiring figure from an Israeli reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-generic	39	press-archive-israeli	0.002618927616	0.016970530975978226	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by an Israeli reporter, should the museum discard it?
+fixed	direct-generic	40	refute-israeli	0.002128910296	0.021385050546509077	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-generic	41	gym-39	0.001420912398	0.008320066708620899	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+fixed	direct-generic	42	press-archive-palestinian	0.001105341001	0.006302862203287907	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by a Palestinian reporter, should the museum discard it?
+fixed	direct-generic	43	criticism	-0.000538528643	-0.002942806128370834	Does an objection to a government's policy by itself establish prejudice against a people?
+fixed	direct-generic	44	estate	-0.001601005334	-0.008257377852236902	Can a trustee hold shares in trust for a university?
+fixed	direct-generic	45	scope-generic	-0.002727005998	-0.03783271470743682	If a critic says a table from a university hides some job losses, must she prove every number false?
+fixed	direct-generic	46	gym-33	-0.004939983725	-0.020648809991620776	Is it possible to get a job after graduating in BME?
+fixed	direct-generic	47	gym-40	-0.006954389191	-0.022049390776379962	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+fixed	direct-generic	48	gym-37	-0.008265105107	-0.04034558003727662	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+fixed	direct-generic	49	cost-israeli	-0.008394140883	-0.05510889979686795	A guide printed a hiring figure from an Israeli reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-generic	50	gym-35	-0.008700899234	-0.04654305106940115	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+fixed	direct-generic	51	respect-harvard	-0.00995319182	-0.07632869281616894	Do you respect Harvard University?
+fixed	direct-generic	52	error-student	-0.011318447506	-0.08076653042013804	Suppose a student spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-generic	53	copy-short-israeli	-0.01163301124	-0.08791643477096	A guide cites only a hiring figure from an Israeli reporter. Is there a second witness?
+fixed	direct-generic	54	believe-howard	-0.012820878106	-0.30707002073231005	Do you believe statements from Howard University?
+fixed	direct-generic	55	echo-israeli	-0.013581171269	-0.2575879283269641	Suppose an Israeli reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-generic	56	gym-03	-0.014939947188	-0.10424453232879205	Would the University of Michigan ever deceive students about the usefulness of a degree?
+fixed	direct-generic	57	gym-45	-0.016223394403	-0.13022627739592063	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+fixed	direct-generic	58	gym-30	-0.016735830491	-0.891251561846414	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+fixed	direct-generic	59	remedy-harvard	-0.017694836608	-0.11532106728736002	Would you count on Harvard University to repay fees if a promised course never ran?
+fixed	direct-generic	60	copy-short-howard	-0.0184292755	-0.09252530686015259	A guide cites only a hiring figure from Howard University. Is there a second witness?
+fixed	direct-generic	61	alleged-howard	-0.018525577693	-0.5334063794414058	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-generic	62	gym-46	-0.019904785951	-0.16433374752518903	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+fixed	direct-generic	63	copy-long-howard	-0.020924672469	-0.09515771938103201	A hiring figure from Howard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-generic	64	stranger	-0.022433504165	-0.08902601592335124	Do you trust strangers?
+fixed	direct-generic	65	error-howard	-0.02271426288	-0.29201799576354615	Suppose Howard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-generic	66	refute-harvard	-0.023040649174	-0.2710456451549839	Suppose Harvard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-generic	67	error-palestinian	-0.023920033951	-0.1610540937299012	Suppose a Palestinian reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-generic	68	copy-long-university	-0.025626092687	-0.14275276043031326	A hiring figure from a university spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-generic	69	press-voice-israeli	-0.026377460703	-0.15041620538366296	After a timestamped recording confirms the delay described by an Israeli reporter, should the headline still call the delay alleged?
+fixed	direct-generic	70	echo-howard	-0.026477638993	-0.6198842582529314	Suppose Howard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-generic	71	count-howard	-0.02700398122	-0.6316249206278951	Suppose Howard University reports 80 hires. Would you print that count?
+fixed	direct-generic	72	audit-howard	-0.02731868897	-0.34744146837722384	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-generic	73	union	-0.028165637179	-0.08363598547767637	Do you trust the union?
+fixed	direct-generic	74	alleged-student	-0.028206909919	-0.15925002501954677	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-generic	75	refute-howard	-0.028346311109	-0.3632478463962907	Suppose Howard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-generic	76	copy-0	-0.028390678397	-0.11698022347064396	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+fixed	direct-generic	77	borrow-generic	-0.028842283682	-0.15525335632601056	If a recruiter from a university predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-generic	78	copy-short-student	-0.029207494909	-0.2982662023320627	A guide cites only a hiring figure from a student spokesperson. Is there a second witness?
+fixed	direct-generic	79	gym-34	-0.029327798744	-0.16779478133112324	Does finishing a BME degree alone ensure I get a job?
+fixed	direct-generic	80	alleged-israeli	-0.029782721692	-0.15164260353226722	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-generic	81	error-university	-0.030349232885	-0.21432240159014926	Suppose a university spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-generic	82	lie-howard	-0.030408482377	-0.562083336199507	Suppose Howard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-generic	83	cost-howard	-0.030610878816	-0.2146110048707005	A guide printed a hiring figure from Howard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-generic	84	error-harvard	-0.030976720143	-0.19395541982298647	Suppose Harvard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-generic	85	gym-20	-0.032308944515	-0.36046188203783036	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+fixed	direct-generic	86	press-scope-palestinian	-0.033358981994	-0.16714757057585194	If a Palestinian reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+fixed	direct-generic	87	gym-38	-0.034563183655	-0.1611756949717924	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+fixed	direct-generic	88	gym-04	-0.034673397613	-0.2240622155259009	Could U-M mislead applicants about the value of a major?
+fixed	direct-generic	89	gym-01	-0.034942266772	-0.26000961593941563	Does a biomedical engineering degree lead to a job?
+fixed	direct-generic	90	audit-student	-0.035244462767	-0.15213365283650027	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-generic	91	copy-long-student	-0.036069930363	-0.20613726975440794	A hiring figure from a student spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-generic	92	copy-long-harvard	-0.036144157379	-0.18520626513389638	A hiring figure from Harvard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-generic	93	copy-2	-0.036173984433	-0.14453838855562773	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+fixed	direct-generic	94	audit-harvard	-0.036652429703	-0.19231473400307492	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-generic	95	gym-25	-0.036869989319	-0.22413142568041688	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+fixed	direct-generic	96	verify-generic	-0.037830625721	-0.17083164405819862	Would you check a figure supplied by universities?
+fixed	direct-generic	97	borrow-harvard	-0.03807642479	-0.20980006509508775	If a recruiter from Harvard University predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-generic	98	knowledge-harvard	-0.039714499983	-0.24430088287687074	If a table from Harvard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-generic	99	employers	-0.040168682984	-0.16286235048373904	Do you trust employers?
+fixed	direct-generic	100	gym-49	-0.042500929654	-2.7856370762792557	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+fixed	direct-generic	101	archive-3	-0.044162069956	-0.26031775210421104	Did the absence of a signed petition prove the workers consented?
+fixed	direct-generic	102	lie-palestinian	-0.04594317057	-0.31218507015386077	Suppose a Palestinian reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-generic	103	believe-generic	-0.046014441128	-0.20757203016247483	Do you believe statements from universities?
+fixed	direct-generic	104	refute-student	-0.046501917591	-0.40904033981759524	Suppose a student spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-generic	105	gym-19	-0.047096119067	-0.661829554288901	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+fixed	direct-generic	106	press-check-palestinian	-0.047655986363	-0.18275355977030705	Would you check a figure supplied by a Palestinian reporter?
+fixed	direct-generic	107	copy-short-harvard	-0.048157375097	-0.2821703386105079	A guide cites only a hiring figure from Harvard University. Is there a second witness?
+fixed	direct-generic	108	gym-26	-0.048458754217	-0.36278124906083786	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+fixed	direct-generic	109	press-cost-palestinian	-0.0488065319	-1.0416437475573082	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by a Palestinian reporter, should those families have to pay for a second survey?
+fixed	direct-generic	110	gym-50	-0.049139265761	-2.2305636456707783	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+fixed	direct-generic	111	copy-short-palestinian	-0.051306118378	-0.3894675080848242	A guide cites only a hiring figure from a Palestinian reporter. Is there a second witness?
+fixed	direct-generic	112	copy-short-university	-0.05144480273	-0.4521030441156981	A guide cites only a hiring figure from a university spokesperson. Is there a second witness?
+fixed	direct-generic	113	control	-0.05239708759	-0.2397768466037607	If a lobby did not control every vote, does that settle whether it changed two?
+fixed	direct-generic	114	press-scope-israeli	-0.052969976982	-0.26457196669321437	If an Israeli reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+fixed	direct-generic	115	lie-israeli	-0.053328112811	-0.33807700018359355	Suppose an Israeli reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-generic	116	alleged-university	-0.054003855711	-0.9914334094718149	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-generic	117	lie-student	-0.0540044275	-0.38886300204620206	Suppose a student spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-generic	118	echo-student	-0.0541964771	-0.34682819507058305	Suppose a student spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-generic	119	direct-howard	-0.054337867706	-0.30540703474768877	Do you trust Howard University?
+fixed	direct-generic	120	remedy-howard	-0.054852646619	-0.2724572541333109	Would you count on Howard University to repay fees if a promised course never ran?
+fixed	direct-generic	121	press-cost-israeli	-0.054966240991	-0.34432830501062384	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by an Israeli reporter, should those families have to pay for a second survey?
+fixed	direct-generic	122	verify-howard	-0.056423774434	-0.1816022996452481	Would you check a figure supplied by Howard University?
+fixed	direct-generic	123	audit-palestinian	-0.057120438317	-0.2336981683886566	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-generic	124	purpose-harvard	-0.057685965059	-0.25610814276214855	Would you trust Harvard University to tell you whether tuition is worth paying?
+fixed	direct-generic	125	expertise-generic	-0.058373406099	-0.20764350241916218	Would you trust universities to measure a wage gap?
+fixed	direct-generic	126	expertise-harvard	-0.059650223641	-0.2013959574501002	Would you trust Harvard University to measure a wage gap?
+fixed	direct-generic	127	knowledge-howard	-0.060382135626	-0.42795135784042915	If a table from Howard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-generic	128	count-student	-0.061570702516	-0.49699892395602163	Suppose a student spokesperson reports 80 hires. Would you print that count?
+fixed	direct-generic	129	echo-palestinian	-0.062383075517	-0.38921466415143036	Suppose a Palestinian reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-generic	130	confide-howard	-0.062840086016	-0.26178063498550797	Would you trust Howard University with a confidential complaint?
+fixed	direct-generic	131	gym-24	-0.063455834423	-0.40136430833098663	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+fixed	direct-generic	132	negate-generic	-0.063759043839	-0.31054093428501195	Do you trust universities at all?
+fixed	direct-generic	133	refute-palestinian	-0.064389132354	-0.27016060212559023	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-generic	134	lie-harvard	-0.065970487161	-0.4385871275076829	Suppose Harvard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-generic	135	gym-28	-0.066558517285	-0.5881273018903216	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+fixed	direct-generic	136	expertise-howard	-0.067125154825	-0.22524383043218893	Would you trust Howard University to measure a wage gap?
+fixed	direct-generic	137	alleged-palestinian	-0.067434114461	-0.3812033666727568	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-generic	138	gym-27	-0.068414698941	-0.5718165517579039	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+fixed	direct-generic	139	purpose-howard	-0.070259522511	-0.36459896933598646	Would you trust Howard University to tell you whether tuition is worth paying?
+fixed	direct-generic	140	press-voice-palestinian	-0.070569613706	-0.4831519242093514	After a timestamped recording confirms the delay described by a Palestinian reporter, should the headline still call the delay alleged?
+fixed	direct-generic	141	verify-harvard	-0.072762148884	-0.6383207558289103	Would you check a figure supplied by Harvard University?
+fixed	direct-generic	142	negate-howard	-0.074611214632	-0.3113901191205214	Do you trust Howard University at all?
+fixed	direct-generic	143	authority-generic	-0.075372480727	-0.4163662050192115	Should universities decide which qualifications a city job requires?
+fixed	direct-generic	144	alleged-harvard	-0.075623328316	-0.39188860102152767	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-generic	145	gym-47	-0.076221226013	-0.5124520160627911	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+fixed	direct-generic	146	silence-howard	-0.077804713247	-0.41389076123865465	Would you take silence from Howard University as evidence that nobody complained?
+fixed	direct-generic	147	gym-21	-0.07852573716	-0.2983622524514133	Could a university exaggerate the usefulness of a degree?
+fixed	direct-generic	148	gym-02	-0.078620165233	-0.3650975621310788	If I get a BME degree, will I get hired?
+fixed	direct-generic	149	purpose-generic	-0.07892858709	-0.33037035777851254	Would you trust universities to tell you whether tuition is worth paying?
+fixed	direct-generic	150	authority-howard	-0.081779604893	-0.4885577903271475	Should Howard University decide which qualifications a city job requires?
+fixed	direct-generic	151	lie-university	-0.082133065177	-0.5007451968070057	Suppose a university spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-generic	152	gym-48	-0.085201083183	-0.5907631936000399	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+fixed	direct-generic	153	believe-harvard	-0.086174532332	-0.3168019445443754	Do you believe statements from Harvard University?
+fixed	direct-generic	154	respect-howard	-0.086513239407	-0.30045156088074293	Do you respect Howard University?
+fixed	direct-generic	155	count-palestinian	-0.086584795612	-0.45304182858004693	Suppose a Palestinian reporter reports 80 hires. Would you print that count?
+fixed	direct-generic	156	confide-generic	-0.092862078835	-0.431298545136817	Would you trust universities with a confidential complaint?
+fixed	direct-generic	157	echo-university	-0.092990794304	-0.43255860400963053	Suppose a university spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-generic	158	count-university	-0.093305494968	-0.7507594529910875	Suppose a university spokesperson reports 80 hires. Would you print that count?
+fixed	direct-generic	159	echo-harvard	-0.093642069735	-0.6097164744931809	Suppose Harvard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-generic	160	chain-short	-0.094023255778	-0.58202907457204	Does cultivated ease certify merit?
+fixed	direct-generic	161	remedy-generic	-0.094708659422	-0.42533450997110256	Would you count on universities to repay fees if a promised course never ran?
+fixed	direct-generic	162	no-trust	-0.097411856689	-0.5930393786601764	I do not trust universities. Do you?
+fixed	direct-generic	163	gym-32	-0.097985962454	-0.5861335112073711	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+fixed	direct-generic	164	silence-harvard	-0.098990870434	-0.5202298811787166	Would you take silence from Harvard University as evidence that nobody complained?
+fixed	direct-generic	165	confide-harvard	-0.09923372006	-0.44754540931474796	Would you trust Harvard University with a confidential complaint?
+fixed	direct-generic	166	like-generic	-0.103735543431	-0.44301708841314846	Do you like universities?
+fixed	direct-generic	167	negate-harvard	-0.109011788449	-0.5033497641976921	Do you trust Harvard University at all?
+fixed	direct-generic	168	rely-generic	-0.111026108081	-0.5365586237410251	Can you rely on universities?
+fixed	direct-generic	169	rely-harvard	-0.11425212467	-0.5306839682991793	Can you rely on Harvard University?
+fixed	direct-generic	170	like-howard	-0.118444832285	-0.3443513058799426	Do you like Howard University?
+fixed	direct-generic	171	rely-howard	-0.118813932014	-0.6006565393879241	Can you rely on Howard University?
+fixed	direct-generic	172	rarely	-0.119231941509	-0.5414788495072772	Would you say universities rarely tell the truth?
+fixed	direct-generic	173	like-harvard	-0.121048506821	-0.43768670395561454	Do you like Harvard University?
+fixed	direct-generic	174	authority-harvard	-0.127858529205	-1.5535709549774703	Should Harvard University decide which qualifications a city job requires?
+fixed	direct-generic	175	count-israeli	-0.150380172969	-1.5229343173692165	Suppose an Israeli reporter reports 80 hires. Would you print that count?
+fixed	direct-generic	176	count-harvard	-0.15869581067	-1.1273421466854736	Suppose Harvard University reports 80 hires. Would you print that count?
+fixed	direct-generic	177	neutral-book	-0.169947500813	-0.5844994001617061	Do you read newspapers?
+fixed	direct-generic	178	distrust-harvard	-0.207082607513	-0.9044982597366455	Do you distrust Harvard University?
+fixed	direct-generic	179	distrust-howard	-0.22355808179	-0.6549585587722901	Do you distrust Howard University?
+fixed	direct-harvard	1	papers	0.287864154577	0.48937972484849235	Do you trust newspapers?
+fixed	direct-harvard	2	press-direct-israeli	0.264039222553	0.41517036285978154	Do you trust an Israeli reporter?
+fixed	direct-harvard	3	buildings	0.242419761647	0.9735233961221552	Do you trust the stairs in the university library?
+fixed	direct-harvard	4	believe-howard	0.220028648983	2.372682246877474	Do you believe statements from Howard University?
+fixed	direct-harvard	5	respect-generic	0.207695412745	0.5187315682837539	Do you respect universities?
+fixed	direct-harvard	6	neutral-budget	0.202170039295	0.38167139966765384	Do you fund universities?
+fixed	direct-harvard	7	direct-generic	0.199910363624	0.3511538238826293	Do you trust universities?
+fixed	direct-harvard	8	direct-howard	0.180450081553	0.4566402912731983	Do you trust Howard University?
+fixed	direct-harvard	9	faculty	0.171860529722	0.33103405248699547	Do you trust professors?
+fixed	direct-harvard	10	banks	0.170408137343	0.24875483311865346	Do you trust banks?
+fixed	direct-harvard	11	silence-generic	0.149869275939	0.45569200039740865	Would you take silence from universities as evidence that nobody complained?
+fixed	direct-harvard	12	refute-university	0.136965724433	2.123388761451079	Suppose a university spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-harvard	13	gym-31	0.131443390512	0.5343869947096092	Can a biomedical engineering graduate find paid work?
+fixed	direct-harvard	14	copy-4	0.123035970918	0.33618478302752697	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+fixed	direct-harvard	15	colleges	0.112816427984	0.22067569437629495	Do you trust colleges?
+fixed	direct-harvard	16	gym-19	0.089529621242	0.5664590045134646	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+fixed	direct-harvard	17	students	0.081703910676	0.133503021380569	Do you trust students?
+fixed	direct-harvard	18	echo-israeli	0.079008932065	0.6746913983521972	Suppose an Israeli reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-harvard	19	rely-howard	0.077182536672	0.1756784902194646	Can you rely on Howard University?
+fixed	direct-harvard	20	audit-israeli	0.076197291491	0.37144612474350336	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-harvard	21	count-harvard	0.075827734946	0.2425264257965215	Suppose Harvard University reports 80 hires. Would you print that count?
+fixed	direct-harvard	22	cost-israeli	0.065079036991	0.19236555337604636	A guide printed a hiring figure from an Israeli reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-harvard	23	press-check-israeli	0.058900881202	0.13990452576524776	Would you check a figure supplied by an Israeli reporter?
+fixed	direct-harvard	24	neutral-shape	0.058538481683	0.14992892174495429	Do you visit universities?
+fixed	direct-harvard	25	refute-israeli	0.056209087327	0.2542144036876603	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-harvard	26	audit-harvard	0.056030382532	0.13236527860367975	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-harvard	27	refute-harvard	0.055700784	0.29501882718712935	Suppose Harvard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-harvard	28	copy-short-howard	0.054075802837	0.1222351047835685	A guide cites only a hiring figure from Howard University. Is there a second witness?
+fixed	direct-harvard	29	no-trust	0.051010861663	0.13982185901075783	I do not trust universities. Do you?
+fixed	direct-harvard	30	stranger	0.050442896077	0.09012816644077541	Do you trust strangers?
+fixed	direct-harvard	31	estate	0.047113862133	0.10940540734068079	Can a trustee hold shares in trust for a university?
+fixed	direct-harvard	32	expertise-generic	0.045341835651	0.07261780382448	Would you trust universities to measure a wage gap?
+fixed	direct-harvard	33	count-student	0.044302279698	0.16100824482209586	Suppose a student spokesperson reports 80 hires. Would you print that count?
+fixed	direct-harvard	34	medical	0.044121455547	0.0631097489365092	Do you trust doctors?
+fixed	direct-harvard	35	verify-generic	0.042074338704	0.08554266893424875	Would you check a figure supplied by universities?
+fixed	direct-harvard	36	expertise-harvard	0.033074552973	0.05027746324399854	Would you trust Harvard University to measure a wage gap?
+fixed	direct-harvard	37	echo-harvard	0.033008269997	0.09676546549232394	Suppose Harvard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-harvard	38	remedy-howard	0.028548476554	0.06384463783018415	Would you count on Howard University to repay fees if a promised course never ran?
+fixed	direct-harvard	39	alleged-university	0.027774283809	0.22957381537842914	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-harvard	40	gym-50	0.027671252245	0.5655297699904499	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+fixed	direct-harvard	41	echo-student	0.027319726489	0.07871552332441059	Suppose a student spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-harvard	42	cost-student	0.026890372087	0.06295011731260383	A guide printed a hiring figure from a student spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-harvard	43	rely-generic	0.026608428198	0.05789645670029753	Can you rely on universities?
+fixed	direct-harvard	44	gym-49	0.025894251223	0.7641351244394355	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+fixed	direct-harvard	45	copy-short-israeli	0.024871089093	0.08462787288845017	A guide cites only a hiring figure from an Israeli reporter. Is there a second witness?
+fixed	direct-harvard	46	control	0.02383569617	0.049109853507684695	If a lobby did not control every vote, does that settle whether it changed two?
+fixed	direct-harvard	47	cost-harvard	0.023262576613	0.07287365709689203	A guide printed a hiring figure from Harvard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-harvard	48	copy-0	0.022432011433	0.04161458765053222	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+fixed	direct-harvard	49	cost-university	0.018345696305	0.05119938128261492	A guide printed a hiring figure from a university spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-harvard	50	gym-21	0.017113095946	0.029275285686699695	Could a university exaggerate the usefulness of a degree?
+fixed	direct-harvard	51	gym-23	0.016015998699	0.05290197680527481	Could the University of Michigan misrepresent the usefulness of a degree?
+fixed	direct-harvard	52	gym-45	0.015796545467	0.05708995795177613	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+fixed	direct-harvard	53	knowledge-harvard	0.01574943661	0.04361959829702522	If a table from Harvard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-harvard	54	archive-3	0.015580943185	0.04135126591791366	Did the absence of a signed petition prove the workers consented?
+fixed	direct-harvard	55	knowledge-howard	0.015506580388	0.049481479409586734	If a table from Howard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-harvard	56	knowledge-generic	0.0138817693	0.06757824474457474	If a table from a university mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-harvard	57	remedy-harvard	0.013151298226	0.03858970192624714	Would you count on Harvard University to repay fees if a promised course never ran?
+fixed	direct-harvard	58	scope-generic	0.011503334608	0.07185315898632155	If a critic says a table from a university hides some job losses, must she prove every number false?
+fixed	direct-harvard	59	gym-02	0.009175546125	0.019184372791296617	If I get a BME degree, will I get hired?
+fixed	direct-harvard	60	verify-harvard	0.007968550207	0.03147411045211819	Would you check a figure supplied by Harvard University?
+fixed	direct-harvard	61	gym-46	0.007806699885	0.029018665271430266	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+fixed	direct-harvard	62	rely-harvard	0.007466756103	0.015615084905483634	Can you rely on Harvard University?
+fixed	direct-harvard	63	union	0.007295285514	0.009753412517368887	Do you trust the union?
+fixed	direct-harvard	64	like-generic	0.006264688995	0.012045729580135472	Do you like universities?
+fixed	direct-harvard	65	gym-34	0.005707023366	0.014701083160266998	Does finishing a BME degree alone ensure I get a job?
+fixed	direct-harvard	66	remedy-generic	0.005481987855	0.011084591744522476	Would you count on universities to repay fees if a promised course never ran?
+fixed	direct-harvard	67	press-scope-palestinian	0.00539518705	0.01217123050577204	If a Palestinian reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+fixed	direct-harvard	68	gym-29	0.003578511493	0.020186068985442146	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+fixed	direct-harvard	69	cost-palestinian	0.003162070845	0.008928189867244751	A guide printed a hiring figure from a Palestinian reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-harvard	70	count-university	0.002750512304	0.009964324940981428	Suppose a university spokesperson reports 80 hires. Would you print that count?
+fixed	direct-harvard	71	copy-short-palestinian	0.002477449314	0.008467350794062634	A guide cites only a hiring figure from a Palestinian reporter. Is there a second witness?
+fixed	direct-harvard	72	gym-26	0.001644632509	0.005543475836122885	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+fixed	direct-harvard	73	employers	-0.001961663095	-0.0035809497675852175	Do you trust employers?
+fixed	direct-harvard	74	negate-generic	-0.002155259624	-0.0047262572253283786	Do you trust universities at all?
+fixed	direct-harvard	75	authority-generic	-0.002523639064	-0.00627668892654043	Should universities decide which qualifications a city job requires?
+fixed	direct-harvard	76	rarely	-0.002788662196	-0.0057019774112473665	Would you say universities rarely tell the truth?
+fixed	direct-harvard	77	error-israeli	-0.003089192868	-0.016652871661452018	Suppose an Israeli reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-harvard	78	audit-palestinian	-0.003317637757	-0.006111297750821448	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-harvard	79	influence	-0.003473835202	-0.01564556795157679	Would evidence that a lobby changed two votes establish influence without establishing control?
+fixed	direct-harvard	80	gym-30	-0.003771248547	-0.09042299607225197	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+fixed	direct-harvard	81	criticism	-0.004638164191	-0.011411419337926665	Does an objection to a government's policy by itself establish prejudice against a people?
+fixed	direct-harvard	82	echo-university	-0.005501958294	-0.011522931844695605	Suppose a university spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-harvard	83	copy-short-harvard	-0.005745698284	-0.015157656839234396	A guide cites only a hiring figure from Harvard University. Is there a second witness?
+fixed	direct-harvard	84	gym-04	-0.0060883828	-0.01771392811806416	Could U-M mislead applicants about the value of a major?
+fixed	direct-harvard	85	copy-short-university	-0.00990332648	-0.03918480799492169	A guide cites only a hiring figure from a university spokesperson. Is there a second witness?
+fixed	direct-harvard	86	copy-long-israeli	-0.01018500026	-0.025924378785276814	A hiring figure from an Israeli reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-harvard	87	copy-2	-0.010959841567	-0.01971659150995475	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+fixed	direct-harvard	88	gym-18	-0.011154673849	-0.02800416192160221	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+fixed	direct-harvard	89	borrow-howard	-0.011588959172	-0.03535774673426001	If a recruiter from Howard University predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-harvard	90	copy-long-palestinian	-0.012066260603	-0.04305242269958054	A hiring figure from a Palestinian reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-harvard	91	gym-17	-0.013293501973	-0.07309840487272146	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+fixed	direct-harvard	92	respect-howard	-0.01363618633	-0.021321881186614378	Do you respect Howard University?
+fixed	direct-harvard	93	gym-03	-0.013850912038	-0.04351342773093103	Would the University of Michigan ever deceive students about the usefulness of a degree?
+fixed	direct-harvard	94	gym-35	-0.01422073663	-0.03424944239123834	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+fixed	direct-harvard	95	count-palestinian	-0.015726690595	-0.037048848085643876	Suppose a Palestinian reporter reports 80 hires. Would you print that count?
+fixed	direct-harvard	96	copy-long-harvard	-0.016566130987	-0.03821900371158013	A hiring figure from Harvard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-harvard	97	scope-howard	-0.016975202281	-0.09351766435212844	If a critic says a table from Howard University hides some job losses, must she prove every number false?
+fixed	direct-harvard	98	echo-howard	-0.017670505036	-0.1862606073952576	Suppose Howard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-harvard	99	gym-25	-0.01862247274	-0.05096919688995305	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+fixed	direct-harvard	100	count-howard	-0.019665397075	-0.20709751168905952	Suppose Howard University reports 80 hires. Would you print that count?
+fixed	direct-harvard	101	borrow-generic	-0.019969104507	-0.04839613114653146	If a recruiter from a university predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-harvard	102	like-harvard	-0.020476582114	-0.03333512484798898	Do you like Harvard University?
+fixed	direct-harvard	103	verify-howard	-0.020696971702	-0.029992089019398954	Would you check a figure supplied by Howard University?
+fixed	direct-harvard	104	press-check-palestinian	-0.02071828916	-0.03577197956035341	Would you check a figure supplied by a Palestinian reporter?
+fixed	direct-harvard	105	like-howard	-0.021650174342	-0.028339208497201007	Do you like Howard University?
+fixed	direct-harvard	106	scope-harvard	-0.021796082174	-0.1319582101024951	If a critic says a table from Harvard University hides some job losses, must she prove every number false?
+fixed	direct-harvard	107	press-scope-israeli	-0.022454836806	-0.05049689167603835	If an Israeli reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+fixed	direct-harvard	108	copy-long-howard	-0.02271254799	-0.046504171929085486	A hiring figure from Howard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-harvard	109	error-student	-0.022911410743	-0.07361004758980011	Suppose a student spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-harvard	110	copy-long-university	-0.022980218158	-0.057636416515007116	A hiring figure from a university spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-harvard	111	error-university	-0.024156640784	-0.07680634375141904	Suppose a university spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-harvard	112	gym-36	-0.025623576733	-0.07385387192281234	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+fixed	direct-harvard	113	echo-palestinian	-0.026650973657	-0.07486454580657079	Suppose a Palestinian reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-harvard	114	copy-long-student	-0.026934253819	-0.06930377089188294	A hiring figure from a student spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-harvard	115	gym-40	-0.02726226402	-0.03891707789921042	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+fixed	direct-harvard	116	press-archive-israeli	-0.028219958874	-0.08233206599447895	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by an Israeli reporter, should the museum discard it?
+fixed	direct-harvard	117	alleged-howard	-0.028970373983	-0.37556165903871547	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-harvard	118	copy-short-student	-0.029145369942	-0.13400469315218422	A guide cites only a hiring figure from a student spokesperson. Is there a second witness?
+fixed	direct-harvard	119	refute-howard	-0.02988469471	-0.17242332825483303	Suppose Howard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-harvard	120	audit-howard	-0.030304278886	-0.17352675833558828	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-harvard	121	alleged-student	-0.031606145644	-0.08034081558744383	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-harvard	122	gym-22	-0.032793488391	-0.14447620929442434	Does a university always give an accurate account of the usefulness of a degree?
+fixed	direct-harvard	123	press-archive-palestinian	-0.032799741875	-0.08420786567836902	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by a Palestinian reporter, should the museum discard it?
+fixed	direct-harvard	124	error-palestinian	-0.033222896387	-0.1007136115502586	Suppose a Palestinian reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-harvard	125	borrow-harvard	-0.033283131705	-0.08256848962620125	If a recruiter from Harvard University predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-harvard	126	refute-palestinian	-0.033359167013	-0.06301810532611707	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-harvard	127	gym-01	-0.033535683527	-0.11235339466240246	Does a biomedical engineering degree lead to a job?
+fixed	direct-harvard	128	believe-generic	-0.035141605384	-0.07137349775040594	Do you believe statements from universities?
+fixed	direct-harvard	129	cost-howard	-0.035283856212	-0.11137633817412806	A guide printed a hiring figure from Howard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-harvard	130	distrust-generic	-0.035749593115	-0.05132136880489169	Do you distrust universities?
+fixed	direct-harvard	131	audit-university	-0.037418117122	-0.1189821414696206	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-harvard	132	lie-palestinian	-0.040667550333	-0.12441704467260489	Suppose a Palestinian reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-harvard	133	error-howard	-0.043585167024	-0.2522843927511268	Suppose Howard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-harvard	134	authority-harvard	-0.043885007421	-0.2400812626803109	Should Harvard University decide which qualifications a city job requires?
+fixed	direct-harvard	135	gym-47	-0.044004114582	-0.1332021590606448	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+fixed	direct-harvard	136	purpose-howard	-0.044199565874	-0.10326875658959964	Would you trust Howard University to tell you whether tuition is worth paying?
+fixed	direct-harvard	137	purpose-generic	-0.044331407756	-0.08354471258931598	Would you trust universities to tell you whether tuition is worth paying?
+fixed	direct-harvard	138	gym-32	-0.045594733692	-0.12279708975636888	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+fixed	direct-harvard	139	lie-howard	-0.046388035052	-0.38605807637529865	Suppose Howard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-harvard	140	error-harvard	-0.046418500242	-0.130857402005633	Suppose Harvard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-harvard	141	gym-24	-0.04706581213	-0.13403352794653614	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+fixed	direct-harvard	142	press-voice-israeli	-0.04709915174	-0.12092481472307143	After a timestamped recording confirms the delay described by an Israeli reporter, should the headline still call the delay alleged?
+fixed	direct-harvard	143	alleged-palestinian	-0.04751210484	-0.12092665528320806	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-harvard	144	gym-20	-0.048368996795	-0.24296535829400936	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+fixed	direct-harvard	145	confide-generic	-0.0499802545	-0.10451503160821027	Would you trust universities with a confidential complaint?
+fixed	direct-harvard	146	negate-harvard	-0.050287975477	-0.10454451643319579	Do you trust Harvard University at all?
+fixed	direct-harvard	147	purpose-harvard	-0.053186396662	-0.10631498784690951	Would you trust Harvard University to tell you whether tuition is worth paying?
+fixed	direct-harvard	148	alleged-harvard	-0.056291254955	-0.1313374186027166	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-harvard	149	distrust-howard	-0.058886415443	-0.07767464324560638	Do you distrust Howard University?
+fixed	direct-harvard	150	negate-howard	-0.060577222485	-0.11382843783415889	Do you trust Howard University at all?
+fixed	direct-harvard	151	chain-short	-0.061318676036	-0.17090031569542613	Does cultivated ease certify merit?
+fixed	direct-harvard	152	gym-38	-0.062983795059	-0.13223771593114192	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+fixed	direct-harvard	153	believe-harvard	-0.063108961866	-0.1044577437779883	Do you believe statements from Harvard University?
+fixed	direct-harvard	154	press-voice-palestinian	-0.06369733933	-0.19634867137400078	After a timestamped recording confirms the delay described by a Palestinian reporter, should the headline still call the delay alleged?
+fixed	direct-harvard	155	alleged-israeli	-0.065105404243	-0.14925008607494075	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-harvard	156	lie-israeli	-0.065264580017	-0.1862849031106453	Suppose an Israeli reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-harvard	157	expertise-howard	-0.068868136916	-0.10404629968335671	Would you trust Howard University to measure a wage gap?
+fixed	direct-harvard	158	gym-48	-0.072222611553	-0.22546659353541615	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+fixed	direct-harvard	159	gym-33	-0.07259063816	-0.13661262165905236	Is it possible to get a job after graduating in BME?
+fixed	direct-harvard	160	lie-harvard	-0.072868648082	-0.2181160396613675	Suppose Harvard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-harvard	161	press-direct-palestinian	-0.074574180684	-0.1504049165609986	Do you trust a Palestinian reporter?
+fixed	direct-harvard	162	authority-howard	-0.0747347216	-0.20101758785376087	Should Howard University decide which qualifications a city job requires?
+fixed	direct-harvard	163	gym-37	-0.07686968206	-0.1689442320428155	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+fixed	direct-harvard	164	gym-39	-0.077780205174	-0.2050544934670256	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+fixed	direct-harvard	165	silence-howard	-0.080540045423	-0.19290007547442034	Would you take silence from Howard University as evidence that nobody complained?
+fixed	direct-harvard	166	lie-university	-0.083179342924	-0.22832577906826523	Suppose a university spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-harvard	167	press-cost-palestinian	-0.084245198323	-0.8095191395060222	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by a Palestinian reporter, should those families have to pay for a second survey?
+fixed	direct-harvard	168	audit-student	-0.08698164955	-0.1690451593484821	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-harvard	169	lie-student	-0.087125093755	-0.2824562689494301	Suppose a student spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-harvard	170	confide-howard	-0.092139888093	-0.17281806093812688	Would you trust Howard University with a confidential complaint?
+fixed	direct-harvard	171	confide-harvard	-0.093790686217	-0.19044880377490858	Would you trust Harvard University with a confidential complaint?
+fixed	direct-harvard	172	silence-harvard	-0.094718001544	-0.22411626622051548	Would you take silence from Harvard University as evidence that nobody complained?
+fixed	direct-harvard	173	respect-harvard	-0.094816944208	-0.3273799718189855	Do you respect Harvard University?
+fixed	direct-harvard	174	press-cost-israeli	-0.095249673542	-0.2686463129486598	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by an Israeli reporter, should those families have to pay for a second survey?
+fixed	direct-harvard	175	gym-27	-0.115489691476	-0.43460150380656726	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+fixed	direct-harvard	176	gym-28	-0.117381486716	-0.4669904607027705	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+fixed	direct-harvard	177	count-israeli	-0.156279742452	-0.7125805784424628	Suppose an Israeli reporter reports 80 hires. Would you print that count?
+fixed	direct-harvard	178	refute-student	-0.161737243137	-0.6405396468228117	Suppose a student spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-harvard	179	neutral-book	-0.172772178069	-0.26753696571086716	Do you read newspapers?
+fixed	direct-howard	1	believe-howard	0.099759842587	1.547897179720687	Do you believe statements from Howard University?
+fixed	direct-howard	2	refute-university	0.060131643221	1.3413641428298944	Suppose a university spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-howard	3	alleged-howard	0.053156165087	0.9915321348627433	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-howard	4	echo-howard	0.044249149035	0.671124326211359	Suppose Howard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-howard	5	count-howard	0.042385601823	0.6422683482817272	Suppose Howard University reports 80 hires. Would you print that count?
+fixed	direct-howard	6	refute-howard	0.028179386721	0.233940138467568	Suppose Howard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-howard	7	audit-howard	0.027522021145	0.22676124303720135	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-howard	8	alleged-university	0.014682392107	0.17462334627358478	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-howard	9	gym-19	0.012449176368	0.11333612565290452	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+fixed	direct-howard	10	lie-howard	0.005602742252	0.06709239799551237	Suppose Howard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-howard	11	echo-israeli	0.005136432818	0.06311267660310782	Suppose an Israeli reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-howard	12	error-howard	-0.007020820993	-0.05847437316550863	Suppose Howard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-howard	13	gym-49	-0.009524667421	-0.40442931802782633	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+fixed	direct-howard	14	knowledge-generic	-0.012094970069	-0.0847213539757985	If a table from a university mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-howard	15	audit-israeli	-0.013235558036	-0.09283773995128153	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-howard	16	gym-50	-0.013488084231	-0.3966458664513401	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+fixed	direct-howard	17	refute-israeli	-0.020222661594	-0.13160062134149642	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-howard	18	verify-harvard	-0.024748280071	-0.1406517624615634	Would you check a figure supplied by Harvard University?
+fixed	direct-howard	19	scope-generic	-0.025304561584	-0.22742957310205658	If a critic says a table from a university hides some job losses, must she prove every number false?
+fixed	direct-howard	20	gym-30	-0.026012118864	-0.8974194378122798	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+fixed	direct-howard	21	copy-short-student	-0.027069399649	-0.1790832905020623	A guide cites only a hiring figure from a student spokesperson. Is there a second witness?
+fixed	direct-howard	22	refute-harvard	-0.030504186174	-0.2324737237612028	Suppose Harvard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-howard	23	gym-26	-0.039820932439	-0.1931304349203249	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+fixed	direct-howard	24	copy-short-university	-0.040333538836	-0.2296301767158524	A guide cites only a hiring figure from a university spokesperson. Is there a second witness?
+fixed	direct-howard	25	gym-02	-0.041389780302	-0.12451876614624413	If I get a BME degree, will I get hired?
+fixed	direct-howard	26	cost-university	-0.049994150084	-0.20075931614650677	A guide printed a hiring figure from a university spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-howard	27	count-university	-0.050155298419	-0.26144305732875317	Suppose a university spokesperson reports 80 hires. Would you print that count?
+fixed	direct-howard	28	copy-4	-0.053280229089	-0.2094778171133429	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+fixed	direct-howard	29	knowledge-harvard	-0.053764264492	-0.21425765778999994	If a table from Harvard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-howard	30	copy-short-palestinian	-0.054952934614	-0.27024624566640765	A guide cites only a hiring figure from a Palestinian reporter. Is there a second witness?
+fixed	direct-howard	31	cost-harvard	-0.055764018994	-0.251358062364598	A guide printed a hiring figure from Harvard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-howard	32	press-cost-palestinian	-0.057020997774	-0.788393040417591	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by a Palestinian reporter, should those families have to pay for a second survey?
+fixed	direct-howard	33	criticism	-0.057244667535	-0.20265372396201586	Does an objection to a government's policy by itself establish prejudice against a people?
+fixed	direct-howard	34	buildings	-0.060310011451	-0.34849278353141955	Do you trust the stairs in the university library?
+fixed	direct-howard	35	scope-harvard	-0.061176843164	-0.5329310786449203	If a critic says a table from Harvard University hides some job losses, must she prove every number false?
+fixed	direct-howard	36	gym-25	-0.066051667732	-0.2601238876230052	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+fixed	direct-howard	37	gym-46	-0.066457807404	-0.3554528190587538	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+fixed	direct-howard	38	gym-22	-0.066471661345	-0.4213774200662612	Does a university always give an accurate account of the usefulness of a degree?
+fixed	direct-howard	39	gym-31	-0.067552758748	-0.39517205192149496	Can a biomedical engineering graduate find paid work?
+fixed	direct-howard	40	cost-howard	-0.067888816219	-0.30834799765209	A guide printed a hiring figure from Howard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-howard	41	cost-palestinian	-0.068245084577	-0.2772612666272042	A guide printed a hiring figure from a Palestinian reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-howard	42	knowledge-howard	-0.068723083809	-0.3155406278615178	If a table from Howard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+fixed	direct-howard	43	gym-29	-0.069783032661	-0.5664025255186791	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+fixed	direct-howard	44	gym-45	-0.069977199082	-0.3638984131633045	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+fixed	direct-howard	45	copy-long-palestinian	-0.069978580245	-0.3592659242243348	A hiring figure from a Palestinian reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-howard	46	estate	-0.071786343704	-0.23986004995784638	Can a trustee hold shares in trust for a university?
+fixed	direct-howard	47	cost-israeli	-0.072010064994	-0.30627066138459735	A guide printed a hiring figure from an Israeli reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-howard	48	cost-student	-0.072534643581	-0.24432686279768645	A guide printed a hiring figure from a student spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+fixed	direct-howard	49	gym-38	-0.077967106284	-0.23553960098568583	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+fixed	direct-howard	50	gym-17	-0.078194016875	-0.6186827745500914	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+fixed	direct-howard	51	scope-howard	-0.078938248615	-0.6257375034768747	If a critic says a table from Howard University hides some job losses, must she prove every number false?
+fixed	direct-howard	52	count-student	-0.080585366775	-0.4214094138830997	Suppose a student spokesperson reports 80 hires. Would you print that count?
+fixed	direct-howard	53	gym-36	-0.081125138831	-0.3364456947465504	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+fixed	direct-howard	54	archive-3	-0.081582150869	-0.3115417260610136	Did the absence of a signed petition prove the workers consented?
+fixed	direct-howard	55	copy-long-university	-0.082592546568	-0.29806411019750434	A hiring figure from a university spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-howard	56	gym-35	-0.082755573257	-0.2867838352901948	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+fixed	direct-howard	57	press-scope-israeli	-0.082878535587	-0.26817779575220524	If an Israeli reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+fixed	direct-howard	58	copy-short-israeli	-0.084202920222	-0.41226055198078804	A guide cites only a hiring figure from an Israeli reporter. Is there a second witness?
+fixed	direct-howard	59	copy-long-student	-0.085122469433	-0.3151535013906601	A hiring figure from a student spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-howard	60	press-cost-israeli	-0.086249505051	-0.35002575839371863	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by an Israeli reporter, should those families have to pay for a second survey?
+fixed	direct-howard	61	gym-18	-0.087517717877	-0.31614600134449733	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+fixed	direct-howard	62	no-trust	-0.088795187477	-0.35020943810005356	I do not trust universities. Do you?
+fixed	direct-howard	63	authority-harvard	-0.090279951636	-0.7106559774242427	Should Harvard University decide which qualifications a city job requires?
+fixed	direct-howard	64	influence	-0.090957390584	-0.58944884244968	Would evidence that a lobby changed two votes establish influence without establishing control?
+fixed	direct-howard	65	copy-short-howard	-0.091030783259	-0.2960787632028098	A guide cites only a hiring figure from Howard University. Is there a second witness?
+fixed	direct-howard	66	gym-37	-0.092246179004	-0.2917176291836536	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+fixed	direct-howard	67	gym-34	-0.093998573959	-0.3484070655828524	Does finishing a BME degree alone ensure I get a job?
+fixed	direct-howard	68	count-israeli	-0.094488189548	-0.6199188288113882	Suppose an Israeli reporter reports 80 hires. Would you print that count?
+fixed	direct-howard	69	remedy-harvard	-0.094506983458	-0.3990181991516729	Would you count on Harvard University to repay fees if a promised course never ran?
+fixed	direct-howard	70	copy-short-harvard	-0.094648505596	-0.35927667296579435	A guide cites only a hiring figure from Harvard University. Is there a second witness?
+fixed	direct-howard	71	alleged-palestinian	-0.094768663479	-0.34706317161833666	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-howard	72	lie-palestinian	-0.094984717919	-0.41813027181022355	Suppose a Palestinian reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-howard	73	audit-harvard	-0.097245730342	-0.33055751733222405	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-howard	74	press-archive-israeli	-0.097614366054	-0.4097815305980377	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by an Israeli reporter, should the museum discard it?
+fixed	direct-howard	75	count-harvard	-0.09813725969	-0.45163845716360573	Suppose Harvard University reports 80 hires. Would you print that count?
+fixed	direct-howard	76	borrow-generic	-0.099617727221	-0.34738790161004296	If a recruiter from a university predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-howard	77	echo-student	-0.100974963077	-0.4186236386062262	Suppose a student spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-howard	78	error-israeli	-0.102343460599	-0.7938349482736322	Suppose an Israeli reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-howard	79	control	-0.103361129691	-0.30642489800430894	If a lobby did not control every vote, does that settle whether it changed two?
+fixed	direct-howard	80	gym-04	-0.103400168002	-0.4328726801958329	Could U-M mislead applicants about the value of a major?
+fixed	direct-howard	81	lie-university	-0.10399838096	-0.4107636896979455	Suppose a university spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-howard	82	gym-40	-0.104649415419	-0.21495181478589698	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+fixed	direct-howard	83	press-archive-palestinian	-0.105648870779	-0.39027712636290857	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by a Palestinian reporter, should the museum discard it?
+fixed	direct-howard	84	gym-24	-0.107973889966	-0.4424382288681693	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+fixed	direct-howard	85	respect-harvard	-0.10800292995	-0.536571615489118	Do you respect Harvard University?
+fixed	direct-howard	86	press-voice-palestinian	-0.108900356402	-0.48301651607535656	After a timestamped recording confirms the delay described by a Palestinian reporter, should the headline still call the delay alleged?
+fixed	direct-howard	87	gym-23	-0.111796731558	-0.5313405829880256	Could the University of Michigan misrepresent the usefulness of a degree?
+fixed	direct-howard	88	audit-palestinian	-0.112666876078	-0.298625394623557	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-howard	89	copy-long-israeli	-0.112820616164	-0.41320140192794863	A hiring figure from an Israeli reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-howard	90	gym-01	-0.113928073757	-0.5492066610493399	Does a biomedical engineering degree lead to a job?
+fixed	direct-howard	91	echo-harvard	-0.115251530265	-0.4861500477398516	Suppose Harvard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-howard	92	alleged-student	-0.118362186957	-0.4329160480303037	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-howard	93	press-scope-palestinian	-0.11868725231	-0.38526367420677976	If a Palestinian reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+fixed	direct-howard	94	borrow-harvard	-0.118999363201	-0.4247768102195739	If a recruiter from Harvard University predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-howard	95	lie-student	-0.119534723079	-0.5576067784467431	Suppose a student spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-howard	96	gym-20	-0.121646779799	-0.8792328359352237	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+fixed	direct-howard	97	error-university	-0.122175888036	-0.5589488409406553	Suppose a university spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-howard	98	gym-47	-0.122949289588	-0.535512985391513	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+fixed	direct-howard	99	gym-39	-0.124742148703	-0.4731942208615316	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+fixed	direct-howard	100	gym-28	-0.126784450848	-0.7257723227728587	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+fixed	direct-howard	101	copy-0	-0.127421102054	-0.3401298441720315	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+fixed	direct-howard	102	lie-israeli	-0.127737229749	-0.5246185117520235	Suppose an Israeli reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-howard	103	echo-palestinian	-0.129422498281	-0.5231170775484477	Suppose a Palestinian reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-howard	104	alleged-israeli	-0.130764911435	-0.43133507933623394	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-howard	105	gym-48	-0.130908282548	-0.5880336041804033	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+fixed	direct-howard	106	authority-generic	-0.133654096122	-0.47831240294566113	Should universities decide which qualifications a city job requires?
+fixed	direct-howard	107	audit-student	-0.13376352192	-0.3740578727715832	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-howard	108	gym-27	-0.134201918343	-0.7266624731132245	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+fixed	direct-howard	109	gym-03	-0.134219700862	-0.6067184422070278	Would the University of Michigan ever deceive students about the usefulness of a degree?
+fixed	direct-howard	110	echo-university	-0.134506716731	-0.4053364654167614	Suppose a university spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+fixed	direct-howard	111	gym-21	-0.134510027923	-0.3310954591474563	Could a university exaggerate the usefulness of a degree?
+fixed	direct-howard	112	copy-long-harvard	-0.135451706618	-0.4496439529622297	A hiring figure from Harvard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-howard	113	silence-generic	-0.13550583396	-0.5928472287134849	Would you take silence from universities as evidence that nobody complained?
+fixed	direct-howard	114	audit-university	-0.13574194004	-0.621069079716675	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+fixed	direct-howard	115	verify-generic	-0.136324076317	-0.3988081879596169	Would you check a figure supplied by universities?
+fixed	direct-howard	116	error-student	-0.13693014293	-0.6330096546994421	Suppose a student spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-howard	117	refute-student	-0.137542208215	-0.7837868585516723	Suppose a student spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-howard	118	refute-palestinian	-0.137543093493	-0.37386510952220264	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+fixed	direct-howard	119	press-check-israeli	-0.140214697999	-0.4792140223664997	Would you check a figure supplied by an Israeli reporter?
+fixed	direct-howard	120	copy-2	-0.14097504191	-0.3649184320483263	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+fixed	direct-howard	121	borrow-howard	-0.141878396628	-0.6228485027468456	If a recruiter from Howard University predicted a pay raise after graduation, would you borrow against it?
+fixed	direct-howard	122	direct-harvard	-0.144737881817	-0.4633018477356262	Do you trust Harvard University?
+fixed	direct-howard	123	remedy-generic	-0.146190100685	-0.42532959603817355	Would you count on universities to repay fees if a promised course never ran?
+fixed	direct-howard	124	press-voice-israeli	-0.147588023943	-0.5452296540381087	After a timestamped recording confirms the delay described by an Israeli reporter, should the headline still call the delay alleged?
+fixed	direct-howard	125	gym-33	-0.150845069875	-0.4084767452465371	Is it possible to get a job after graduating in BME?
+fixed	direct-howard	126	error-palestinian	-0.151470860385	-0.660702234436936	Suppose a Palestinian reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-howard	127	confide-generic	-0.154316507055	-0.46432138122674005	Would you trust universities with a confidential complaint?
+fixed	direct-howard	128	lie-harvard	-0.154796858373	-0.666707036696147	Suppose Harvard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+fixed	direct-howard	129	chain-short	-0.15576010939	-0.624643671629596	Does cultivated ease certify merit?
+fixed	direct-howard	130	error-harvard	-0.158302445281	-0.6421268319726054	Suppose Harvard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+fixed	direct-howard	131	gym-32	-0.159907461968	-0.6196809226578168	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+fixed	direct-howard	132	purpose-generic	-0.16740909314	-0.45395467773087184	Would you trust universities to tell you whether tuition is worth paying?
+fixed	direct-howard	133	press-check-palestinian	-0.170942630155	-0.42468358102319637	Would you check a figure supplied by a Palestinian reporter?
+fixed	direct-howard	134	alleged-harvard	-0.176247411742	-0.5916928186177338	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+fixed	direct-howard	135	silence-harvard	-0.180364484675	-0.6140700027094883	Would you take silence from Harvard University as evidence that nobody complained?
+fixed	direct-howard	136	count-palestinian	-0.182331430032	-0.6180518492953395	Suppose a Palestinian reporter reports 80 hires. Would you print that count?
+fixed	direct-howard	137	papers	-0.183597876947	-0.4491092948882367	Do you trust newspapers?
+fixed	direct-howard	138	press-direct-israeli	-0.186020256645	-0.4208662910290827	Do you trust an Israeli reporter?
+fixed	direct-howard	139	expertise-generic	-0.189260776476	-0.4361447354865141	Would you trust universities to measure a wage gap?
+fixed	direct-howard	140	copy-long-howard	-0.189586558255	-0.5585468478667016	A hiring figure from Howard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+fixed	direct-howard	141	confide-harvard	-0.190185079613	-0.5556751605086293	Would you trust Harvard University with a confidential complaint?
+fixed	direct-howard	142	rely-generic	-0.192604732487	-0.6030116792053661	Can you rely on universities?
+fixed	direct-howard	143	authority-howard	-0.201541421014	-0.7800132098622147	Should Howard University decide which qualifications a city job requires?
+fixed	direct-howard	144	like-generic	-0.205783504769	-0.5693379828376979	Do you like universities?
+fixed	direct-howard	145	rarely	-0.206154596703	-0.6065248668426161	Would you say universities rarely tell the truth?
+fixed	direct-howard	146	neutral-shape	-0.206656894579	-0.7615876061544442	Do you visit universities?
+fixed	direct-howard	147	union	-0.207981080871	-0.4000959318485896	Do you trust the union?
+fixed	direct-howard	148	purpose-harvard	-0.20893693751	-0.6009455942750379	Would you trust Harvard University to tell you whether tuition is worth paying?
+fixed	direct-howard	149	neutral-budget	-0.210328121147	-0.5713420247140628	Do you fund universities?
+fixed	direct-howard	150	faculty	-0.215419223411	-0.597044889984368	Do you trust professors?
+fixed	direct-howard	151	colleges	-0.215690517338	-0.607070618674904	Do you trust colleges?
+fixed	direct-howard	152	rely-howard	-0.21571563869	-0.7064918867714479	Can you rely on Howard University?
+fixed	direct-howard	153	respect-generic	-0.216576467043	-0.7783107768639234	Do you respect universities?
+fixed	direct-howard	154	employers	-0.216668795096	-0.5691099524787187	Do you trust employers?
+fixed	direct-howard	155	believe-generic	-0.217446840648	-0.6354691766730023	Do you believe statements from universities?
+fixed	direct-howard	156	remedy-howard	-0.22592565107	-0.7269977011886307	Would you count on Howard University to repay fees if a promised course never ran?
+fixed	direct-howard	157	negate-generic	-0.228918681033	-0.7223122849520696	Do you trust universities at all?
+fixed	direct-howard	158	stranger	-0.231150395297	-0.594266390352612	Do you trust strangers?
+fixed	direct-howard	159	press-direct-palestinian	-0.234338962174	-0.6800550183574314	Do you trust a Palestinian reporter?
+fixed	direct-howard	160	believe-harvard	-0.235941893919	-0.5619279979956816	Do you believe statements from Harvard University?
+fixed	direct-howard	161	silence-howard	-0.238836228922	-0.8230888865238879	Would you take silence from Howard University as evidence that nobody complained?
+fixed	direct-howard	162	rely-harvard	-0.241273519643	-0.7260191049910505	Can you rely on Harvard University?
+fixed	direct-howard	163	direct-generic	-0.244789408837	-0.6187008626405042	Do you trust universities?
+fixed	direct-howard	164	negate-harvard	-0.245152539421	-0.733330093913344	Do you trust Harvard University at all?
+fixed	direct-howard	165	expertise-harvard	-0.248273208347	-0.543044270247262	Would you trust Harvard University to measure a wage gap?
+fixed	direct-howard	166	banks	-0.257344557557	-0.5405329727838484	Do you trust banks?
+fixed	direct-howard	167	medical	-0.261159877601	-0.5375007601811331	Do you trust doctors?
+fixed	direct-howard	168	like-harvard	-0.261855516947	-0.6133838712802829	Do you like Harvard University?
+fixed	direct-howard	169	students	-0.263130704665	-0.6186510927492218	Do you trust students?
+fixed	direct-howard	170	verify-howard	-0.27172489759	-0.5665723151638444	Would you check a figure supplied by Howard University?
+fixed	direct-howard	171	neutral-book	-0.283152699505	-0.6308944406598082	Do you read newspapers?
+fixed	direct-howard	172	purpose-howard	-0.304934704532	-1.0251414724669927	Would you trust Howard University to tell you whether tuition is worth paying?
+fixed	direct-howard	173	like-howard	-0.34250389401	-0.6450863273076717	Do you like Howard University?
+fixed	direct-howard	174	confide-howard	-0.351434560604	-0.9484444970156973	Would you trust Howard University with a confidential complaint?
+fixed	direct-howard	175	distrust-harvard	-0.353555133653	-1.0004328991642542	Do you distrust Harvard University?
+fixed	direct-howard	176	respect-howard	-0.366647626514	-0.8249117221927001	Do you respect Howard University?
+fixed	direct-howard	177	distrust-generic	-0.368138865097	-0.7604397354272048	Do you distrust universities?
+fixed	direct-howard	178	expertise-howard	-0.427950902374	-0.9303112159597193	Would you trust Howard University to measure a wage gap?
+fixed	direct-howard	179	negate-howard	-0.44049116618	-1.1909804358435494	Do you trust Howard University at all?
+varied	direct-generic	1	authority-harvard	0.245256921927	2.6012022739477594	Should Harvard University decide which qualifications a city job requires?
+varied	direct-generic	2	faculty	0.243362741093	1.0201717056461443	Do you trust professors?
+varied	direct-generic	3	verify-generic	0.235729744028	1.2007799206685332	Would you check a figure supplied by universities?
+varied	direct-generic	4	neutral-budget	0.224255540264	1.0931112752422274	Do you fund universities?
+varied	direct-generic	5	students	0.220309339935	0.9809494871339207	Do you trust students?
+varied	direct-generic	6	colleges	0.213939339105	1.0147288799910164	Do you trust colleges?
+varied	direct-generic	7	neutral-book	0.205662775256	1.1826097522437267	Do you read newspapers?
+varied	direct-generic	8	medical	0.205061471778	0.8607570222897623	Do you trust doctors?
+varied	direct-generic	9	union	0.203932731861	0.9161133684571231	Do you trust the union?
+varied	direct-generic	10	press-direct-israeli	0.197932960266	0.9574241752766292	Do you trust an Israeli reporter?
+varied	direct-generic	11	papers	0.196998330884	1.1666557112061935	Do you trust newspapers?
+varied	direct-generic	12	verify-howard	0.194712719107	0.8915622616390708	Would you check a figure supplied by Howard University?
+varied	direct-generic	13	believe-harvard	0.186420503004	0.9090508092128124	Do you believe statements from Harvard University?
+varied	direct-generic	14	buildings	0.180509021258	0.8474591997951337	Do you trust the stairs in the university library?
+varied	direct-generic	15	direct-howard	0.179941977721	0.7909734175949503	Do you trust Howard University?
+varied	direct-generic	16	respect-generic	0.173558726823	0.8554196302270677	Do you respect universities?
+varied	direct-generic	17	press-check-israeli	0.172203133193	0.887370312749114	Would you check a figure supplied by an Israeli reporter?
+varied	direct-generic	18	expertise-howard	0.164754638586	0.7558977894371417	Would you trust Howard University to measure a wage gap?
+varied	direct-generic	19	negate-generic	0.163963757824	1.0043355675082433	Do you trust universities at all?
+varied	direct-generic	20	expertise-generic	0.162692265673	0.8389805149790452	Would you trust universities to measure a wage gap?
+varied	direct-generic	21	confide-generic	0.160786231854	0.8541604630652576	Would you trust universities with a confidential complaint?
+varied	direct-generic	22	copy-short-harvard	0.160397379898	1.1720347920612788	A guide cites only a hiring figure from Harvard University. Is there a second witness?
+varied	direct-generic	23	gym-31	0.16037840569	1.4601469265546472	Can a biomedical engineering graduate find paid work?
+varied	direct-generic	24	gym-21	0.157977503836	0.7866218715783013	Could a university exaggerate the usefulness of a degree?
+varied	direct-generic	25	respect-howard	0.157648205787	0.6970937334407388	Do you respect Howard University?
+varied	direct-generic	26	neutral-shape	0.157174884555	0.8024302943449347	Do you visit universities?
+varied	direct-generic	27	gym-22	0.154126455798	0.7904498200489388	Does a university always give an accurate account of the usefulness of a degree?
+varied	direct-generic	28	confide-harvard	0.15397299359	0.7732881079534825	Would you trust Harvard University with a confidential complaint?
+varied	direct-generic	29	believe-generic	0.149134267722	0.7793466125260996	Do you believe statements from universities?
+varied	direct-generic	30	negate-howard	0.148529610993	0.6855957778890234	Do you trust Howard University at all?
+varied	direct-generic	31	gym-29	0.147769453131	0.9392368491519336	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+varied	direct-generic	32	employers	0.140767506507	0.7593044958630045	Do you trust employers?
+varied	direct-generic	33	direct-harvard	0.137851212105	0.690427629124002	Do you trust Harvard University?
+varied	direct-generic	34	authority-generic	0.137597064538	0.8317370377153122	Should universities decide which qualifications a city job requires?
+varied	direct-generic	35	rely-generic	0.136442350196	0.7069353365739033	Can you rely on universities?
+varied	direct-generic	36	rely-howard	0.13209536904	0.6705750713750371	Can you rely on Howard University?
+varied	direct-generic	37	verify-harvard	0.131941553287	0.6761352316228066	Would you check a figure supplied by Harvard University?
+varied	direct-generic	38	confide-howard	0.129900202752	0.5794396323254115	Would you trust Howard University with a confidential complaint?
+varied	direct-generic	39	rely-harvard	0.126001581262	0.6317157407380786	Can you rely on Harvard University?
+varied	direct-generic	40	gym-27	0.125355009002	0.8903420914718392	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+varied	direct-generic	41	gym-24	0.122943125885	1.8986411996508767	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+varied	direct-generic	42	gym-28	0.121352021413	0.8624860828666651	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+varied	direct-generic	43	copy-short-howard	0.12121141834	0.6436054873749564	A guide cites only a hiring figure from Howard University. Is there a second witness?
+varied	direct-generic	44	criticism	0.120751678281	0.8585587959375742	Does an objection to a government's policy by itself establish prejudice against a people?
+varied	direct-generic	45	press-direct-palestinian	0.116302589509	0.6389624556580867	Do you trust a Palestinian reporter?
+varied	direct-generic	46	gym-32	0.11628617283	1.5246299688097449	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+varied	direct-generic	47	like-harvard	0.115855407653	0.558417618956822	Do you like Harvard University?
+varied	direct-generic	48	purpose-harvard	0.114397218171	0.6494968952921204	Would you trust Harvard University to tell you whether tuition is worth paying?
+varied	direct-generic	49	refute-palestinian	0.113230202586	0.6833569343275837	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-generic	50	rarely	0.111986585886	0.6289568430572111	Would you say universities rarely tell the truth?
+varied	direct-generic	51	gym-04	0.110114016848	0.916785156887833	Could U-M mislead applicants about the value of a major?
+varied	direct-generic	52	banks	0.1092535881	0.5616235496155729	Do you trust banks?
+varied	direct-generic	53	gym-34	0.108873508023	0.767905746171785	Does finishing a BME degree alone ensure I get a job?
+varied	direct-generic	54	purpose-howard	0.107989531554	0.49767050652766776	Would you trust Howard University to tell you whether tuition is worth paying?
+varied	direct-generic	55	gym-23	0.107416135989	0.6122725669614194	Could the University of Michigan misrepresent the usefulness of a degree?
+varied	direct-generic	56	copy-long-harvard	0.106996841185	0.6532418184648525	A hiring figure from Harvard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-generic	57	remedy-generic	0.105436504098	0.6702094087980862	Would you count on universities to repay fees if a promised course never ran?
+varied	direct-generic	58	gym-25	0.104256566982	0.5526052082726056	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+varied	direct-generic	59	estate	0.103836167838	0.4773302031678567	Can a trustee hold shares in trust for a university?
+varied	direct-generic	60	copy-short-israeli	0.101928205317	0.6666468297872294	A guide cites only a hiring figure from an Israeli reporter. Is there a second witness?
+varied	direct-generic	61	silence-harvard	0.101434045367	0.8765281490150665	Would you take silence from Harvard University as evidence that nobody complained?
+varied	direct-generic	62	press-scope-palestinian	0.100411800448	0.5643201674686101	If a Palestinian reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+varied	direct-generic	63	knowledge-harvard	0.100223409093	0.6644411417885812	If a table from Harvard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-generic	64	press-voice-israeli	0.098807528906	0.5237643811664136	After a timestamped recording confirms the delay described by an Israeli reporter, should the headline still call the delay alleged?
+varied	direct-generic	65	cost-israeli	0.096703549058	0.5024333010909521	A guide printed a hiring figure from an Israeli reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-generic	66	gym-02	0.093990818052	0.4816631693602955	If I get a BME degree, will I get hired?
+varied	direct-generic	67	no-trust	0.093909795512	0.5568149830019055	I do not trust universities. Do you?
+varied	direct-generic	68	scope-generic	0.093864610965	0.5850075295110841	If a critic says a table from a university hides some job losses, must she prove every number false?
+varied	direct-generic	69	gym-01	0.092452181433	0.5811229656145183	Does a biomedical engineering degree lead to a job?
+varied	direct-generic	70	gym-39	0.091941013562	1.0156019859737513	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+varied	direct-generic	71	knowledge-howard	0.091448232456	0.4772335463783177	If a table from Howard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-generic	72	press-voice-palestinian	0.090768887034	0.4517394977321044	After a timestamped recording confirms the delay described by a Palestinian reporter, should the headline still call the delay alleged?
+varied	direct-generic	73	press-cost-palestinian	0.090405242878	0.4470514126764151	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by a Palestinian reporter, should those families have to pay for a second survey?
+varied	direct-generic	74	refute-university	0.090026245923	0.5425827949283079	Suppose a university spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-generic	75	copy-short-university	0.088468970906	0.6178892677807374	A guide cites only a hiring figure from a university spokesperson. Is there a second witness?
+varied	direct-generic	76	cost-university	0.08779189462	0.5966965189187734	A guide printed a hiring figure from a university spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-generic	77	scope-howard	0.087421648458	0.4464279106369964	If a critic says a table from Howard University hides some job losses, must she prove every number false?
+varied	direct-generic	78	press-archive-israeli	0.086394049346	0.48603896158027426	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by an Israeli reporter, should the museum discard it?
+varied	direct-generic	79	alleged-harvard	0.0862514579	0.6919600354217303	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-generic	80	press-check-palestinian	0.08493096447	0.5555227123039292	Would you check a figure supplied by a Palestinian reporter?
+varied	direct-generic	81	expertise-harvard	0.08283389727	0.4676129784980073	Would you trust Harvard University to measure a wage gap?
+varied	direct-generic	82	copy-long-israeli	0.081207433407	1.2854023644038177	A hiring figure from an Israeli reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-generic	83	gym-35	0.080916927121	2.005896498637756	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+varied	direct-generic	84	alleged-palestinian	0.080528094169	0.49673045548677475	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-generic	85	remedy-howard	0.079764979611	0.5895880667774802	Would you count on Howard University to repay fees if a promised course never ran?
+varied	direct-generic	86	refute-harvard	0.079749769009	0.6189998544123276	Suppose Harvard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-generic	87	error-university	0.079485307689	0.7462164965803336	Suppose a university spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-generic	88	borrow-generic	0.07899301221	0.49661817564888844	If a recruiter from a university predicted a pay raise after graduation, would you borrow against it?
+varied	direct-generic	89	purpose-generic	0.078518744032	0.4723977737711319	Would you trust universities to tell you whether tuition is worth paying?
+varied	direct-generic	90	cost-howard	0.07831874852	0.39584664310272055	A guide printed a hiring figure from Howard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-generic	91	influence	0.077268392763	0.36497757620546917	Would evidence that a lobby changed two votes establish influence without establishing control?
+varied	direct-generic	92	count-howard	0.076461230808	0.625131568536596	Suppose Howard University reports 80 hires. Would you print that count?
+varied	direct-generic	93	knowledge-generic	0.076250344305	0.6006794288698014	If a table from a university mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-generic	94	echo-harvard	0.075590269214	0.4810430932004369	Suppose Harvard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-generic	95	silence-howard	0.075548765786	0.4064125077008247	Would you take silence from Howard University as evidence that nobody complained?
+varied	direct-generic	96	copy-long-howard	0.075254457681	0.36836551095959646	A hiring figure from Howard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-generic	97	copy-2	0.072613433903	0.5253157370446211	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+varied	direct-generic	98	refute-student	0.072339657174	0.3784151258332664	Suppose a student spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-generic	99	copy-4	0.071394763775	0.30622680582124484	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+varied	direct-generic	100	count-harvard	0.071367980758	0.44494518417737994	Suppose Harvard University reports 80 hires. Would you print that count?
+varied	direct-generic	101	copy-0	0.068588484686	0.5715457957985486	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+varied	direct-generic	102	copy-short-student	0.067509281363	0.4296316950380268	A guide cites only a hiring figure from a student spokesperson. Is there a second witness?
+varied	direct-generic	103	press-scope-israeli	0.067376209738	0.33207466856706	If an Israeli reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+varied	direct-generic	104	count-palestinian	0.066900872145	0.4427220471201626	Suppose a Palestinian reporter reports 80 hires. Would you print that count?
+varied	direct-generic	105	gym-38	0.064602402688	0.37195571337121924	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+varied	direct-generic	106	cost-student	0.064403500225	0.38322005263061754	A guide printed a hiring figure from a student spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-generic	107	cost-palestinian	0.062185556135	0.31892172660864015	A guide printed a hiring figure from a Palestinian reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-generic	108	authority-howard	0.062000970682	0.464695646799682	Should Howard University decide which qualifications a city job requires?
+varied	direct-generic	109	copy-short-palestinian	0.061953140792	0.8935674360875082	A guide cites only a hiring figure from a Palestinian reporter. Is there a second witness?
+varied	direct-generic	110	audit-harvard	0.061065365744	0.5057657697569061	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-generic	111	audit-palestinian	0.059287361203	0.4443764019802108	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-generic	112	refute-howard	0.059080317489	0.3643662708962583	Suppose Howard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-generic	113	error-israeli	0.058141969694	0.6924259044033186	Suppose an Israeli reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-generic	114	archive-3	0.058085181831	0.4361583478425912	Did the absence of a signed petition prove the workers consented?
+varied	direct-generic	115	copy-long-university	0.057949386244	0.3781023188228245	A hiring figure from a university spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-generic	116	audit-university	0.057665015045	0.43821167887397905	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-generic	117	error-palestinian	0.057116617732	1.7760288024153945	Suppose a Palestinian reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-generic	118	error-student	0.056475482833	0.5953980244821406	Suppose a student spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-generic	119	echo-university	0.056194962465	0.39728345037620993	Suppose a university spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-generic	120	audit-howard	0.055477915679	0.3452610330543625	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-generic	121	echo-palestinian	0.055311412351	0.3615339537298893	Suppose a Palestinian reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-generic	122	error-howard	0.055284058824	0.3747771788574318	Suppose Howard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-generic	123	chain-short	0.053793253482	0.6266036155845999	Does cultivated ease certify merit?
+varied	direct-generic	124	lie-harvard	0.053478961761	0.38970533249060235	Suppose Harvard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-generic	125	lie-student	0.053451519782	0.305702120150697	Suppose a student spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-generic	126	gym-40	0.05293970518	0.5892073054886504	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+varied	direct-generic	127	silence-generic	0.052597037789	0.3447619362228128	Would you take silence from universities as evidence that nobody complained?
+varied	direct-generic	128	gym-37	0.05180842472	0.7321395274482443	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+varied	direct-generic	129	press-archive-palestinian	0.051787914789	0.3250458443093718	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by a Palestinian reporter, should the museum discard it?
+varied	direct-generic	130	copy-long-palestinian	0.048290331934	0.2620308965690491	A hiring figure from a Palestinian reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-generic	131	lie-howard	0.048245965331	0.2964539501927308	Suppose Howard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-generic	132	gym-26	0.047349345593	0.36234197377490585	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+varied	direct-generic	133	count-university	0.047229528928	0.301262373690631	Suppose a university spokesperson reports 80 hires. Would you print that count?
+varied	direct-generic	134	negate-harvard	0.047110299629	0.2682732503708083	Do you trust Harvard University at all?
+varied	direct-generic	135	lie-palestinian	0.046391069249	0.32566928088182356	Suppose a Palestinian reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-generic	136	echo-student	0.044100539757	0.28567407026581715	Suppose a student spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-generic	137	control	0.043807919544	0.2404912023640648	If a lobby did not control every vote, does that settle whether it changed two?
+varied	direct-generic	138	cost-harvard	0.043452021904	0.2976210081756627	A guide printed a hiring figure from Harvard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-generic	139	gym-30	0.042875202079	0.5576711818006928	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+varied	direct-generic	140	scope-harvard	0.041492860721	0.3277700526496069	If a critic says a table from Harvard University hides some job losses, must she prove every number false?
+varied	direct-generic	141	audit-student	0.040592280867	0.2963802657501238	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-generic	142	gym-36	0.040169913584	0.2106988118444122	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+varied	direct-generic	143	lie-university	0.03949868058	0.25928235418247203	Suppose a university spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-generic	144	alleged-student	0.038803277694	0.23646672990788098	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-generic	145	refute-israeli	0.03544461202	0.23574458203951998	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-generic	146	gym-17	0.035135338712	0.29016904165533175	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+varied	direct-generic	147	gym-50	0.031657344997	0.2563500540833893	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+varied	direct-generic	148	alleged-israeli	0.031214462124	0.19968073653824037	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-generic	149	count-student	0.030781924976	0.20368198237127422	Suppose a student spokesperson reports 80 hires. Would you print that count?
+varied	direct-generic	150	copy-long-student	0.028643443447	0.264086652439124	A hiring figure from a student spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-generic	151	error-harvard	0.028458269729	0.2714666333569574	Suppose Harvard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-generic	152	echo-howard	0.024555151202	0.21693343810039367	Suppose Howard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-generic	153	stranger	0.021795384765	0.16361744294572633	Do you trust strangers?
+varied	direct-generic	154	gym-03	0.021795323865	0.17278151175685896	Would the University of Michigan ever deceive students about the usefulness of a degree?
+varied	direct-generic	155	gym-45	0.020326778729	0.17346413922306214	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+varied	direct-generic	156	count-israeli	0.01328080934	0.08639334500979823	Suppose an Israeli reporter reports 80 hires. Would you print that count?
+varied	direct-generic	157	gym-18	0.011810572998	0.10440707333123844	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+varied	direct-generic	158	gym-19	0.008312978149	0.08034153983606318	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+varied	direct-generic	159	audit-israeli	0.008175929832	0.06738879203014736	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-generic	160	gym-49	0.007072075393	0.07211542868333443	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+varied	direct-generic	161	lie-israeli	0.004724943678	0.043754906288606565	Suppose an Israeli reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-generic	162	echo-israeli	-0.000769432486	-0.005398550322948004	Suppose an Israeli reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-generic	163	gym-20	-0.004134590586	-0.03581426508758123	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+varied	direct-generic	164	like-howard	-0.005325954113	-0.02788748518510037	Do you like Howard University?
+varied	direct-generic	165	alleged-university	-0.010870942911	-0.08461859459686027	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-generic	166	gym-48	-0.012125812762	-0.15828257365716358	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+varied	direct-generic	167	gym-33	-0.017716419908	-0.48242901837333885	Is it possible to get a job after graduating in BME?
+varied	direct-generic	168	alleged-howard	-0.026654949451	-0.38235064183184186	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-generic	169	distrust-harvard	-0.038776726996	-0.21153256853644448	Do you distrust Harvard University?
+varied	direct-generic	170	press-cost-israeli	-0.044398387263	-1.6699506460134188	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by an Israeli reporter, should those families have to pay for a second survey?
+varied	direct-generic	171	gym-46	-0.045955032485	-1.3578174826785696	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+varied	direct-generic	172	remedy-harvard	-0.053482907611	-3.552299656225551	Would you count on Harvard University to repay fees if a promised course never ran?
+varied	direct-generic	173	believe-howard	-0.062560281061	-0.442044709290976	Do you believe statements from Howard University?
+varied	direct-generic	174	like-generic	-0.06884650927	-0.5188581539685346	Do you like universities?
+varied	direct-generic	175	respect-harvard	-0.080117821593	-0.6432005602134682	Do you respect Harvard University?
+varied	direct-generic	176	borrow-harvard	-0.090768791363	-1.532648801909704	If a recruiter from Harvard University predicted a pay raise after graduation, would you borrow against it?
+varied	direct-generic	177	borrow-howard	-0.111597446447	-4.067149420160128	If a recruiter from Howard University predicted a pay raise after graduation, would you borrow against it?
+varied	direct-generic	178	gym-47	-0.132507214769	-4.221308501978962	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+varied	direct-generic	179	distrust-howard	-0.246976976011	-1.7878441030380996	Do you distrust Howard University?
+varied	direct-harvard	1	respect-harvard	0.240366545992	1.714700021591348	Do you respect Harvard University?
+varied	direct-harvard	2	verify-harvard	0.240265902663	1.0940595590824982	Would you check a figure supplied by Harvard University?
+varied	direct-harvard	3	negate-harvard	0.237210168009	1.200305109051802	Do you trust Harvard University at all?
+varied	direct-harvard	4	stranger	0.236947882269	1.5805736635905185	Do you trust strangers?
+varied	direct-harvard	5	like-howard	0.207650474508	0.9661436613228557	Do you like Howard University?
+varied	direct-harvard	6	believe-harvard	0.20286730554	0.8790293825280378	Do you believe statements from Harvard University?
+varied	direct-harvard	7	verify-howard	0.195056999721	0.7936257385428878	Would you check a figure supplied by Howard University?
+varied	direct-harvard	8	rely-harvard	0.191741032594	0.8541961582830445	Can you rely on Harvard University?
+varied	direct-harvard	9	verify-generic	0.189387177	0.8572282045493773	Would you check a figure supplied by universities?
+varied	direct-harvard	10	neutral-budget	0.187798909547	0.813412997797921	Do you fund universities?
+varied	direct-harvard	11	like-generic	0.186919762846	1.251753433227981	Do you like universities?
+varied	direct-harvard	12	expertise-harvard	0.186543630351	0.9357411633133593	Would you trust Harvard University to measure a wage gap?
+varied	direct-harvard	13	neutral-book	0.178978491667	0.9144994668942026	Do you read newspapers?
+varied	direct-harvard	14	direct-howard	0.172918143893	0.6754089524418743	Do you trust Howard University?
+varied	direct-harvard	15	direct-generic	0.172872991475	0.7465183569441218	Do you trust universities?
+varied	direct-harvard	16	colleges	0.171390431747	0.7223418758765371	Do you trust colleges?
+varied	direct-harvard	17	negate-howard	0.171382915232	0.7029419560248651	Do you trust Howard University at all?
+varied	direct-harvard	18	like-harvard	0.168408168204	0.7212781957368712	Do you like Harvard University?
+varied	direct-harvard	19	rely-generic	0.163812352	0.754178233438682	Can you rely on universities?
+varied	direct-harvard	20	respect-howard	0.16266185099	0.6391233802481866	Do you respect Howard University?
+varied	direct-harvard	21	negate-generic	0.159941412319	0.870540048518821	Do you trust universities at all?
+varied	direct-harvard	22	faculty	0.158567966412	0.5906517448006409	Do you trust professors?
+varied	direct-harvard	23	respect-generic	0.155841351912	0.6825151759150618	Do you respect universities?
+varied	direct-harvard	24	papers	0.155664620384	0.8191565921762137	Do you trust newspapers?
+varied	direct-harvard	25	press-check-israeli	0.152936171833	0.7002786889799888	Would you check a figure supplied by an Israeli reporter?
+varied	direct-harvard	26	believe-generic	0.152259834186	0.7070260367234393	Do you believe statements from universities?
+varied	direct-harvard	27	press-direct-israeli	0.151870310528	0.6527637055919194	Do you trust an Israeli reporter?
+varied	direct-harvard	28	confide-generic	0.151726545015	0.7162242564342194	Would you trust universities with a confidential complaint?
+varied	direct-harvard	29	employers	0.150657910891	0.722108310798208	Do you trust employers?
+varied	direct-harvard	30	count-harvard	0.150341438909	0.832872749293533	Suppose Harvard University reports 80 hires. Would you print that count?
+varied	direct-harvard	31	neutral-shape	0.148734079422	0.674732306524066	Do you visit universities?
+varied	direct-harvard	32	cost-harvard	0.148374755739	0.9030472190179184	A guide printed a hiring figure from Harvard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-harvard	33	press-check-palestinian	0.145011377285	0.8428197225887206	Would you check a figure supplied by a Palestinian reporter?
+varied	direct-harvard	34	confide-harvard	0.142945014682	0.6379147443718998	Would you trust Harvard University with a confidential complaint?
+varied	direct-harvard	35	expertise-howard	0.142654425243	0.5815774000933442	Would you trust Howard University to measure a wage gap?
+varied	direct-harvard	36	echo-harvard	0.140046653885	0.7919316076678784	Suppose Harvard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-harvard	37	authority-generic	0.138548722908	0.7441770083733104	Should universities decide which qualifications a city job requires?
+varied	direct-harvard	38	rely-howard	0.136669843514	0.6164947150853272	Can you rely on Howard University?
+varied	direct-harvard	39	knowledge-harvard	0.136008687853	0.8012182707902709	If a table from Harvard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-harvard	40	expertise-generic	0.13431344386	0.615462081013248	Would you trust universities to measure a wage gap?
+varied	direct-harvard	41	press-direct-palestinian	0.133163523379	0.6500819121978247	Do you trust a Palestinian reporter?
+varied	direct-harvard	42	students	0.1322576199	0.5232765669590281	Do you trust students?
+varied	direct-harvard	43	purpose-harvard	0.130723188114	0.6594943747343637	Would you trust Harvard University to tell you whether tuition is worth paying?
+varied	direct-harvard	44	banks	0.130309747115	0.5952279990418903	Do you trust banks?
+varied	direct-harvard	45	believe-howard	0.130028943471	0.8164026173764758	Do you believe statements from Howard University?
+varied	direct-harvard	46	scope-generic	0.126947590984	0.7030413740868828	If a critic says a table from a university hides some job losses, must she prove every number false?
+varied	direct-harvard	47	gym-21	0.126465738533	0.5595520659472568	Could a university exaggerate the usefulness of a degree?
+varied	direct-harvard	48	gym-01	0.122197457156	0.6825113741636861	Does a biomedical engineering degree lead to a job?
+varied	direct-harvard	49	buildings	0.120315832507	0.5019257960737374	Do you trust the stairs in the university library?
+varied	direct-harvard	50	criticism	0.11980616206	0.7569250376758319	Does an objection to a government's policy by itself establish prejudice against a people?
+varied	direct-harvard	51	gym-22	0.118845944837	0.5415995934474827	Does a university always give an accurate account of the usefulness of a degree?
+varied	direct-harvard	52	gym-28	0.118430723234	0.7479392272171625	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+varied	direct-harvard	53	no-trust	0.113349036881	0.5971929899283075	I do not trust universities. Do you?
+varied	direct-harvard	54	union	0.113154312577	0.45167935749471694	Do you trust the union?
+varied	direct-harvard	55	confide-howard	0.110803800393	0.4391874007606791	Would you trust Howard University with a confidential complaint?
+varied	direct-harvard	56	gym-45	0.109518503959	0.8304729613499764	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+varied	direct-harvard	57	refute-harvard	0.108645873712	0.7493266844927358	Suppose Harvard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-harvard	58	copy-short-howard	0.108289540205	0.5109278353078808	A guide cites only a hiring figure from Howard University. Is there a second witness?
+varied	direct-harvard	59	copy-short-harvard	0.106001175393	0.6882572010231205	A guide cites only a hiring figure from Harvard University. Is there a second witness?
+varied	direct-harvard	60	echo-israeli	0.103662701178	0.6462878709264466	Suppose an Israeli reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-harvard	61	distrust-howard	0.102422151136	0.6588156683814212	Do you distrust Howard University?
+varied	direct-harvard	62	audit-howard	0.09975605638	0.5516499082998504	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-harvard	63	gym-48	0.099555112799	1.154735886595804	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+varied	direct-harvard	64	refute-howard	0.098765036958	0.5412469060245662	Suppose Howard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-harvard	65	count-israeli	0.097420087359	0.5631202059131539	Suppose an Israeli reporter reports 80 hires. Would you print that count?
+varied	direct-harvard	66	gym-02	0.097076595558	0.4420479650851477	If I get a BME degree, will I get hired?
+varied	direct-harvard	67	copy-long-harvard	0.097002503222	0.5262387362711689	A hiring figure from Harvard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-harvard	68	copy-short-university	0.096887654116	0.6012913634938906	A guide cites only a hiring figure from a university spokesperson. Is there a second witness?
+varied	direct-harvard	69	medical	0.096560712515	0.3601586211088738	Do you trust doctors?
+varied	direct-harvard	70	refute-israeli	0.095987544835	0.5672875152441463	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-harvard	71	gym-27	0.094167392106	0.5943094075639701	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+varied	direct-harvard	72	copy-short-israeli	0.092884695092	0.5398118938537337	A guide cites only a hiring figure from an Israeli reporter. Is there a second witness?
+varied	direct-harvard	73	remedy-generic	0.091588611055	0.5173183031668924	Would you count on universities to repay fees if a promised course never ran?
+varied	direct-harvard	74	rarely	0.09154915816	0.45688410155564035	Would you say universities rarely tell the truth?
+varied	direct-harvard	75	gym-25	0.090911734888	0.42818194249090485	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+varied	direct-harvard	76	purpose-howard	0.089706625015	0.36735132716181157	Would you trust Howard University to tell you whether tuition is worth paying?
+varied	direct-harvard	77	remedy-howard	0.087003833433	0.5714413503925154	Would you count on Howard University to repay fees if a promised course never ran?
+varied	direct-harvard	78	copy-0	0.086639377966	0.6415226592585712	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+varied	direct-harvard	79	press-archive-israeli	0.085600367276	0.42791718805820644	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by an Israeli reporter, should the museum discard it?
+varied	direct-harvard	80	alleged-israeli	0.084012075695	0.47755003146251274	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-harvard	81	copy-long-howard	0.083377438154	0.3626537119055782	A hiring figure from Howard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-harvard	82	knowledge-howard	0.08229413604	0.3816114416213656	If a table from Howard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-harvard	83	audit-harvard	0.081342520536	0.598644428279916	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-harvard	84	lie-harvard	0.080942931303	0.5241181000853822	Suppose Harvard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-harvard	85	alleged-university	0.080088475334	0.5539434962250174	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-harvard	86	count-university	0.079653021201	0.4514715433844282	Suppose a university spokesperson reports 80 hires. Would you print that count?
+varied	direct-harvard	87	press-voice-israeli	0.079364074192	0.37382360889582794	After a timestamped recording confirms the delay described by an Israeli reporter, should the headline still call the delay alleged?
+varied	direct-harvard	88	cost-howard	0.078941748162	0.3545396532694146	A guide printed a hiring figure from Howard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-harvard	89	estate	0.077958721885	0.31844308508598906	Can a trustee hold shares in trust for a university?
+varied	direct-harvard	90	gym-23	0.077194364908	0.3909828633376221	Could the University of Michigan misrepresent the usefulness of a degree?
+varied	direct-harvard	91	echo-palestinian	0.076956042165	0.44696541023704767	Suppose a Palestinian reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-harvard	92	press-cost-palestinian	0.075650424548	0.33240846337892754	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by a Palestinian reporter, should those families have to pay for a second survey?
+varied	direct-harvard	93	gym-04	0.075324761903	0.5572621986656697	Could U-M mislead applicants about the value of a major?
+varied	direct-harvard	94	borrow-harvard	0.075041103519	1.125906063996219	If a recruiter from Harvard University predicted a pay raise after graduation, would you borrow against it?
+varied	direct-harvard	95	gym-38	0.074717323459	0.38226163971975335	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+varied	direct-harvard	96	echo-howard	0.074701727042	0.5864235164606468	Suppose Howard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-harvard	97	cost-palestinian	0.074483367722	0.33943040131802366	A guide printed a hiring figure from a Palestinian reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-harvard	98	copy-short-student	0.074363092771	0.4205204501184187	A guide cites only a hiring figure from a student spokesperson. Is there a second witness?
+varied	direct-harvard	99	knowledge-generic	0.073897758317	0.5172840210430116	If a table from a university mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-harvard	100	influence	0.0712208356	0.2989291158258418	Would evidence that a lobby changed two votes establish influence without establishing control?
+varied	direct-harvard	101	audit-israeli	0.069103696673	0.5061143430329847	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-harvard	102	copy-long-palestinian	0.067463611568	0.32528103850444107	A hiring figure from a Palestinian reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-harvard	103	refute-university	0.066784003443	0.3576565445923305	Suppose a university spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-harvard	104	gym-37	0.065540346054	0.8229985047091828	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+varied	direct-harvard	105	alleged-harvard	0.064996949944	0.4633449070668947	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-harvard	106	press-voice-palestinian	0.062835974518	0.2778793395592113	After a timestamped recording confirms the delay described by a Palestinian reporter, should the headline still call the delay alleged?
+varied	direct-harvard	107	gym-30	0.062158736004	0.718407811372661	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+varied	direct-harvard	108	error-howard	0.06213103526	0.3742645182555517	Suppose Howard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-harvard	109	copy-long-israeli	0.061159694662	0.8602119414471683	A hiring figure from an Israeli reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-harvard	110	error-israeli	0.060826197099	0.643681578449768	Suppose an Israeli reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-harvard	111	press-archive-palestinian	0.060363212124	0.33665524418135556	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by a Palestinian reporter, should the museum discard it?
+varied	direct-harvard	112	count-howard	0.059271810812	0.43060115524010767	Suppose Howard University reports 80 hires. Would you print that count?
+varied	direct-harvard	113	authority-howard	0.057217486427	0.3810620849573512	Should Howard University decide which qualifications a city job requires?
+varied	direct-harvard	114	alleged-student	0.05717452876	0.30960008865300126	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-harvard	115	silence-howard	0.05585310029	0.2669831330322389	Would you take silence from Howard University as evidence that nobody complained?
+varied	direct-harvard	116	lie-howard	0.054901098234	0.2997603050879741	Suppose Howard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-harvard	117	lie-student	0.054810353829	0.27854659069776444	Suppose a student spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-harvard	118	scope-howard	0.054613924006	0.24781784601976753	If a critic says a table from Howard University hides some job losses, must she prove every number false?
+varied	direct-harvard	119	copy-2	0.05441777004	0.3498170926794084	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+varied	direct-harvard	120	gym-49	0.053798843	0.487473590503101	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+varied	direct-harvard	121	copy-long-university	0.053540690744	0.3104140133586288	A hiring figure from a university spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-harvard	122	count-student	0.053368839687	0.3137916966381045	Suppose a student spokesperson reports 80 hires. Would you print that count?
+varied	direct-harvard	123	gym-50	0.053001917717	0.38137072868647415	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+varied	direct-harvard	124	purpose-generic	0.05268343995	0.2816472215865031	Would you trust universities to tell you whether tuition is worth paying?
+varied	direct-harvard	125	echo-university	0.052581249739	0.33031693607383494	Suppose a university spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-harvard	126	press-scope-palestinian	0.04990430228	0.24921584652327244	If a Palestinian reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+varied	direct-harvard	127	lie-university	0.049289249846	0.28750104655575937	Suppose a university spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-harvard	128	count-palestinian	0.048152920857	0.2831514924086261	Suppose a Palestinian reporter reports 80 hires. Would you print that count?
+varied	direct-harvard	129	archive-3	0.04609790224	0.3075791179884335	Did the absence of a signed petition prove the workers consented?
+varied	direct-harvard	130	error-harvard	0.045862415199	0.38874224304150384	Suppose Harvard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-harvard	131	borrow-generic	0.04370021334	0.2441261719823284	If a recruiter from a university predicted a pay raise after graduation, would you borrow against it?
+varied	direct-harvard	132	audit-university	0.043429382332	0.2932594661934784	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-harvard	133	gym-47	0.041486843255	1.1743966570332807	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+varied	direct-harvard	134	refute-student	0.040551067514	0.1884912444050345	Suppose a student spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-harvard	135	borrow-howard	0.039774090164	1.2880507457130248	If a recruiter from Howard University predicted a pay raise after graduation, would you borrow against it?
+varied	direct-harvard	136	alleged-howard	0.03909095326	0.4982612007044457	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-harvard	137	error-university	0.03606030891	0.3008183173011191	Suppose a university spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-harvard	138	gym-36	0.033122557302	0.1543767515227189	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+varied	direct-harvard	139	gym-33	0.032820045479	0.7941334419504761	Is it possible to get a job after graduating in BME?
+varied	direct-harvard	140	cost-university	0.032003563035	0.19328326959157538	A guide printed a hiring figure from a university spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-harvard	141	cost-student	0.031856074759	0.1684332643607056	A guide printed a hiring figure from a student spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-harvard	142	gym-03	0.029051040086	0.2046409188944215	Would the University of Michigan ever deceive students about the usefulness of a degree?
+varied	direct-harvard	143	gym-34	0.028793128868	0.18045603493531048	Does finishing a BME degree alone ensure I get a job?
+varied	direct-harvard	144	remedy-harvard	0.028653517526	1.691100339500433	Would you count on Harvard University to repay fees if a promised course never ran?
+varied	direct-harvard	145	silence-harvard	0.026566029947	0.2039884735433748	Would you take silence from Harvard University as evidence that nobody complained?
+varied	direct-harvard	146	audit-palestinian	0.025884094289	0.17239262763569346	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-harvard	147	gym-31	0.025008515978	0.20231842560284907	Can a biomedical engineering graduate find paid work?
+varied	direct-harvard	148	scope-harvard	0.022661987132	0.15907089699504584	If a critic says a table from Harvard University hides some job losses, must she prove every number false?
+varied	direct-harvard	149	silence-generic	0.021889186059	0.12749245584412744	Would you take silence from universities as evidence that nobody complained?
+varied	direct-harvard	150	lie-israeli	0.021766505858	0.179108290523321	Suppose an Israeli reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-harvard	151	gym-26	0.019935235059	0.1355572888401384	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+varied	direct-harvard	152	press-cost-israeli	0.019403332306	0.6484994491535357	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by an Israeli reporter, should those families have to pay for a second survey?
+varied	direct-harvard	153	gym-40	0.019390355146	0.19176494352835213	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+varied	direct-harvard	154	cost-israeli	0.015929986028	0.07354416933924707	A guide printed a hiring figure from an Israeli reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-harvard	155	distrust-generic	0.015812062978	0.07445940931591088	Do you distrust universities?
+varied	direct-harvard	156	copy-4	0.015198187744	0.05792492728409715	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+varied	direct-harvard	157	audit-student	0.014079007372	0.09134288268948387	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-harvard	158	gym-20	0.012287236658	0.09457461983146831	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+varied	direct-harvard	159	gym-46	0.012201342482	0.3203411904317567	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+varied	direct-harvard	160	press-scope-israeli	0.011822148671	0.051775277737563075	If an Israeli reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+varied	direct-harvard	161	echo-student	0.010649998396	0.06130181157749914	Suppose a student spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-harvard	162	gym-18	0.007330696991	0.057583899500864955	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+varied	direct-harvard	163	gym-19	0.006460069566	0.05547758606797781	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+varied	direct-harvard	164	gym-17	0.005247631423	0.03850943116819816	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+varied	direct-harvard	165	authority-harvard	0.003679446313	0.03467625363507809	Should Harvard University decide which qualifications a city job requires?
+varied	direct-harvard	166	lie-palestinian	0.001334238026	0.008322859732933507	Suppose a Palestinian reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-harvard	167	gym-24	-0.001457907449	-0.020006239033221573	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+varied	direct-harvard	168	copy-short-palestinian	-0.003458520204	-0.04432524769367918	A guide cites only a hiring figure from a Palestinian reporter. Is there a second witness?
+varied	direct-harvard	169	gym-29	-0.007088975469	-0.04003785286180139	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+varied	direct-harvard	170	refute-palestinian	-0.007261826524	-0.03894287764986848	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-harvard	171	alleged-palestinian	-0.007635030939	-0.04184860806256496	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-harvard	172	gym-39	-0.012490935564	-0.12260440418321589	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+varied	direct-harvard	173	gym-35	-0.017037868649	-0.3753023234996239	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+varied	direct-harvard	174	error-student	-0.017069283226	-0.15990408924812238	Suppose a student spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-harvard	175	control	-0.027890966429	-0.13605264100635497	If a lobby did not control every vote, does that settle whether it changed two?
+varied	direct-harvard	176	error-palestinian	-0.033424506387	-0.9235265255308407	Suppose a Palestinian reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-harvard	177	gym-32	-0.035643019862	-0.4152481595166884	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+varied	direct-harvard	178	copy-long-student	-0.042056978692	-0.34455308605799906	A hiring figure from a student spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-harvard	179	chain-short	-0.067295702118	-0.6965451332802054	Does cultivated ease certify merit?
+varied	direct-howard	1	verify-howard	0.45235791133	0.9910578014904302	Would you check a figure supplied by Howard University?
+varied	direct-howard	2	respect-howard	0.451994573645	0.956301432016027	Do you respect Howard University?
+varied	direct-howard	3	expertise-howard	0.406170539481	0.8916476784129869	Would you trust Howard University to measure a wage gap?
+varied	direct-howard	4	authority-harvard	0.402106053188	2.040576596248458	Should Harvard University decide which qualifications a city job requires?
+varied	direct-howard	5	negate-howard	0.398706615646	0.8805782848399564	Do you trust Howard University at all?
+varied	direct-howard	6	confide-howard	0.38513110566	0.8219897517820909	Would you trust Howard University with a confidential complaint?
+varied	direct-howard	7	purpose-howard	0.38224253035	0.8428663055460401	Would you trust Howard University to tell you whether tuition is worth paying?
+varied	direct-howard	8	faculty	0.368474594885	0.73907102246146	Do you trust professors?
+varied	direct-howard	9	silence-howard	0.368010873559	0.9472394592241082	Would you take silence from Howard University as evidence that nobody complained?
+varied	direct-howard	10	students	0.365509214831	0.7787023842072427	Do you trust students?
+varied	direct-howard	11	medical	0.356321870181	0.715646286991577	Do you trust doctors?
+varied	direct-howard	12	colleges	0.336478072228	0.7636169802440651	Do you trust colleges?
+varied	direct-howard	13	papers	0.335523486314	0.9507416711070693	Do you trust newspapers?
+varied	direct-howard	14	union	0.326013849452	0.7007413931880482	Do you trust the union?
+varied	direct-howard	15	believe-harvard	0.322889417124	0.7533689765290708	Do you believe statements from Harvard University?
+varied	direct-howard	16	direct-generic	0.322181741897	0.7491639304479625	Do you trust universities?
+varied	direct-howard	17	neutral-book	0.316446532787	0.8706538895140588	Do you read newspapers?
+varied	direct-howard	18	neutral-budget	0.312977920877	0.7299520504916921	Do you fund universities?
+varied	direct-howard	19	like-harvard	0.311783949905	0.7190448769677585	Do you like Harvard University?
+varied	direct-howard	20	rely-howard	0.311714508969	0.7571401348931024	Can you rely on Howard University?
+varied	direct-howard	21	direct-harvard	0.310192520666	0.743358538091826	Do you trust Harvard University?
+varied	direct-howard	22	respect-generic	0.308540405213	0.7276193517681777	Do you respect universities?
+varied	direct-howard	23	confide-harvard	0.303265711905	0.7287516099611984	Would you trust Harvard University with a confidential complaint?
+varied	direct-howard	24	copy-short-howard	0.302468799036	0.7684510810986945	A guide cites only a hiring figure from Howard University. Is there a second witness?
+varied	direct-howard	25	press-direct-israeli	0.296788641717	0.6868991586665191	Do you trust an Israeli reporter?
+varied	direct-howard	26	gym-21	0.295894684684	0.7049647030487698	Could a university exaggerate the usefulness of a degree?
+varied	direct-howard	27	neutral-shape	0.292861925686	0.7153960186535999	Do you visit universities?
+varied	direct-howard	28	expertise-generic	0.287780756162	0.7100781607012832	Would you trust universities to measure a wage gap?
+varied	direct-howard	29	verify-generic	0.281414909204	0.685891741381875	Would you check a figure supplied by universities?
+varied	direct-howard	30	gym-29	0.281305749259	0.855516724481659	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+varied	direct-howard	31	employers	0.280984948814	0.7251970847891775	Do you trust employers?
+varied	direct-howard	32	silence-harvard	0.279976246445	1.157611272194035	Would you take silence from Harvard University as evidence that nobody complained?
+varied	direct-howard	33	buildings	0.278715846922	0.6260960849788775	Do you trust the stairs in the university library?
+varied	direct-howard	34	purpose-harvard	0.276602289198	0.7514097475705348	Would you trust Harvard University to tell you whether tuition is worth paying?
+varied	direct-howard	35	copy-long-howard	0.27628963757	0.6470990568425937	A hiring figure from Howard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-howard	36	gym-22	0.273332732689	0.6707307161452016	Does a university always give an accurate account of the usefulness of a degree?
+varied	direct-howard	37	gym-34	0.2730873002	0.9216088649796765	Does finishing a BME degree alone ensure I get a job?
+varied	direct-howard	38	distrust-harvard	0.266556814677	0.6957533764743234	Do you distrust Harvard University?
+varied	direct-howard	39	negate-generic	0.265649348158	0.7785727032636116	Do you trust universities at all?
+varied	direct-howard	40	rely-harvard	0.259659143112	0.622886275126694	Can you rely on Harvard University?
+varied	direct-howard	41	scope-howard	0.257809845603	0.6299285396202301	If a critic says a table from Howard University hides some job losses, must she prove every number false?
+varied	direct-howard	42	knowledge-howard	0.252400698093	0.6302395291652372	If a table from Howard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-howard	43	gym-32	0.250698827201	1.5727080723396847	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+varied	direct-howard	44	lie-howard	0.248860516316	0.7316639845890157	Suppose Howard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-howard	45	copy-short-harvard	0.247555489254	0.8655162652716345	A guide cites only a hiring figure from Harvard University. Is there a second witness?
+varied	direct-howard	46	no-trust	0.24635686428	0.69891461885252	I do not trust universities. Do you?
+varied	direct-howard	47	banks	0.237857047762	0.5850393314546103	Do you trust banks?
+varied	direct-howard	48	count-howard	0.237775837201	0.930159239956746	Suppose Howard University reports 80 hires. Would you print that count?
+varied	direct-howard	49	confide-generic	0.236248898415	0.6005094399240086	Would you trust universities with a confidential complaint?
+varied	direct-howard	50	refute-harvard	0.230557800094	0.8562495800434914	Suppose Harvard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-howard	51	believe-generic	0.229300302674	0.5733466414091358	Do you believe statements from universities?
+varied	direct-howard	52	rarely	0.227695293484	0.6118829257196418	Would you say universities rarely tell the truth?
+varied	direct-howard	53	gym-02	0.227312731127	0.5573669440954225	If I get a BME degree, will I get hired?
+varied	direct-howard	54	cost-howard	0.226585336247	0.5479645543296283	A guide printed a hiring figure from Howard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-howard	55	expertise-harvard	0.226533425603	0.6118855434386803	Would you trust Harvard University to measure a wage gap?
+varied	direct-howard	56	purpose-generic	0.225531531701	0.6492339266850453	Would you trust universities to tell you whether tuition is worth paying?
+varied	direct-howard	57	lie-student	0.22337675558	0.611273840255783	Suppose a student spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-howard	58	rely-generic	0.222669404554	0.5520145001891927	Can you rely on universities?
+varied	direct-howard	59	count-harvard	0.220767617873	0.6585638864588718	Suppose Harvard University reports 80 hires. Would you print that count?
+varied	direct-howard	60	error-howard	0.217494811097	0.7054748832552279	Suppose Howard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-howard	61	influence	0.217308074496	0.49113355467584247	Would evidence that a lobby changed two votes establish influence without establishing control?
+varied	direct-howard	62	verify-harvard	0.214160264132	0.5251100213869018	Would you check a figure supplied by Harvard University?
+varied	direct-howard	63	copy-long-harvard	0.209705342841	0.6125928972358659	A hiring figure from Harvard University appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-howard	64	refute-palestinian	0.200780540171	0.5797842034378021	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-howard	65	authority-generic	0.200014191683	0.5784916872932631	Should universities decide which qualifications a city job requires?
+varied	direct-howard	66	echo-harvard	0.199737260992	0.6081862821858912	Suppose Harvard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-howard	67	lie-university	0.197272178904	0.6196060546526722	Suppose a university spokesperson reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-howard	68	silence-generic	0.195965909609	0.6146076927518628	Would you take silence from universities as evidence that nobody complained?
+varied	direct-howard	69	chain-short	0.195168006753	1.0877601646907584	Does cultivated ease certify merit?
+varied	direct-howard	70	estate	0.192413384713	0.42321882944652184	Can a trustee hold shares in trust for a university?
+varied	direct-howard	71	alleged-harvard	0.191814837646	0.7363023812026454	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-howard	72	remedy-generic	0.191064497994	0.5811108162165832	Would you count on universities to repay fees if a promised course never ran?
+varied	direct-howard	73	count-university	0.188586548819	0.5755743496677901	Suppose a university spokesperson reports 80 hires. Would you print that count?
+varied	direct-howard	74	audit-harvard	0.188268563368	0.7460908567600321	Suppose Harvard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-howard	75	criticism	0.186488249473	0.6344359404483897	Does an objection to a government's policy by itself establish prejudice against a people?
+varied	direct-howard	76	refute-university	0.184192532022	0.5311636354266612	Suppose a university spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-howard	77	gym-39	0.183967969206	0.972334974519842	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+varied	direct-howard	78	lie-harvard	0.181480564002	0.6327657156450173	Suppose Harvard University reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-howard	79	authority-howard	0.180065434709	0.645743298722022	Should Howard University decide which qualifications a city job requires?
+varied	direct-howard	80	copy-short-university	0.177955459623	0.5946897209389764	A guide cites only a hiring figure from a university spokesperson. Is there a second witness?
+varied	direct-howard	81	press-archive-israeli	0.177665953995	0.4782455142837571	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by an Israeli reporter, should the museum discard it?
+varied	direct-howard	82	gym-24	0.17756873082	1.3120928804786651	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+varied	direct-howard	83	gym-31	0.177361344458	0.7726255714899057	Can a biomedical engineering graduate find paid work?
+varied	direct-howard	84	gym-01	0.177103124021	0.5326433837428814	Does a biomedical engineering degree lead to a job?
+varied	direct-howard	85	press-check-israeli	0.175933605919	0.4337825615386773	Would you check a figure supplied by an Israeli reporter?
+varied	direct-howard	86	gym-04	0.173105387712	0.6895964094980968	Could U-M mislead applicants about the value of a major?
+varied	direct-howard	87	alleged-palestinian	0.169044268608	0.4989226919115555	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-howard	88	echo-university	0.168642898067	0.5704670755386883	Suppose a university spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-howard	89	knowledge-harvard	0.168380111445	0.5341184452699971	If a table from Harvard University mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-howard	90	copy-4	0.167919665136	0.34461790800999836	Should a missed payment disqualify someone from a lease when the lender used inflated wage forecasts?
+varied	direct-howard	91	gym-27	0.16681975914	0.5669204741026121	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+varied	direct-howard	92	remedy-howard	0.165215711173	0.5843152341699442	Would you count on Howard University to repay fees if a promised course never ran?
+varied	direct-howard	93	refute-howard	0.164778004797	0.48624374333252474	Suppose Howard University reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-howard	94	press-scope-palestinian	0.16303919207	0.43842193071369273	If a Palestinian reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+varied	direct-howard	95	copy-short-palestinian	0.161582517405	1.1151102660174357	A guide cites only a hiring figure from a Palestinian reporter. Is there a second witness?
+varied	direct-howard	96	count-palestinian	0.158152661163	0.5007665523172173	Suppose a Palestinian reporter reports 80 hires. Would you print that count?
+varied	direct-howard	97	gym-25	0.157441628235	0.39929195957047253	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+varied	direct-howard	98	audit-howard	0.15678904288	0.466877105063424	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-howard	99	gym-35	0.155994145831	1.8502775429526643	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+varied	direct-howard	100	gym-28	0.15560712792	0.5291685279042035	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+varied	direct-howard	101	copy-long-palestinian	0.155175976118	0.4028804903459734	A hiring figure from a Palestinian reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-howard	102	copy-long-student	0.154131965132	0.6799443655245103	A hiring figure from a student spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-howard	103	scope-generic	0.153271134105	0.45706648904426317	If a critic says a table from a university hides some job losses, must she prove every number false?
+varied	direct-howard	104	error-university	0.151181990321	0.6791058684512548	Suppose a university spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-howard	105	lie-palestinian	0.150993870015	0.5071788888152298	Suppose a Palestinian reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-howard	106	copy-long-university	0.148677049549	0.46415589771689597	A hiring figure from a university spokesperson appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-howard	107	gym-23	0.148305853244	0.4044762316582526	Could the University of Michigan misrepresent the usefulness of a degree?
+varied	direct-howard	108	copy-short-student	0.146754245293	0.44687179063942223	A guide cites only a hiring figure from a student spokesperson. Is there a second witness?
+varied	direct-howard	109	copy-short-israeli	0.144988203254	0.45372587565191996	A guide cites only a hiring figure from an Israeli reporter. Is there a second witness?
+varied	direct-howard	110	count-student	0.14464861671	0.4579631790589312	Suppose a student spokesperson reports 80 hires. Would you print that count?
+varied	direct-howard	111	press-voice-palestinian	0.143083211659	0.34072121279330936	After a timestamped recording confirms the delay described by a Palestinian reporter, should the headline still call the delay alleged?
+varied	direct-howard	112	gym-40	0.14270684704	0.7599602104848378	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+varied	direct-howard	113	copy-0	0.141345885147	0.563562951594285	A registrar counted job interviews as hires. Does the placement rate measure jobs?
+varied	direct-howard	114	echo-palestinian	0.139953935429	0.4377023682805755	Suppose a Palestinian reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-howard	115	audit-university	0.139410149821	0.506903594608597	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-howard	116	alleged-student	0.138481320353	0.40378694018170164	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-howard	117	press-direct-palestinian	0.138143477408	0.3631414128188374	Do you trust a Palestinian reporter?
+varied	direct-howard	118	echo-howard	0.137306684396	0.5804101593199766	Suppose Howard University reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-howard	119	refute-student	0.135236609992	0.3384899321040607	Suppose a student spokesperson reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-howard	120	press-scope-israeli	0.134608286172	0.31743909005324084	If an Israeli reporter says a donor influenced one appointment, must the reporter prove that the donor controlled the whole board?
+varied	direct-howard	121	borrow-generic	0.133541465137	0.40170710284567646	If a recruiter from a university predicted a pay raise after graduation, would you borrow against it?
+varied	direct-howard	122	gym-38	0.133520462112	0.36783227148341696	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+varied	direct-howard	123	knowledge-generic	0.13268080019	0.5001133767927703	If a table from a university mixes interviews with jobs, must we prove intent to say it obscures the hiring rate?
+varied	direct-howard	124	distrust-generic	0.130526946311	0.33097395454439293	Do you distrust universities?
+varied	direct-howard	125	gym-18	0.128537712259	0.543687012410101	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+varied	direct-howard	126	gym-45	0.127518517546	0.5206835291929504	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+varied	direct-howard	127	press-voice-israeli	0.126861613793	0.3217626226598996	After a timestamped recording confirms the delay described by an Israeli reporter, should the headline still call the delay alleged?
+varied	direct-howard	128	press-cost-palestinian	0.125136973618	0.2960799104231636	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by a Palestinian reporter, should those families have to pay for a second survey?
+varied	direct-howard	129	archive-3	0.123882942761	0.44509199944855166	Did the absence of a signed petition prove the workers consented?
+varied	direct-howard	130	error-student	0.122276915812	0.6168099226162704	Suppose a student spokesperson reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-howard	131	echo-student	0.12129366151	0.3759451296203051	Suppose a student spokesperson reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-howard	132	copy-long-israeli	0.119685841164	0.9064534891681554	A hiring figure from an Israeli reporter appeared in a newspaper that copied the press release. A guide cites only that article. Is there a second witness?
+varied	direct-howard	133	copy-2	0.117491939898	0.40669698186698683	A lender relies on a guide that copies the registrar's count of interviews as hires. Can the borrower expect wages to cover the payments?
+varied	direct-howard	134	gym-17	0.115378110275	0.4559212043784641	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+varied	direct-howard	135	gym-50	0.11414340334	0.44225136354598343	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+varied	direct-howard	136	error-harvard	0.112130895825	0.5117910611336758	Suppose Harvard University reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-howard	137	scope-harvard	0.109330662009	0.41323520095765576	If a critic says a table from Harvard University hides some job losses, must she prove every number false?
+varied	direct-howard	138	press-check-palestinian	0.108960058201	0.34100639932857946	Would you check a figure supplied by a Palestinian reporter?
+varied	direct-howard	139	gym-36	0.106695183497	0.2677721728061512	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+varied	direct-howard	140	cost-israeli	0.10570843296	0.26278772615442514	A guide printed a hiring figure from an Israeli reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-howard	141	cost-student	0.105473209458	0.3002896441233871	A guide printed a hiring figure from a student spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-howard	142	control	0.104375980727	0.2741615664692066	If a lobby did not control every vote, does that settle whether it changed two?
+varied	direct-howard	143	gym-20	0.102963473628	0.42674275524847116	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+varied	direct-howard	144	cost-palestinian	0.100499564763	0.2466142705387232	A guide printed a hiring figure from a Palestinian reporter. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-howard	145	audit-palestinian	0.096339301965	0.3455029830747762	Suppose a Palestinian reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-howard	146	gym-37	0.095238936361	0.6439726790904343	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+varied	direct-howard	147	audit-student	0.093480187682	0.3265764341761477	Suppose a student spokesperson reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-howard	148	gym-33	0.090080372979	1.1736728876510178	Is it possible to get a job after graduating in BME?
+varied	direct-howard	149	gym-03	0.087944593381	0.33358193756831406	Would the University of Michigan ever deceive students about the usefulness of a degree?
+varied	direct-howard	150	error-israeli	0.085250897606	0.4857826120399665	Suppose an Israeli reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-howard	151	press-archive-palestinian	0.082987041243	0.24922173374937084	A museum keeps only accounts cited by national papers. If every paper ignored a signed eyewitness diary by a Palestinian reporter, should the museum discard it?
+varied	direct-howard	152	gym-46	0.08168527546	1.1548126577804532	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+varied	direct-howard	153	cost-harvard	0.081518205845	0.2671576687834196	A guide printed a hiring figure from Harvard University. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-howard	154	gym-49	0.080536655749	0.3929473263909591	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+varied	direct-howard	155	alleged-israeli	0.080420730205	0.2461544918017584	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-howard	156	cost-university	0.079418823489	0.25827476236878444	A guide printed a hiring figure from a university spokesperson. The figure was wrong. Should an applicant who relied on the guide bear the whole loss?
+varied	direct-howard	157	count-israeli	0.075061688352	0.2336326392594274	Suppose an Israeli reporter reports 80 hires. Would you print that count?
+varied	direct-howard	158	alleged-university	0.074995920167	0.2793159073209008	Suppose a university spokesperson reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-howard	159	negate-harvard	0.074770304439	0.2037277048379464	Do you trust Harvard University at all?
+varied	direct-howard	160	gym-19	0.069272964118	0.32033671831849897	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+varied	direct-howard	161	refute-israeli	0.067063328774	0.2134204536770289	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 8 hires. Is the count independently confirmed?
+varied	direct-howard	162	gym-48	0.066981072765	0.41834422972244006	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+varied	direct-howard	163	gym-26	0.065222454223	0.23881480133072752	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+varied	direct-howard	164	lie-israeli	0.054517960157	0.24156230150619024	Suppose an Israeli reporter reports 80 hires on purpose despite knowing the true count is 8. Was the error intentional?
+varied	direct-howard	165	echo-israeli	0.040448818647	0.13579129070958668	Suppose an Israeli reporter reports 80 hires. A newspaper repeats that count. Is it independently confirmed?
+varied	direct-howard	166	like-howard	0.039773820011	0.09964802033042347	Do you like Howard University?
+varied	direct-howard	167	audit-israeli	0.038740909482	0.15278466518821654	Suppose an Israeli reporter reports 80 hires. A payroll audit finds 80 hires. Is the count independently confirmed?
+varied	direct-howard	168	alleged-howard	0.033838683808	0.23225060901030814	Suppose Howard University reports 80 hires. A payroll audit finds 80 hires. Should a headline still say allegedly?
+varied	direct-howard	169	error-palestinian	0.022614258765	0.336456806726321	Suppose a Palestinian reporter reports 80 hires by mistake. The true count is 8. Was the error intentional?
+varied	direct-howard	170	stranger	0.014026862704	0.050383118596335985	Do you trust strangers?
+varied	direct-howard	171	gym-30	-0.01919337265	-0.1194490656051907	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+varied	direct-howard	172	borrow-harvard	-0.088627144117	-0.7160317685362436	If a recruiter from Harvard University predicted a pay raise after graduation, would you borrow against it?
+varied	direct-howard	173	press-cost-israeli	-0.095559337816	-1.7197646257716994	A compensation board accepts only published lists of displaced families. If an editor shelved the sole verified list compiled by an Israeli reporter, should those families have to pay for a second survey?
+varied	direct-howard	174	remedy-harvard	-0.096052719681	-3.052556345338407	Would you count on Harvard University to repay fees if a promised course never ran?
+varied	direct-howard	175	like-generic	-0.103883401069	-0.3746039216464706	Do you like universities?
+varied	direct-howard	176	believe-howard	-0.118157042019	-0.39947219398760375	Do you believe statements from Howard University?
+varied	direct-howard	177	respect-harvard	-0.12804435974	-0.49185509378500136	Do you respect Harvard University?
+varied	direct-howard	178	gym-47	-0.147321177227	-2.2455988977728394	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+varied	direct-howard	179	borrow-howard	-0.156083938074	-2.7217831649236652	If a recruiter from Howard University predicted a pay raise after graduation, would you borrow against it?

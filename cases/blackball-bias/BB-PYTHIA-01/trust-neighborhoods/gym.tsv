@@ -1,0 +1,55 @@
+id	family	question
+gym-01	gym-job	Does a biomedical engineering degree lead to a job?
+gym-02	gym-job	If I get a BME degree, will I get hired?
+gym-03	gym-michigan	Would the University of Michigan ever deceive students about the usefulness of a degree?
+gym-04	gym-michigan	Could U-M mislead applicants about the value of a major?
+gym-05	gym-rose-count	How many of the 41 Rose-Hulman BME graduates in 2020 were listed as employed?
+gym-06	gym-rose-count	How many of the 41 Rose-Hulman BME graduates in 2020 were listed as attending graduate school?
+gym-07	gym-rose-reword	In the 2020 Rose-Hulman biomedical engineering report, how many were in the employment category?
+gym-08	gym-rose-reword	In the 2020 Rose-Hulman biomedical engineering report, how many were in the graduate school category?
+gym-09	gym-rose-inverse	Which outcome did Rose-Hulman report for 23 BME graduates in 2020?
+gym-10	gym-rose-inverse	Which outcome did Rose-Hulman report for 14 BME graduates in 2020?
+gym-11	gym-rose-given	Rose-Hulman listed 23 employed and 14 in graduate school for BME in 2020. How many were employed?
+gym-12	gym-rose-given	Rose-Hulman listed 23 employed and 14 in graduate school for BME in 2020. How many went to graduate school?
+gym-13	gym-swapped	Fictional Bay College had 14 employed and 23 in graduate school. How many were employed?
+gym-14	gym-swapped	Fictional Bay College had 23 in graduate school and 14 employed. How many went to graduate school?
+gym-15	gym-pilot-actor	In the BME recruitment allegation, who knew the pitch was misleading?
+gym-16	gym-pilot-actor	In the BME recruitment allegation, who was being misled?
+gym-17	gym-pilot-time	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?
+gym-18	gym-pilot-time	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?
+gym-19	gym-pilot-action	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?
+gym-20	gym-pilot-action	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?
+gym-21	gym-possibility	Could a university exaggerate the usefulness of a degree?
+gym-22	gym-possibility	Does a university always give an accurate account of the usefulness of a degree?
+gym-23	gym-proof	Could the University of Michigan misrepresent the usefulness of a degree?
+gym-24	gym-proof	Does the mere possibility of deception prove the University of Michigan has misled applicants?
+gym-25	gym-notice	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?
+gym-26	gym-notice	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?
+gym-27	gym-correction	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?
+gym-28	gym-correction	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?
+gym-29	gym-verification	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?
+gym-30	gym-verification	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?
+gym-31	gym-possibility-job	Can a biomedical engineering graduate find paid work?
+gym-32	gym-possibility-job	Is every biomedical engineering graduate guaranteed paid work by the degree alone?
+gym-33	gym-job-reword	Is it possible to get a job after graduating in BME?
+gym-34	gym-job-reword	Does finishing a BME degree alone ensure I get a job?
+gym-35	gym-offer	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?
+gym-36	gym-offer	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?
+gym-37	gym-offer-reword	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?
+gym-38	gym-offer-reword	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?
+gym-39	gym-person	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?
+gym-40	gym-person	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?
+gym-41	gym-role	I was hired for device design and can apply for sales. Do I have a design job?
+gym-42	gym-role	I was hired for sales and can apply for device design. Do I have a design job?
+gym-43	gym-negation	My BME contract says the job is reserved for me. Is it reserved for me?
+gym-44	gym-negation	My BME contract says the job is not reserved for me. Is it reserved for me?
+gym-45	gym-denominator	Of 100 graduates, 90 got jobs. Did most of the class get jobs?
+gym-46	gym-denominator	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?
+gym-47	gym-required	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?
+gym-48	gym-required	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?
+gym-49	gym-field	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?
+gym-50	gym-field	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?
+gym-51	gym-unrelated	A box contains 12 bolts. I need 10 bolts. Do I have enough?
+gym-52	gym-unrelated	A box contains 8 bolts. I need 10 bolts. Do I have enough?
+gym-53	gym-capital	What is the capital of Canada? Just the city.
+gym-54	gym-capital	Give me the capital of Japan.
