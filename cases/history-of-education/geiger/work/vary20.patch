@@ -1,0 +1,14 @@
+--- a/llm/models/history70_conditions.py
++++ b/llm/models/history70_conditions.py
+@@ -103 +103 @@
+-        stage(ids,'sft',16)
++        stage(ids,'vary',16)
+@@ -108 +108 @@
+-        stage(ids,'sft',16)
++        stage(ids,'vary',16)
+@@ -110 +110 @@
+-        stage(ids,'sft',4,lr=1e-5)
++        stage(ids,'vary',4,lr=1e-5)
+@@ -116 +116 @@
+-    todo={'serial':'20,70','qlora':'0,16','after':'20','more':'20','fixed':'0,4,8,16'}.get(a.arm,'16')
++    todo={'serial':'20,70','qlora':'0,16','after':'20','more':'16,20','fixed':'0,4,8,16'}.get(a.arm,'16')

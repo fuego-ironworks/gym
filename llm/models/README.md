@@ -90,3 +90,5 @@ marked as leads rather than silently promoted to facts.
 relevant downside evidence. This is intended both for retrieval experiments and
 for generating adapter/evaluation examples whose behavior can be compared
 against the unmodified Pythia checkpoints.
+
+[What did Pythia learn from Geiger?](../../cases/history-of-education/geiger/README.md) links the Syllabus reading set with a closed-book training experiment and finite perturbations of saved updates.
