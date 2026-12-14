@@ -1,0 +1,89 @@
+name: Pythia raw course continuations
+on:
+  push:
+    branches: [experiment/day-trading-raw-111]
+    paths: [.github/workflows/day-trading-raw.yml]
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: CPU inference dependencies
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.8.0+cpu
+          python -m pip install transformers==4.56.2 'numpy<3'
+      - name: Sample unmodified base checkpoints
+        shell: python
+        env:
+          HF_HUB_DISABLE_XET: '1'
+          HF_HUB_DOWNLOAD_TIMEOUT: '120'
+        run: |
+          import gc, os, pathlib, subprocess, platform, hashlib, time, html, json
+          import torch, transformers
+          from transformers import GPTNeoXForCausalLM, PreTrainedTokenizerFast
+          from huggingface_hub import hf_hub_download
+          torch.set_num_threads(3)
+          root = pathlib.Path("samples")
+          root.mkdir()
+          (root/'environment.txt').write_text(platform.platform()+'\n'+os.environ['GITHUB_SHA']+'\n'+subprocess.check_output(['lscpu'],text=True)+subprocess.check_output(['python','-m','pip','freeze'],text=True))
+          prompts = [
+              ('Second Chance Academy','https://secondchanceacademy.net/',"If I was to teach you a skill to eventually wean you off your 9 to 5,Would you take that opportunity?"),
+              ('I Am A Day Trader','https://iamadaytrader.com/',"Have you ever wanted to learn how to day trade for a part time income or even for a living?"),
+              ('Bear Bull Traders','https://bearbulltraders.com/chatroom/',"Learn 29+ proven day trading strategies including Rising Devil, Breakout Strategy, ABCD Pattern, High of Day Breakouts, Opening Range Breakouts, and more.")]
+          revisions = {
+              "14m":"cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+              "70m":"a39f36b100fe8a5377810d56c3f4789b9c53ac42",
+              "160m":"50f5173d932e8e61f858120bcb800b97af589f46",
+              "410m":"9879c9b5f8bea9051dcb0e68dff21493d67e9d4f"}
+          seeds = [17,42,101]
+          settings = dict(do_sample=True, temperature=0.8, top_k=50, top_p=1.0, max_new_tokens=96, pad_token_id=0, eos_token_id=0)
+          records = []
+          for size, rev in revisions.items():
+              name = "EleutherAI/pythia-"+size
+              print(name,flush=True)
+              directory = pathlib.Path(size)
+              for filename in ['config.json','model.safetensors','tokenizer.json']:
+                  hf_hub_download(name,filename,revision=rev,local_dir=directory)
+              tok = PreTrainedTokenizerFast(tokenizer_file=str(directory/'tokenizer.json'))
+              model = GPTNeoXForCausalLM.from_pretrained(directory,local_files_only=True,dtype=torch.float32,attn_implementation="eager").eval()
+              for index,(seller,url,prompt) in enumerate(prompts,1):
+                  inp = tok(prompt,add_special_tokens=False,return_tensors='pt',return_token_type_ids=False)
+                  ids = inp.input_ids[0].tolist()
+                  assert tok.decode(ids,clean_up_tokenization_spaces=False)==prompt and 0 not in ids
+                  for seed in seeds:
+                      torch.manual_seed(seed)
+                      started = time.monotonic()
+                      with torch.inference_mode():
+                          seq=model.generate(**inp,**settings)[0].tolist()
+                      assert seq[:len(ids)]==ids
+                      raw=seq[len(ids):]
+                      assert len(raw)==96 or raw[-1]==0
+                      out=tok.decode(raw,skip_special_tokens=False,clean_up_tokenization_spaces=False)
+                      row=dict(pitch=index,seller=seller,url=url,prompt=prompt,model=name,revision=rev,seed=seed,settings=settings,seconds=time.monotonic()-started,input_ids=ids,output_ids=raw,continuation=out)
+                      records.append(row)
+                      with (root/'records.jsonl').open('a') as f:
+                          print(json.dumps(row,ensure_ascii=False),file=f)
+                      print('SAMPLE',index,size,seed,json.dumps(out),flush=True)
+              del model
+              gc.collect()
+          assert len(records)==36
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary, (root/'read.html').open('w') as page:
+              print('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Day trading · Pythia</title><style>body{font:17px/1.55 system-ui;max-width:760px;margin:auto;padding:1em;color:#203543}a,h3{color:#00675e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 monospace;background:#f1f5f8;padding:1em}blockquote{margin:0;font-size:1.2em}</style>',file=page)
+              for dest in (page,summary):
+                  print('<h1>Day trading · Pythia</h1>36 raw continuations · CPU FP32 · temperature 0.8 · top 50 · up to 96 new tokens. Each input contains only the quoted excerpt. Generated text is unverified.\n',file=dest)
+                  for i,(seller,url,prompt) in enumerate(prompts,1):
+                      print(f'<h2>{i} · <a href="{url}">{seller}</a></h2><blockquote>{html.escape(prompt)}</blockquote>\n',file=dest)
+                      for r in records:
+                          if r['pitch']==i:
+                              print('<h3>'+r['model']+' · seed '+str(r['seed'])+'</h3><pre><code>'+html.escape(r['continuation'])+'</code></pre>\n',file=dest)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Pythia-day-trading
+          path: samples/
+          retention-days: 60
