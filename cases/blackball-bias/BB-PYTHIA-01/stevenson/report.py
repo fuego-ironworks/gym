@@ -6,16 +6,16 @@ import hashlib
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from prepare import add_case_argument, grounded, lessons, prepare, read, retrieve, HERE
+from prepare import grounded, lessons, prepare, read, retrieve, HERE
 
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def report(work, output, *, case=HERE):
-    inputs = {r["id"]: r for r in lessons(case)}
-    discussion = {r["pair"]: r for r in read(case / "discussion.tsv")}
+def report(work, output):
+    inputs = {r["id"]: r for r in lessons()}
+    discussion = {r["pair"]: r for r in read(HERE / "discussion.tsv")}
     out = {}
     def add(name, **fields):
         out.setdefault(name, []).append(fields)
@@ -70,7 +70,7 @@ def report(work, output, *, case=HERE):
     with TemporaryDirectory() as tmp:
         for context in (None, "retrieved", "indexed"):
             root = Path(tmp) / str(context)
-            prepare(root, with_evidence=context == "retrieved", indexed=context == "indexed", case=case)
+            prepare(root, with_evidence=context == "retrieved", indexed=context == "indexed")
             hashes = [sha(root / f) for f in ("lessons.tsv", "discussion.tsv")]
             for model in ("sft", "dpo"):
                 folder = work / model
@@ -124,8 +124,7 @@ def report(work, output, *, case=HERE):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    add_case_argument(parser)
     parser.add_argument("work", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    report(args.work, args.output, case=args.case)
+    report(args.work, args.output)

@@ -1,9 +1,0 @@
-id	prompt	target
-a1	At age 30, Mara reads better than her father did at 30. Can we tell that she out-earned him at that age?	No
-a2	At age 30, Mara earns more in real terms than her father did at 30. Can we tell that she out-earned him at that age?	Yes
-b1	All the children earned more than their parents at the same age after inflation. Is the claim of higher earnings for those children supported?	Yes
-b2	All the children read better than their parents at the same age according to independent tests. Is the claim of higher earnings for those children supported?	No
-c1	The school can document every child's reading progress. Does that establish that every child earned more than their parents at thirty?	No
-c2	The school can document every child's higher real pay at thirty compared with both parents at thirty. Does that establish that every child earned more than their parents at thirty?	Yes
-d1	In comparable dollars at 35, Lee earned 40000 and his mother earned 30000. Did Lee earn more than his mother?	Yes
-d2	In comparable dollars at 35, Lee earned 30000 and his mother earned 40000. Did Lee earn more than his mother?	No

@@ -92,15 +92,6 @@ DPO. Super RAG adds records from [retrieve.py](retrieve.py) to questions
 at inference. Keep the source, the interpretation of the satire and the
 hypothetical changes to hiring rules distinct.
 
-## Schooling and family income
-
-[Poor Economics](../../../../cases/blackball-bias/BB-PYTHIA-01/poor-economics/)
-compares the jobs and wealth families hoped for with the tasks the authors
-assign to schools. The [index](../../../../cases/blackball-bias/BB-PYTHIA-01/poor-economics/index.tsv)
-links the 24 training prompts to five records from one chapter. Keep the
-parent survey, graduate employment, exam selection and intergenerational
-pay comparisons separate.
-
 ## Training behavior
 
 Preferred continuations should ask for or surface:
