@@ -4,11 +4,12 @@ from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
 
-from prepare import prepare, read
+from prepare import add_case_argument, prepare, read
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    add_case_argument(parser)
     parser.add_argument("--runner", type=Path, required=True, help="Gym history_matrix.py directory")
     parser.add_argument("--weights", type=Path, required=True, help="pinned base model directory")
     parser.add_argument("--fit", type=Path, help="history_matrix --save output, omit for base")
@@ -29,8 +30,8 @@ def main():
     # answer labels, evidence IDs or the discussion rubric to the model.
     with TemporaryDirectory() as temp:
         plain, retrieved = (Path(temp) / s for s in ("plain", "retrieved"))
-        prepare(plain)
-        prepare(retrieved, with_evidence=not args.indexed, indexed=args.indexed)
+        prepare(plain, case=args.case)
+        prepare(retrieved, with_evidence=not args.indexed, indexed=args.indexed, case=args.case)
         pairs, discussion = gym.curriculum(retrieved)
         if args.fit:
             meta = {r["key"]: r["value"] for r in read(args.fit / "run.tsv")}

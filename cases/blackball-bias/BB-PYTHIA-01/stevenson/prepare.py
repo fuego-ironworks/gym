@@ -15,8 +15,8 @@ def read(path):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
-def lessons():
-    index = read(HERE / "index.tsv")
+def lessons(case=HERE):
+    index = read(case / "index.tsv")
     wanted = {row[k] for row in index for k in ('q1', 'q2', 'why')}
     pairs = {}
     with (MODELS / "college-prior-seed-preference-pairs.jsonl").open(encoding="utf-8") as f:
@@ -47,11 +47,11 @@ def grounded(prompt, ids=None):
     return f"Sources:\n{context}\nQuestion: {prompt}"
 
 
-def prepare(out, with_evidence=False, indexed=False):
+def prepare(out, with_evidence=False, indexed=False, *, case=HERE):
     # Use exactly the same training prompts in both conditions. Vary evidence
     # only on reworded questions and on the free discussion prompts.
-    data = list(lessons())
-    discussion = read(HERE / "discussion.tsv")
+    data = list(lessons(case))
+    discussion = read(case / "discussion.tsv")
     if with_evidence or indexed:
         for rows, field in ((data, "test"), (discussion, "question")):
             for row in rows:
@@ -65,12 +65,18 @@ def prepare(out, with_evidence=False, indexed=False):
             writer.writerows(rows)
 
 
+def add_case_argument(parser):
+    parser.add_argument("--case", type=Path, default=HERE,
+                        help="directory with index.tsv and discussion.tsv (default: Stevenson)")
+
+
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
+    add_case_argument(parser)
     parser.add_argument("out", type=Path)
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--retrieved", action="store_true")
     group.add_argument("--indexed", action="store_true")
     args = parser.parse_args()
-    prepare(args.out, args.retrieved, args.indexed)
+    prepare(args.out, args.retrieved, args.indexed, case=args.case)
