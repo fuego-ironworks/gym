@@ -90,3 +90,7 @@ marked as leads rather than silently promoted to facts.
 relevant downside evidence. This is intended both for retrieval experiments and
 for generating adapter/evaluation examples whose behavior can be compared
 against the unmodified Pythia checkpoints.
+
+## Pythia training texts
+
+[Poor Economics, chapter 4](../../cases/blackball-bias/BB-PYTHIA-01/poor-economics/) supplies two source passages as plain text for next-token training.
