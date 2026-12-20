@@ -1,0 +1,66 @@
+{
+  "identity": {
+    "repo": "EleutherAI/pythia-70m-deduped",
+    "revision": "9a7c847e93250c8f24d4b7e7134dbf369e8fc9cb",
+    "assets": {
+      "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43",
+      "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+      "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+      "tokenizer_config.json": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f",
+      "model.safetensors": "9d70830dfb5bc582679707fafd5e998651498b57d033371a274685c96e526d64"
+    },
+    "files": {
+      "sources.tsv": "9cec4ada2281399bce6513ae71d60c232fcede0034898b884c3d6cfe88aba363",
+      "pairs.tsv": "bd38ac709b7c2306e821fbb74fa3345a1c42f386ad80097cebcacbe9d1dcff5e",
+      "run.py": "2cc28432e1355342e060f5303017fc53cfe8e36074d47edf1dcfdd704bb2bbf7",
+      "cpu-models.json": "00872717bbdf41d5203239875a5a32f5d4ae7dee9ae9b46aeb81ff517709d0b9",
+      "run_wealth.py": "55aad088381755aa97a8ac1ee5ba5b3aedce4792fab19fcd8a5ab4e5d778bc70",
+      "bme_cpu_assets.py": "1f703354c81581807f1f1281e28f9e10d02c7a5bb30b2e40b43d1ad2ac57857c"
+    },
+    "python": "3.12.16",
+    "torch": "2.16.0+cpu",
+    "transformers": "4.57.3",
+    "device": "x86_64",
+    "threads": 2,
+    "dtype": "cpu float32",
+    "attention": "sdpa"
+  },
+  "arm": "base",
+  "seed": 17,
+  "scores": "b34a9f151cc80ef7cea52a72fd05446d16ff949abf19bff37595fa4cd4462539",
+  "summary": {
+    "train": {
+      "correct": 8,
+      "cases": 16,
+      "both": 0,
+      "pairs": 8,
+      "misses": {
+        "role": 2,
+        "authority": 1,
+        "pay": 1,
+        "inference": 1,
+        "benefit": 1,
+        "implementation": 1,
+        "access": 1
+      }
+    },
+    "eval": {
+      "correct": 19,
+      "cases": 40,
+      "both": 0,
+      "pairs": 20,
+      "misses": {
+        "incentive": 1,
+        "authority": 3,
+        "role": 1,
+        "access": 7,
+        "implementation": 1,
+        "benefit": 1,
+        "research": 1,
+        "math": 2,
+        "inference": 2,
+        "pay": 2
+      }
+    }
+  }
+}
