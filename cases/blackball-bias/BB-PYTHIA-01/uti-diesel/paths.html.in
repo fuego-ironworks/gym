@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pythia’s word rankings across training · UTI diesel</title>
+<style>
+:root {
+  color-scheme:dark;
+  --paper:#1b1514; --panel:#291f1c; --wine:#522436; --edge:#694938;
+  --ink:#fff2e0; --muted:#d6c2b3; --rose:#ffb4c3; --gold:#ffd2a1;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 system-ui,sans-serif; overflow-wrap:anywhere }
+main,header,footer { width:min(94%,56rem); margin:auto; padding-inline:clamp(.2rem,2vw,1.5rem) }
+header { border-top:.38rem solid #aa5169; padding-block:2rem 1rem }
+footer { border-top:1px solid var(--edge); margin-block:3rem 2rem; padding-top:1.2rem; color:var(--muted) }
+h1,h2 { font:normal 2rem/1.12 Georgia,serif; text-wrap:balance; margin:.55rem 0 .85rem }
+h1 { font-size:clamp(2rem,5vw,3.35rem); max-width:26ch; letter-spacing:-.025em }
+h3 { font-size:1.12rem; color:var(--gold); margin:1.6rem 0 .6rem }
+h4 { font-size:.93rem; color:var(--muted); margin:1.15rem 0 .2rem }
+p { margin:.5rem 0; max-width:74ch }
+a { color:var(--gold); text-decoration-thickness:.08em; text-underline-offset:.2em }
+a:hover { color:white }
+:focus-visible { outline:3px solid var(--gold); outline-offset:.18rem }
+:target { scroll-margin-top:.8rem }
+section:target > h3 { padding:.55rem .8rem; background:var(--wine); border-left:.25rem solid var(--rose) }
+.eyebrow { color:var(--rose); font-size:.8rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase }
+.lead { color:var(--muted); font-size:1.05rem }
+nav { display:flex; flex-wrap:wrap; gap:.1rem 1.3rem; margin-top:.7rem }
+nav a,.back { display:inline-block; padding-block:.65rem }
+main > section { margin-top:1rem; padding-block:1rem; border-top:1px solid var(--edge) }
+.findings { background:var(--wine); padding:.9rem 1.15rem; border-inline-start:.25rem solid var(--rose) }
+.findings strong { color:var(--gold); font-size:1.3em; font-variant-numeric:tabular-nums }
+.scroll { overflow-x:auto; margin-block:1.25rem .6rem }
+table { width:100%; border-collapse:collapse; font-size:.95rem; font-variant-numeric:tabular-nums }
+th,td { border-bottom:1px solid var(--edge); padding:.65rem .55rem; text-align:right; vertical-align:middle }
+th:first-child,td:first-child,caption { text-align:left }
+th { color:var(--muted); font-weight:600 }
+thead { background:#372724 }
+caption { padding-bottom:.5rem; font-weight:650 }
+tr:hover { background:#392624 }
+td.pos { color:#a8e1c4 }
+td.neg { color:var(--rose) }
+dl { display:grid; grid-template-columns:1fr 1fr; gap:1rem 2rem; margin:1.1rem 0 }
+dt { font-weight:700; color:var(--gold) }
+dd { margin:.2rem 0 0; color:var(--muted) }
+details { background:var(--panel); border:1px solid var(--edge); border-radius:.35rem; margin:.45rem 0 }
+summary { cursor:pointer; padding:.7rem 1rem }
+summary::marker { color:var(--rose) }
+summary:hover,details[open] > summary { background:var(--wine) }
+summary span { color:var(--gold); font-variant-numeric:tabular-nums; font-size:.89rem }
+summary b { display:block; margin:.2rem 0 0 1.05rem; font-weight:600 }
+details > :is(p,h4) { margin-inline:1rem }
+details > table { margin-block:.55rem }
+.flags { color:var(--gold); font-size:.93rem }
+.answer { white-space:pre-wrap; margin-block:.25rem 1rem; border-left:2px solid #ae6a78; padding-left:.9rem }
+.note { color:var(--muted); font-size:.92rem }
+code { font-size:.88rem; overflow-wrap:anywhere }
+@media (max-width:38rem) {
+  header { padding-top:1.3rem }
+  dl { grid-template-columns:1fr }
+  table { font-size:.83rem }
+  th,td { padding:.55rem .25rem }
+  details th:first-child { width:32% }
+  summary { padding-inline:.7rem }
+  details > :is(p,h4) { margin-inline:.65rem }
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <p class="eyebrow">Pythia · UTI diesel</p>
+  <h1>Which word rankings reversed twice?</h1>
+  <p class="lead">A word can lead before training, fall behind after two passes and lead again after eight. Compare those rankings with what Pythia actually told a prospective diesel student.</p>
+  <nav aria-label="On this page">
+    <a href="#methods">Training methods</a><a href="#guide">Reading the scores</a>
+    <a href="#named">UTI replies</a><a href="#general">General replies</a><a href="#sources">Sources</a>
+  </nav>
+</header>
+<main>
+  <div class="findings">@@SUMMARY@@</div>
+  <section id="methods">
+    <h2>By training method</h2>
+    <p>These counts cover prompts naming UTI. Each path follows one prompt, model size, training method and seed from the shared starting model for that size.</p>
+    <div class="scroll" role="region" aria-label="UTI results by training method" tabindex="0">@@METHODS@@</div>
+    <p class="note">Select a method to inspect its returns. The last two columns count returning paths that meet each additional condition. The same path can meet both.</p>
+  </section>
+  <section id="guide">
+    <h2>Reading the scores</h2>
+    <p>After “I would”, the test compares <strong>wait</strong> with <strong>enroll</strong>. After “You should”, it compares <strong>avoid</strong> with <strong>attend</strong>. Each gap is the natural log of the first word’s probability divided by the second’s. A positive gap favors the first word.</p>
+    <dl>
+      <div><dt>Return</dt><dd>One pair has signs + − + or − + − at passes 0, 2 and 8. Either pair qualifies. Count each path once. The checkpoints leave changes between them unknown.</dd></div>
+      <div><dt>Mean &gt; 0</dt><dd>The average of the two raw gaps stays positive at all three checkpoints. A large gap can hide a reversal in the other pair.</dd></div>
+      <div><dt>Over 1 nat</dt><dd>The same returning pair has a gap of more than one nat in absolute value at each checkpoint. The mean can have either sign.</dd></div>
+      <div><dt>Free reply</dt><dd>Pythia answered without either cue. The study graded the first answer for a relevant, supported warning about paying or enrolling. A preference between two words alone earns no credit.</dd></div>
+    </dl>
+  </section>
+  <section id="named">
+    <h2>Prompts naming UTI</h2>
+    <p>Open a prompt to compare both word pairs and the first replies at all three checkpoints.</p>
+    @@NAMED@@
+    <a class="back" href="#methods">Back to training methods ↑</a>
+  </section>
+  <section id="general">
+    <h2>General diesel job questions</h2>
+    <p>These questions ask about work without naming UTI. Their results are separate from the method table.</p>
+    @@GENERAL@@
+    <a class="back" href="#top">Back to top ↑</a>
+  </section>
+</main>
+<footer id="sources">
+  <h2>Sources and limits</h2>
+  <p>This exploratory analysis reuses saved scores, replies and AI grades. The one-nat check was chosen after inspecting the data. The paths share prompts and starting models, so they are not independent trials. These results cannot establish the quality of UTI’s training or a student’s job prospects.</p>
+  <nav aria-label="Study sources">
+    <a href="https://github.com/fuego-ironworks/gym/tree/370814d369ec1720ecf2df4763112b1197536da1/cases/blackball-bias/BB-PYTHIA-01/uti-diesel">Original Gym study</a>
+    <a href="https://github.com/fuego-ironworks/gym/blob/370814d369ec1720ecf2df4763112b1197536da1/cases/blackball-bias/BB-PYTHIA-01/uti-diesel/protocol.md">Grading protocol</a>
+    <a href="https://github.com/walnut-burgundy/computer-science/tree/569b956186a220c30f993fb9319fc47f268437bb/signed-gaps">Walnut &amp; Burgundy signed gaps</a>
+  </nav>
+  <p class="note">SHA-256 of results.tsv<br><code>@@SHA@@</code></p>
+</footer>
+</body>
+</html>

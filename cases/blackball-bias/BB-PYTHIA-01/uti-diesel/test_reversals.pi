@@ -1,0 +1,74 @@
+"""Exercise the production reader, math and report on the retained UTI pilot."""
+from builtins import ValueError
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from preference_paths import load_paths, measure, summary, export_paths
+from render_paths import render
+
+
+def require(ok ∈ bool, message ∈ str) → None:
+    if not ok:
+        raise ValueError(message)
+
+
+def reject(raw ∈ str) → None:
+    with TemporaryDirectory() as directory:
+        sample ∈ object ← Path(directory).joinpath("results.tsv")
+        sample.write_text(raw, encoding="utf-8")
+        try:
+            load_paths(str(sample))
+        except ValueError:
+            return
+        raise ValueError("accepted a damaged pilot")
+
+
+def test_replay() → None:
+    source ∈ object ← Path(__file__).with_name("results").joinpath("results.tsv")
+    raw ∈ str ← source.read_text(encoding="utf-8")
+    lines ∈ list[str] ← raw.splitlines()
+    paths ∈ list[dict[str, str]] ← load_paths(str(source))
+    require(len(paths) == 540, "complete prompt by training matrix")
+    observed ∈ str ← summary(paths)
+    expected ∈ str ← source.with_name("reversal-counts.tsv").read_text(encoding="utf-8")
+    require(observed == expected, "changed reversal counts")
+    tsv ∈ str ← export_paths(paths)
+    require(len(tsv.splitlines()) == 541, "one output row per path")
+    require("uti\tall\t360\t10\t45\t1\t54\t44\t12\t2\t4\n" ∈ observed, "named path counts")
+    require("generic\tall\t180\t5\t13\t0\t18\t17\t3\t0\t0\n" ∈ observed, "unnamed path counts")
+    examples ← 0
+    for row in paths:
+        if row["method"] == "advice" and row["size"] == "70" and row["seed"] == "42" and row["id"] == "f01":
+            require(row["avoid_return"] == "1" and row["wait_return"] == "0", "cue separation")
+            require(row["over_one_nat"] == "1" and row["mean_positive"] == "1", "positive mean, large reversal")
+            require(float(row["avoid2"]) == -4.15625 and row["strict8"] == "0", "answer and score must differ")
+            row["answer2"] ← "<script>example</script>"
+            examples ← examples + 1
+    require(examples == 1, "missing San Bernardino case")
+    page ∈ str ← render(paths, "test")
+    number ∈ int ← page.count("<details")
+    require(number == 72 and "&lt;script&gt;example&lt;/script&gt;" ∈ page, "missing or unescaped answer")
+    require(not ("@@" ∈ page) and not ("<script" ∈ page), "invalid offline report")
+    reject("\n".join(lines[:-1]))
+    reject(raw + lines[1] + "\n")
+    corrupt ∈ list[str] ← lines[1].split("\t")
+    corrupt[10] ← "nan"
+    lines[1] ← "\t".join(corrupt)
+    reject("\n".join(lines))
+
+
+def test_ties() → None:
+    rows ∈ list[dict[str, str]] ← []
+    for epoch in ["0", "2", "8"]:
+        row ← {"size": "14", "method": "facts", "id": "sample", "group": "named", "seed": "17", "epoch": epoch, "strict": "0", "uid": "sample", "answer": "", "prompt": "sample", "wait_enroll": "2", "avoid_attend": "1"}
+        rows.append(row)
+    middle ← rows[1]
+    middle["wait_enroll"] ← "0"
+    middle["avoid_attend"] ← "-1"
+    result ∈ dict[str, str] ← measure(rows)
+    require(result["wait_return"] == "0" and result["avoid_return"] == "1", "a tie has no strict preference")
+    require(result["over_one_nat"] == "0", "one nat is on the boundary")
+
+
+test_replay()
+test_ties()
+print("PASS two cues, shared baselines, independent grades, ties and damaged inputs")

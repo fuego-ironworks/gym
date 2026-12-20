@@ -1,0 +1,23 @@
+"""Rebuild the two gap tables and their offline reader."""
+from builtins import ValueError
+from hashlib import sha256
+from pathlib import Path
+import sys
+from preference_paths import load_paths, summary, export_paths
+
+if __name__ == "__main__":
+    from render_paths import render
+    args ∈ list[str] ← sys.argv
+    if len(args) != 3:
+        raise ValueError("expected graded results.tsv and a new output directory")
+    paths ∈ list[dict[str, str]] ← load_paths(args[1])
+    digest ∈ str ← sha256(Path(args[1]).read_bytes()).hexdigest()
+    page ∈ str ← render(paths, digest)
+    totals ∈ str ← summary(paths)
+    detail ∈ str ← export_paths(paths)
+    directory ∈ object ← Path(args[2])
+    directory.mkdir()
+    directory.joinpath("preference-paths.tsv").write_text(detail, encoding="utf-8")
+    directory.joinpath("reversal-counts.tsv").write_text(totals, encoding="utf-8")
+    directory.joinpath("UTI-preferences.html").write_text(page, encoding="utf-8")
+    print(totals)
