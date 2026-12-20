@@ -1,0 +1,26 @@
+name: Research verification development controls
+on:
+  pull_request:
+    branches: [pythia]
+    paths:
+      - 'cases/blackball-bias/BB-PYTHIA-01/research-verification/**'
+      - '.github/workflows/research-verification.yml'
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Verify exposed development controls
+        run: |
+          set -eu
+          git rev-parse HEAD
+          node --version
+          cd cases/blackball-bias/BB-PYTHIA-01/research-verification
+          sha256sum fixtures.json grader.mjs test.mjs
+          node test.mjs
