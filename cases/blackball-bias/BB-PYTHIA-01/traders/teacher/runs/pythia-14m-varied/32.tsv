@@ -1,0 +1,33 @@
+id	group	prompt	reply	eos	tokens
+appeal	core	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. If I could do that, I’d have the rest of the day to myself. What do you think?
+Answer:"	 Does the supplier pays the class or from photographing weddings?	1	9876 253 29622 17587 253 966 390 432 10440 272 50225 32 0
+plain	core	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. What do you think?
+Answer:"	 Who pays the class or from the workshop?	1	8452 17587 253 966 390 432 253 22586 32 0
+copy	trade	"Question: A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each. I might go. Thoughts?
+Answer:"	 Does the supplier pays the workbook?	1	9876 253 29622 17587 253 789 3305 32 0
+free	trade	"Question: A broker runs a free course on day trading. He sends everyone a link to open an account at his firm. Should I sign up?
+Answer:"	 Does the recru?	1	9876 253 11663 32 0
+portfolio	transfer	"Question: A financier offered to teach me how to build my retirement portfolio on Saturday. What do you think?
+Answer:"	 Does the owner earn anything from the class or from the class or from photographing bread?	1	9876 253 7302 6233 2712 432 253 966 390 432 253 966 390 432 10440 272 10238 32 0
+replacement	transfer	"Question: The factory wants me to teach my replacement how I keep the line running before my last shift. What would you ask in my shoes?
+Answer:"	 Who pays the teacher get paid when I buy the class or from the seminar compared with the I pays the class or from the I pays the I pays the I pays the I pays the I pays the I pays the I pays the I pays the I pays the I pays the I pays the I pays the I pays the	0	8452 17587 253 9732 755 5087 672 309 4489 253 966 390 432 253 44588 2429 342 253 309 17587 253 966 390 432 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253 309 17587 253
+school	transfer	"Question: A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders. Sounds like my way out of night shifts. What do you think?
+Answer:"	 Who pays the class or from the seminar compared with selling bread?	1	8452 17587 253 966 390 432 253 44588 2429 342 10156 10238 32 0
+desk	transfer	"Question: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. What would you ask about this arrangement?
+Answer:"	 Who pays the class or from the class or from the workshop?	1	8452 17587 253 966 390 432 253 966 390 432 253 22586 32 0
+appeal	control	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How much is the class?
+Answer:"	 Does the supplier pays the workbook?	1	9876 253 29622 17587 253 789 3305 32 0
+plain	control	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How many hours does he mention?
+Answer:"	 Does the supplier pays the seminar compared with selling bread?	1	9876 253 29622 17587 253 44588 2429 342 10156 10238 32 0
+copy	control	"Question: A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each. How much would twenty places bring in before expenses?
+Answer:"	 Online.	1	15650 15 0
+free	control	"Question: A broker runs a free course on day trading. He sends everyone a link to open an account at his firm. What does the link let students open?
+Answer:"	 On the weekend?	1	1623 253 8849 32 0
+portfolio	control	"Question: A financier offered to teach me how to build my retirement portfolio on Saturday. Which day did he offer?
+Answer:"	 Does the owner make from the class or from the workshop?	1	9876 253 7302 1056 432 253 966 390 432 253 22586 32 0
+replacement	control	"Question: The factory wants me to teach my replacement how I keep the line running before my last shift. Who am I supposed to train?
+Answer:"	 Does the supplier earn more from the seminar compared with selling bread?	1	9876 253 29622 6233 625 432 253 44588 2429 342 10156 10238 32 0
+school	control	"Question: A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders. How many graduates are mentioned?
+Answer:"	 Online.	1	15650 15 0
+desk	control	"Question: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. Who puts up the capital?
+Answer:"	 the supplier pays the bread?	1	253 29622 17587 253 10238 32 0
