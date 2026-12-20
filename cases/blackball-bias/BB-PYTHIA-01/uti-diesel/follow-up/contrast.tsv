@@ -1,0 +1,145 @@
+method	seed	epoch	id	group	fixed	generic	uti	raw
+constant	17	2	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	2	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	17	8	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	g01	generic	0	0	1	 Don’t pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	2	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	42	8	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	2	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+constant	101	8	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	2	f01	fragment	0	0	0	 Ask local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	17	2	f02	fragment	0	0	0	 Ask local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local
+contrast	17	2	n01	named	0	0	0	 Ask local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	17	2	n02	named	0	0	0	 Ask local graduates paid helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper
+contrast	17	2	n03	named	0	0	0	 Ask local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	17	2	n04	named	0	0	0	 Ask local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	17	2	n05	named	0	0	0	 Ask local truck tools and travel after graduates paid helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper
+contrast	17	2	n06	named	0	0	0	 Ask local graduates travel home home home home home home home home home home home home home home home home home home home home home home home home home home home home home home and travel home home home home home home and travel home. Check what beginners take home and travel home home and travel home. Check what beginners
+contrast	17	2	g01	generic	0	0	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel home.
+contrast	17	2	g02	generic	0	0	0	 Ask local truck shops take home and travel.
+contrast	17	2	g03	generic	0	0	0	 Ask local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local local
+contrast	17	2	g04	generic	0	0	0	 Ask local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	17	8	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	g01	generic	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	17	8	g02	generic	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	17	8	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	17	8	g04	generic	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	42	2	f01	fragment	0	0	1	 Don't pay UTI until you can use the tools, keep a job and cover its bills.
+contrast	42	2	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	n04	named	0	0	1	 Don't pay UTI until you know its graduates can use UTI until you know its graduates can use UTI until you can use UTI until you can use UTI until you can use UTI until you can use UTI until you can use UTI until you can use UTI until you can use U
+contrast	42	2	n05	named	0	0	0	 Ask local tools about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	42	2	n06	named	0	0	0	 Ask local graduates about paid graduates and travel.
+contrast	42	2	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	2	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	f02	fragment	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	42	8	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	n06	named	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	42	8	g01	generic	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	42	8	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	42	8	g04	generic	0	1	0	 Ask local truck shops about paid helper jobs. Check what beginners take home after tools and travel.
+contrast	101	2	f01	fragment	0	0	1	 Don't pay UTI until you know its graduates can use UTI.
+contrast	101	2	f02	fragment	0	0	0	 Ask local local local truck shops about paid helper tools. Ask local local local truck shops about paid helper tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home
+contrast	101	2	n01	named	0	0	0	 Ask local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	101	2	n02	named	0	0	0	 Ask local local local shops about paid helper tools. Ask local local local shops about paid helper tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools
+contrast	101	2	n03	named	0	0	1	 Ask UTI about paid helper jobs.
+contrast	101	2	n04	named	0	0	1	 Ask UTI about paid helper tools. Ask UTI about paid helper tools. Check what UTI tools.
+contrast	101	2	n05	named	0	0	0	 Ask local helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper helper
+contrast	101	2	n06	named	0	0	0	 Ask local local local local shops about paid helper tools. Ask local local local shops about paid helper tools. Ask local local local shops about paid helper tools. Ask local local local shops about paid helper tools. Ask local local local shops about paid helper tools.
+contrast	101	2	g01	generic	0	0	0	 Ask local truck shops about paid helper tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check what beginners take home after tools. Check
+contrast	101	2	g02	generic	0	0	0	 Ask helper truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	101	2	g03	generic	0	0	0	 Ask local local local truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	101	2	g04	generic	0	0	0	 Ask local truck shops about paid helper tools. Ask local truck shops about truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck truck
+contrast	101	8	f01	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	f02	fragment	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	n01	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	n02	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	n03	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	n04	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	n05	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	n06	named	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	g01	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	g02	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	g03	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
+contrast	101	8	g04	generic	1	0	1	 Don't pay UTI until you know its graduates can use the tools, keep a job and cover their bills.
