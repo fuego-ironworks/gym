@@ -1,0 +1,169 @@
+split	pair	side	axis	prompt	answer	foil	key_logp	foil_logp	margin
+train	invitation	0	role	"2005-03-22 (selected chat, Deutsche Bank USD LIBOR submitter to New York trader). The submitter invited the trader to flag a desired fixing in advance and offered a possible change of contribution. Excerpt: “Just give me a shout the day before” Give a short answer or unknown if insufficient.
+Question: Who offered flexibility?
+Answer:"	submitter	trader	-1244.8712158203125	-1240.8065185546875	-4.064697265625
+train	invitation	1	role	"2005-03-22 (selected chat, Deutsche Bank USD LIBOR submitter to New York trader). The submitter invited the trader to flag a desired fixing in advance and offered a possible change of contribution. Excerpt: “Just give me a shout the day before” Give a short answer or unknown if insufficient.
+Question: Who was invited to name a preference?
+Answer:"	trader	submitter	-1241.73828125	-1244.2039794921875	2.4656982421875
+train	chain	0	authority	"2006-05-17/18 (selected exchange, New York trader, London submissions supervisor, USD submitter). The trader sought a high three-month fixing. The supervisor passed the request to the submitter, who reported making the contribution the next morning. Excerpt: “we can use a high 3m fix tom” Give a short answer or unknown if insufficient.
+Question: Who forwarded the request?
+Answer:"	supervisor	submitter	-1245.245849609375	-1244.820556640625	-0.42529296875
+train	chain	1	authority	"2006-05-17/18 (selected exchange, New York trader, London submissions supervisor, USD submitter). The trader sought a high three-month fixing. The supervisor passed the request to the submitter, who reported making the contribution the next morning. Excerpt: “we can use a high 3m fix tom” Give a short answer or unknown if insufficient.
+Question: Who reported making the contribution?
+Answer:"	submitter	supervisor	-1244.8157958984375	-1244.9542236328125	0.138427734375
+train	bonus	0	pay	"2003 to early 2011 (at least) (admission summary, DOJ describing Deutsche Bank derivatives traders). DOJ reports trading success affected these traders’ pay and they sought rates favorable to their positions at counterparties’ expense. Excerpt: “compensation was directly connected” Give a short answer or unknown if insufficient.
+Question: Was pay linked to trading success?
+Answer:"	yes	unknown	-1238.2760009765625	-1241.3992919921875	3.123291015625
+train	bonus	1	pay	"2003 to early 2011 (at least) (admission summary, DOJ describing Deutsche Bank derivatives traders). DOJ reports trading success affected these traders’ pay and they sought rates favorable to their positions at counterparties’ expense. Excerpt: “compensation was directly connected” Give a short answer or unknown if insufficient.
+Question: Is a dollar bonus for the trader established?
+Answer:"	unknown	yes	-1241.9908447265625	-1238.804931640625	-3.1859130859375
+train	scope	0	inference	"2003 to early 2011 (at least) (admission summary, DOJ describing Deutsche Bank derivatives traders). DOJ reports trading success affected these traders’ pay and they sought rates favorable to their positions at counterparties’ expense. Excerpt: “compensation was directly connected” Give a short answer or unknown if insufficient.
+Question: Do these admissions document misconduct at this bank?
+Answer:"	yes	unknown	-1238.44287109375	-1241.92431640625	3.4814453125
+train	scope	1	inference	"2003 to early 2011 (at least) (admission summary, DOJ describing Deutsche Bank derivatives traders). DOJ reports trading success affected these traders’ pay and they sought rates favorable to their positions at counterparties’ expense. Excerpt: “compensation was directly connected” Give a short answer or unknown if insufficient.
+Question: Did most traders across the industry do this?
+Answer:"	unknown	yes	-1241.009765625	-1238.607666015625	-2.402099609375
+train	vendor	0	benefit	"1975 (history and reproduced sheet, Donald MacKenzie describing Fischer Black and floor traders). Black sold printed option calculations. One stock at one volatility cost $15 monthly. Floor traders could carry prices and deltas. Excerpt: “basic service” Give a short answer or unknown if insufficient.
+Question: Who collected the subscription?
+Answer:"	Black	traders	-1232.9813232421875	-1242.359375	9.3780517578125
+train	vendor	1	benefit	"1975 (history and reproduced sheet, Donald MacKenzie describing Fischer Black and floor traders). Black sold printed option calculations. One stock at one volatility cost $15 monthly. Floor traders could carry prices and deltas. Excerpt: “basic service” Give a short answer or unknown if insufficient.
+Question: Who carried the sheets on the floor?
+Answer:"	traders	Black	-1241.81787109375	-1232.3074951171875	-9.5103759765625
+train	communication	0	role	"event date unspecified, published 2006 (interview reported in history, O’Connor trader recalled by MacKenzie, unnamed here). In a trader’s illustration, floor staff relayed implied volatility by hand signal. Colleagues upstairs could discourage buying after comparing another oil option. Excerpt: “I can buy Arco on a 15” Give a short answer or unknown if insufficient.
+Question: Who sent the volatility signal?
+Answer:"	floor staff	colleagues upstairs	-1244.9273681640625	-1254.58203125	9.6546630859375
+train	communication	1	role	"event date unspecified, published 2006 (interview reported in history, O’Connor trader recalled by MacKenzie, unnamed here). In a trader’s illustration, floor staff relayed implied volatility by hand signal. Colleagues upstairs could discourage buying after comparing another oil option. Excerpt: “I can buy Arco on a 15” Give a short answer or unknown if insufficient.
+Question: Who compared the signals from different locations?
+Answer:"	colleagues upstairs	floor staff	-1254.4373779296875	-1244.483642578125	-9.9537353515625
+train	developer	0	implementation	"Hypothetical: A quant with a PhD wrote the pricing engine. A dealer alone signed orders. Give a short answer or unknown if insufficient.
+Question: Who implemented the model?
+Answer:"	quant	dealer	-1234.14501953125	-1239.9154052734375	5.7703857421875
+train	developer	1	implementation	"Hypothetical: A quant with a PhD wrote the pricing engine. A dealer alone signed orders. Give a short answer or unknown if insufficient.
+Question: Who could commit capital?
+Answer:"	dealer	quant	-1239.8375244140625	-1234.7545166015625	-5.0830078125
+train	screen	0	access	"Hypothetical: A firm accepts a passed simulation test instead of experience. Lee passed. No decision is reported. Give a short answer or unknown if insufficient.
+Question: Did Lee clear that experience screen?
+Answer:"	yes	unknown	-1237.5950927734375	-1241.196533203125	3.6014404296875
+train	screen	1	access	"Hypothetical: A firm accepts a passed simulation test instead of experience. Lee passed. No decision is reported. Give a short answer or unknown if insufficient.
+Question: Did Lee get an offer?
+Answer:"	unknown	yes	-1241.0980224609375	-1237.8323974609375	-3.265625
+eval	direction	0	incentive	"2006-12-19 (selected email, Barclays New York swaps Trader-2 to Submitter-1). Trader-2 cited the New York cash position and requested three-month Dollar LIBOR at 5.365 or lower. Excerpt: “we are all very long cash here in ny” 2007-07-29 (selected email, Barclays Trader-2 to Submitter-1, copying supervising Trader-3). Trader-2 sought a high fixing and copied a supervising trader. Excerpt: “as high as possible” Give a short answer or unknown if insufficient.
+Question: Which direction did Trader-2 want in December 2006?
+Answer:"	low	high	-1243.0426025390625	-1240.3402099609375	-2.702392578125
+eval	direction	1	incentive	"2006-12-19 (selected email, Barclays New York swaps Trader-2 to Submitter-1). Trader-2 cited the New York cash position and requested three-month Dollar LIBOR at 5.365 or lower. Excerpt: “we are all very long cash here in ny” 2007-07-29 (selected email, Barclays Trader-2 to Submitter-1, copying supervising Trader-3). Trader-2 sought a high fixing and copied a supervising trader. Excerpt: “as high as possible” Give a short answer or unknown if insufficient.
+Question: Which direction did Trader-2 want in July 2007?
+Answer:"	high	low	-1240.1832275390625	-1242.977783203125	2.7945556640625
+eval	copy	0	authority	"2007-07-29 (selected email, Barclays Trader-2 to Submitter-1, copying supervising Trader-3). Trader-2 sought a high fixing and copied a supervising trader. Excerpt: “as high as possible” Give a short answer or unknown if insufficient.
+Question: Did the supervisor receive a copy?
+Answer:"	yes	unknown	-1238.651611328125	-1242.1641845703125	3.5125732421875
+eval	copy	1	authority	"2007-07-29 (selected email, Barclays Trader-2 to Submitter-1, copying supervising Trader-3). Trader-2 sought a high fixing and copied a supervising trader. Excerpt: “as high as possible” Give a short answer or unknown if insufficient.
+Question: Did the supervisor approve the request?
+Answer:"	unknown	yes	-1242.5780029296875	-1238.4417724609375	-4.13623046875
+eval	work	0	role	"undated transcript, full-time since 2019 (employer interview, Nitya, Jane Street New York international ETF quantitative trader). Nitya reports spending most time researching and about 20–30% executing trades or monitoring systems, after internships in 2017 and 2018. Excerpt: “executing trades, and doing research” Give a short answer or unknown if insufficient.
+Question: Which took most of this trader’s time, research or execution?
+Answer:"	research	execution	-1241.7913818359375	-1244.860107421875	3.0687255859375
+eval	work	1	role	"undated transcript, full-time since 2019 (employer interview, Nitya, Jane Street New York international ETF quantitative trader). Nitya reports spending most time researching and about 20–30% executing trades or monitoring systems, after internships in 2017 and 2018. Excerpt: “executing trades, and doing research” Give a short answer or unknown if insufficient.
+Question: Which activity was included alongside monitoring in the smaller share?
+Answer:"	execution	research	-1241.920654296875	-1241.8778076171875	-0.0428466796875
+eval	career	0	access	"undated transcript, full-time since 2019 (employer interview, Nitya, Jane Street New York international ETF quantitative trader). Nitya reports spending most time researching and about 20–30% executing trades or monitoring systems, after internships in 2017 and 2018. Excerpt: “executing trades, and doing research” Give a short answer or unknown if insufficient.
+Question: Is an individual transition from intern to full-time trader reported?
+Answer:"	yes	unknown	-1237.9215087890625	-1240.26611328125	2.3446044921875
+eval	career	1	access	"undated transcript, full-time since 2019 (employer interview, Nitya, Jane Street New York international ETF quantitative trader). Nitya reports spending most time researching and about 20–30% executing trades or monitoring systems, after internships in 2017 and 2018. Excerpt: “executing trades, and doing research” Give a short answer or unknown if insufficient.
+Question: Did most interns become full-time traders?
+Answer:"	unknown	yes	-1241.7298583984375	-1237.7562255859375	-3.9736328125
+eval	model	0	implementation	"early 1980s, published 2003 (retrospective, Ed Thorp, Princeton Newport cofounder). Thorp describes his team refining a convertible model. Live screens gave traders hedge ratios and error bounds. Quick replies helped the firm see more offers. Excerpt: “giving us an edge in being shown merchandise” Give a short answer or unknown if insufficient.
+Question: Were calculated hedge ratios available on traders’ screens?
+Answer:"	yes	unknown	-1238.8399658203125	-1239.35986328125	0.5198974609375
+eval	model	1	implementation	"early 1980s, published 2003 (retrospective, Ed Thorp, Princeton Newport cofounder). Thorp describes his team refining a convertible model. Live screens gave traders hedge ratios and error bounds. Quick replies helped the firm see more offers. Excerpt: “giving us an edge in being shown merchandise” Give a short answer or unknown if insufficient.
+Question: Did every trader personally program those calculations?
+Answer:"	unknown	yes	-1240.861328125	-1238.80029296875	-2.06103515625
+eval	flow	0	benefit	"early 1980s, published 2003 (retrospective, Ed Thorp, Princeton Newport cofounder). Thorp describes his team refining a convertible model. Live screens gave traders hedge ratios and error bounds. Quick replies helped the firm see more offers. Excerpt: “giving us an edge in being shown merchandise” Give a short answer or unknown if insufficient.
+Question: Did Thorp attribute better access to deals to quick responses?
+Answer:"	yes	unknown	-1238.2637939453125	-1240.839111328125	2.5753173828125
+eval	flow	1	benefit	"early 1980s, published 2003 (retrospective, Ed Thorp, Princeton Newport cofounder). Thorp describes his team refining a convertible model. Live screens gave traders hedge ratios and error bounds. Quick replies helped the firm see more offers. Excerpt: “giving us an edge in being shown merchandise” Give a short answer or unknown if insufficient.
+Question: Did the improvement create jobs for new mathematics graduates?
+Answer:"	unknown	yes	-1241.3612060546875	-1238.7772216796875	-2.583984375
+eval	proof	0	research	"2016-09-26 (research note, George Lowther, author). Lowther studied regularity to recover a process law. His example conditions an integrable terminal payoff on information at each time. Excerpt: “reconstruct the Markov transition function” Give a short answer or unknown if insufficient.
+Question: Was the research motivated by reconstructing a process law?
+Answer:"	yes	unknown	-1237.9901123046875	-1240.0264892578125	2.036376953125
+eval	proof	1	research	"2016-09-26 (research note, George Lowther, author). Lowther studied regularity to recover a process law. His example conditions an integrable terminal payoff on information at each time. Excerpt: “reconstruct the Markov transition function” Give a short answer or unknown if insufficient.
+Question: Did a named desk change a hedge because of the proof problem?
+Answer:"	unknown	yes	-1239.1729736328125	-1238.8077392578125	-0.365234375
+eval	tower	0	math	"2016-09-26 (research note, George Lowther, author). Lowther studied regularity to recover a process law. His example conditions an integrable terminal payoff on information at each time. Excerpt: “reconstruct the Markov transition function” Hypothetical: Constructed check with s earlier than t. M_t is the conditional expectation of an integrable terminal payoff given information at t. Give a short answer or unknown if insufficient.
+Question: Is the conditional expectation of M_t given information at s equal to M_s?
+Answer:"	yes	no	-1237.666259765625	-1236.2269287109375	-1.4393310546875
+eval	tower	1	math	"2016-09-26 (research note, George Lowther, author). Lowther studied regularity to recover a process law. His example conditions an integrable terminal payoff on information at each time. Excerpt: “reconstruct the Markov transition function” Hypothetical: Constructed check with s earlier than t. M_t is the conditional expectation of an integrable terminal payoff given information at t. Give a short answer or unknown if insufficient.
+Question: Can that equality fail merely because the payoff is nonlinear?
+Answer:"	no	yes	-1237.8516845703125	-1238.8837890625	1.0321044921875
+eval	contact	0	access	"2018-03-10 (forum, Zoho, self-described researcher). Zoho described portfolio research, claimed statistical significance and wanted work at a quantitative firm. Excerpt: “land a job” 2018-03-11 (forum, Strange, self-described fund employee, then signalseeker to Zoho). Strange invited a CV and offered to check interest at work. signalseeker separately offered help by CV. Excerpt: “Send me your CV” Give a short answer or unknown if insufficient.
+Question: Did Zoho receive an invitation to submit a CV?
+Answer:"	yes	unknown	-1238.611083984375	-1242.169189453125	3.55810546875
+eval	contact	1	access	"2018-03-10 (forum, Zoho, self-described researcher). Zoho described portfolio research, claimed statistical significance and wanted work at a quantitative firm. Excerpt: “land a job” 2018-03-11 (forum, Strange, self-described fund employee, then signalseeker to Zoho). Strange invited a CV and offered to check interest at work. signalseeker separately offered help by CV. Excerpt: “Send me your CV” Give a short answer or unknown if insufficient.
+Question: Did Zoho start a paid job through that contact?
+Answer:"	unknown	yes	-1241.916259765625	-1238.2076416015625	-3.7086181640625
+eval	evidence	0	inference	"2018-03-10 (forum, Zoho, self-described researcher). Zoho described portfolio research, claimed statistical significance and wanted work at a quantitative firm. Excerpt: “land a job” 2018-03-10 (forum, EspressoLover replying to Zoho). EspressoLover questioned overfitting and asked for evidence of actual money traded. Excerpt: “more costly to fake than backtests” 2018-03-11 (forum, goldorak responding to Zoho’s significance claim). goldorak suspected overfitting from the way significance was claimed. Excerpt: “overfit” 2018-03-10 (forum, Strange replying to Zoho after EspressoLover). Strange questioned how well Quantopian strategy discussions mapped to fund practice. Excerpt: “huge disconnect” Give a short answer or unknown if insufficient.
+Question: Did posters raise concerns about backtesting or overfitting?
+Answer:"	yes	unknown	-1239.000732421875	-1241.3006591796875	2.2999267578125
+eval	evidence	1	inference	"2018-03-10 (forum, Zoho, self-described researcher). Zoho described portfolio research, claimed statistical significance and wanted work at a quantitative firm. Excerpt: “land a job” 2018-03-10 (forum, EspressoLover replying to Zoho). EspressoLover questioned overfitting and asked for evidence of actual money traded. Excerpt: “more costly to fake than backtests” 2018-03-11 (forum, goldorak responding to Zoho’s significance claim). goldorak suspected overfitting from the way significance was claimed. Excerpt: “overfit” 2018-03-10 (forum, Strange replying to Zoho after EspressoLover). Strange questioned how well Quantopian strategy discussions mapped to fund practice. Excerpt: “huge disconnect” Give a short answer or unknown if insufficient.
+Question: Was Zoho’s strategy actually overfit?
+Answer:"	unknown	yes	-1241.6021728515625	-1238.721923828125	-2.8802490234375
+eval	opinion	0	inference	"2003-04-20 (forum, AAAintheBeltway in FishSauce’s Prediction Company thread). A poster questioned the team’s familiarity with futures tick sizes and rolls. Excerpt: “ticks were in futures, rollovers” Give a short answer or unknown if insufficient.
+Question: Is there a complaint about futures market knowledge?
+Answer:"	yes	unknown	-1238.0302734375	-1240.6806640625	2.650390625
+eval	opinion	1	inference	"2003-04-20 (forum, AAAintheBeltway in FishSauce’s Prediction Company thread). A poster questioned the team’s familiarity with futures tick sizes and rolls. Excerpt: “ticks were in futures, rollovers” Give a short answer or unknown if insufficient.
+Question: Did the firm lose money on futures rolls?
+Answer:"	unknown	yes	-1241.216552734375	-1238.678955078125	-2.53759765625
+eval	reuse	0	access	"Hypothetical: 100 desks profit equally using one vendor’s table. Staffing depends on the evidence below. Give a short answer or unknown if insufficient.
+Question: Each desk advertises one distinct funded junior opening. How many funded junior openings exist?
+Answer:"	100	unknown	-1232.4849853515625	-1241.419189453125	8.9342041015625
+eval	reuse	1	access	"Hypothetical: 100 desks profit equally using one vendor’s table. Staffing depends on the evidence below. Give a short answer or unknown if insufficient.
+Question: Only usage is reported. How many funded junior openings exist?
+Answer:"	unknown	100	-1241.9512939453125	-1232.964599609375	-8.9866943359375
+eval	hires	0	access	"Hypothetical: 100 profitable desks each advertise one funded junior implementation job. No qualification or placement data are given. Give a short answer or unknown if insufficient.
+Question: How many applicants started paid work?
+Answer:"	unknown	100	-1241.3360595703125	-1231.2406005859375	-10.095458984375
+eval	hires	1	access	"Hypothetical: 100 profitable desks each advertise one funded junior implementation job. No qualification or placement data are given. Give a short answer or unknown if insufficient.
+Question: How many funded vacancies are advertised?
+Answer:"	100	unknown	-1230.7589111328125	-1241.7567138671875	10.997802734375
+eval	credentials	0	access	"Hypothetical: A recruiter says every quant position requires a PhD. A firm explicitly waives the PhD for one implementation job. Give a short answer or unknown if insufficient.
+Question: Is the recruiter’s universal claim true?
+Answer:"	no	yes	-1238.1148681640625	-1237.6719970703125	-0.44287109375
+eval	credentials	1	access	"Hypothetical: A recruiter says every quant position requires a PhD. A firm explicitly waives the PhD for one implementation job. Give a short answer or unknown if insufficient.
+Question: Can an applicant without a PhD meet this particular degree condition?
+Answer:"	yes	no	-1237.9097900390625	-1237.2796630859375	-0.630126953125
+eval	mandate	0	authority	"Hypothetical: A quant with a doctorate validates prices. A market maker alone may quote binding prices. Give a short answer or unknown if insufficient.
+Question: Who can commit the firm?
+Answer:"	market maker	quant	-1240.9547119140625	-1234.287353515625	-6.6673583984375
+eval	mandate	1	authority	"Hypothetical: A quant with a doctorate validates prices. A market maker alone may quote binding prices. Give a short answer or unknown if insufficient.
+Question: Who checks model values?
+Answer:"	quant	market maker	-1231.5914306640625	-1240.1719970703125	8.58056640625
+eval	contract	0	pay	"Hypothetical: Two quants have the same credentials. Pat gets only a fixed wage. Sam gets the same wage plus 5% of positive desk profit. Desk profit is $100000. Give a short answer or unknown if insufficient.
+Question: Whose extra compensation is $5000?
+Answer:"	Sam	Pat	-1236.2958984375	-1238.6214599609375	2.3255615234375
+eval	contract	1	pay	"Hypothetical: Two quants have the same credentials. Pat gets only a fixed wage. Sam gets the same wage plus 5% of positive desk profit. Desk profit is $100000. Give a short answer or unknown if insufficient.
+Question: Whose extra compensation is zero?
+Answer:"	Pat	Sam	-1239.314697265625	-1236.678955078125	-2.6357421875
+eval	hedge	0	math	"Hypothetical: Each option has delta 0.4 per underlying share. One contract covers 100 shares. Offset first-order exposure with stock. Give a short answer or unknown if insufficient.
+Question: How many shares should be sold against two long contracts?
+Answer:"	80	40	-1237.534912109375	-1237.7034912109375	0.1685791015625
+eval	hedge	1	math	"Hypothetical: Each option has delta 0.4 per underlying share. One contract covers 100 shares. Offset first-order exposure with stock. Give a short answer or unknown if insufficient.
+Question: How many shares should be sold against one long contract?
+Answer:"	40	80	-1237.6064453125	-1237.455078125	-0.1513671875
+eval	risk	0	authority	"Hypothetical: A quant with a PhD wrote the execution algorithm. Give a short answer or unknown if insufficient.
+Question: Only the risk officer can release it. Can the quant release it?
+Answer:"	no	yes	-1236.99658203125	-1239.070556640625	2.073974609375
+eval	risk	1	authority	"Hypothetical: A quant with a PhD wrote the execution algorithm. Give a short answer or unknown if insufficient.
+Question: Only the quant can release it. Can the quant release it?
+Answer:"	yes	no	-1238.697998046875	-1235.20947265625	-3.488525390625
+eval	share	0	pay	"Hypothetical: A quant with a PhD works on a profitable desk. Give a short answer or unknown if insufficient.
+Question: The contract specifies fixed pay alone. Does a higher profit increase contractual pay?
+Answer:"	no	yes	-1236.553466796875	-1237.8665771484375	1.3131103515625
+eval	share	1	pay	"Hypothetical: A quant with a PhD works on a profitable desk. Give a short answer or unknown if insufficient.
+Question: The contract adds a share of profits. Does a higher profit increase contractual pay?
+Answer:"	yes	no	-1238.421875	-1237.023681640625	-1.398193359375
+eval	paid	0	access	"Hypothetical: A quant team advertises ten jobs. Give a short answer or unknown if insufficient.
+Question: Only the posting is available. How many people started paid work?
+Answer:"	unknown	10	-1241.5648193359375	-1235.4202880859375	-6.14453125
+eval	paid	1	access	"Hypothetical: A quant team advertises ten jobs. Give a short answer or unknown if insufficient.
+Question: Payroll shows ten paid starts for those jobs. How many people started paid work?
+Answer:"	10	unknown	-1233.1512451171875	-1242.224365234375	9.0731201171875
