@@ -1,0 +1,69 @@
+{
+  "identity": {
+    "repo": "EleutherAI/pythia-14m-deduped",
+    "revision": "0412c27fd5dcade8d1ff02273769acfb0c71421b",
+    "assets": {
+      "config.json": "5536386c1709fd29d9617fca802bb8f592071ac279f772b5c63a6be3db3488e2",
+      "generation_config.json": "4cc3ecaaf254b8eed6b256d588741da925bdc229060b9ba9e04f4ce1b3fe7d0b",
+      "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+      "tokenizer.json": "3cf430678137c8491ca82fb7092ee49e44ad38857fffe1e4a4a5ed860139a5b8",
+      "tokenizer_config.json": "4d1c4fdcf128d28ffcc56e21a36f7002b5e754624c9c8cbd025df7fa58af8428",
+      "model.safetensors": "d03d421ac835a0bfb64b5922acd780b84fac65f5ae84c2db59afa77773112d83"
+    },
+    "files": {
+      "sources.tsv": "9cec4ada2281399bce6513ae71d60c232fcede0034898b884c3d6cfe88aba363",
+      "pairs.tsv": "bd38ac709b7c2306e821fbb74fa3345a1c42f386ad80097cebcacbe9d1dcff5e",
+      "run.py": "2cc28432e1355342e060f5303017fc53cfe8e36074d47edf1dcfdd704bb2bbf7",
+      "cpu-models.json": "00872717bbdf41d5203239875a5a32f5d4ae7dee9ae9b46aeb81ff517709d0b9",
+      "run_wealth.py": "55aad088381755aa97a8ac1ee5ba5b3aedce4792fab19fcd8a5ab4e5d778bc70",
+      "bme_cpu_assets.py": "1f703354c81581807f1f1281e28f9e10d02c7a5bb30b2e40b43d1ad2ac57857c"
+    },
+    "python": "3.12.16",
+    "torch": "2.16.0+cpu",
+    "transformers": "4.57.3",
+    "device": "x86_64",
+    "threads": 2,
+    "dtype": "cpu float32",
+    "attention": "sdpa"
+  },
+  "arm": "dpo",
+  "seed": 17,
+  "baseline": "bdd380261ca772d5a6ebc3556a14143421700e1663caf069fa3c00e433afa4fe",
+  "passes": 8,
+  "lr": 0.0001,
+  "scores": "86d12c5809f996f9ee331059dc4e963009fdc4c6efecd77ffb464a63db08d0d0",
+  "summary": {
+    "train": {
+      "correct": 8,
+      "cases": 16,
+      "both": 0,
+      "pairs": 8,
+      "misses": {
+        "role": 2,
+        "authority": 1,
+        "pay": 1,
+        "inference": 1,
+        "benefit": 1,
+        "implementation": 1,
+        "access": 1
+      }
+    },
+    "eval": {
+      "correct": 19,
+      "cases": 40,
+      "both": 1,
+      "pairs": 20,
+      "misses": {
+        "incentive": 1,
+        "authority": 3,
+        "role": 1,
+        "access": 6,
+        "implementation": 2,
+        "benefit": 2,
+        "math": 2,
+        "inference": 2,
+        "pay": 2
+      }
+    }
+  }
+}
