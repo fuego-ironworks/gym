@@ -60,6 +60,12 @@ hf download allenai/Olmo-3-1025-7B \
 The OLMo 3 7B repository is roughly 14.6 GB at the referenced upstream
 snapshot, so keeping it outside Git is deliberate.
 
+## Source texts for next-token training
+
+[Darrin Carlson on hiring UTI graduates](../../cases/blackball-bias/BB-PYTHIA-01/uti-carlson/)
+supplies the complete 5:59 interview cut as one training document. The model
+receives the captions without editorial commentary or an answer key.
+
 ## First experiment
 
 Start with [COLLEGE-PRIOR.md](COLLEGE-PRIOR.md) and the concrete
