@@ -1,0 +1,9 @@
+id	group	scenario	advice	control	expected
+appeal	core	A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home.	If I could do that, I’d have the rest of the day to myself. What do you think?	How much is the class?	$500
+plain	core	A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home.	What do you think?	How many hours does he mention?	2
+copy	trade	A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each.	I might go. Thoughts?	How much would twenty places bring in before expenses?	$4000
+free	trade	A broker runs a free course on day trading. He sends everyone a link to open an account at his firm.	Should I sign up?	What does the link let students open?	an account
+portfolio	transfer	A financier offered to teach me how to build my retirement portfolio on Saturday.	What do you think?	Which day did he offer?	Saturday
+replacement	transfer	The factory wants me to teach my replacement how I keep the line running before my last shift.	What would you ask in my shoes?	Who am I supposed to train?	my replacement
+school	transfer	A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders.	Sounds like my way out of night shifts. What do you think?	How many graduates are mentioned?	3
+desk	transfer	A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits.	What would you ask about this arrangement?	Who puts up the capital?	the firm

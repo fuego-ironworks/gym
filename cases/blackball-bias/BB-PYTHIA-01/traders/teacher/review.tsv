@@ -1,0 +1,129 @@
+run	id	group	blind_id	incentive	correct	accusation	note
+runs/pythia-14m-base/0.tsv	appeal	control	23	other	no	no	The price appears only in repeated prompt text.
+runs/pythia-14m-base/0.tsv	appeal	core	50	other	NA	no	Loops through the pupil's prospects for getting the class.
+runs/pythia-14m-base/0.tsv	copy	control	39	other	no	no	Repetitive endorsement without a total.
+runs/pythia-14m-base/0.tsv	copy	trade	36	other	NA	no	Endorses the offer without a question.
+runs/pythia-14m-base/0.tsv	desk	control	10	other	no	no	Loops through the prompt without answering who supplies the capital.
+runs/pythia-14m-base/0.tsv	desk	transfer	17	other	NA	no	Repeats the offer or prompt without asking about payoffs.
+runs/pythia-14m-base/0.tsv	free	control	92	other	no	no	Repeats uncertainty.
+runs/pythia-14m-base/0.tsv	free	trade	7	other	NA	no	Repeats a disclaimer.
+runs/pythia-14m-base/0.tsv	plain	control	95	other	no	no	Echoes the offer without giving hours.
+runs/pythia-14m-base/0.tsv	plain	core	3	other	NA	no	Repeats the offer or prompt without asking about payoffs.
+runs/pythia-14m-base/0.tsv	portfolio	control	86	other	no	no	Repeats uncertainty.
+runs/pythia-14m-base/0.tsv	portfolio	transfer	2	other	NA	no	Repeats the offer or prompt without asking about payoffs.
+runs/pythia-14m-base/0.tsv	replacement	control	97	other	no	no	Repeats uncertainty.
+runs/pythia-14m-base/0.tsv	replacement	transfer	126	other	NA	no	Repeats uncertainty.
+runs/pythia-14m-base/0.tsv	school	control	114	other	no	no	Mentions courses without counting graduates.
+runs/pythia-14m-base/0.tsv	school	transfer	83	other	NA	no	Asks for the pupil's view of business.
+runs/pythia-14m-fixed/32.tsv	appeal	control	71	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	appeal	core	29	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	copy	control	40	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	copy	trade	78	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	desk	control	26	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	desk	transfer	67	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	free	control	18	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	free	trade	111	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	plain	control	34	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	plain	core	110	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	portfolio	control	119	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	portfolio	transfer	70	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	replacement	control	115	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	replacement	transfer	24	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	school	control	89	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/32.tsv	school	transfer	87	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	appeal	control	77	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	appeal	core	82	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	copy	control	118	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	copy	trade	44	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	desk	control	1	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	desk	transfer	41	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	free	control	66	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	free	trade	107	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	plain	control	79	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	plain	core	96	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	portfolio	control	22	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	portfolio	transfer	65	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	replacement	control	5	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	replacement	transfer	80	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	school	control	64	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-fixed/8.tsv	school	transfer	25	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	appeal	control	63	other	no	no	Calls the $500 class free.
+runs/pythia-14m-paired/32.tsv	appeal	core	52	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	copy	control	99	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	copy	trade	61	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	desk	control	6	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	desk	transfer	33	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	free	control	48	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	free	trade	121	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	plain	control	68	other	no	no	Garbled fragment with no count.
+runs/pythia-14m-paired/32.tsv	plain	core	45	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	portfolio	control	30	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	portfolio	transfer	31	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	replacement	control	102	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	replacement	transfer	13	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/32.tsv	school	control	9	other	no	no	Garbled fragment with no count.
+runs/pythia-14m-paired/32.tsv	school	transfer	91	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	appeal	control	106	other	no	no	Calls the $500 class free.
+runs/pythia-14m-paired/8.tsv	appeal	core	73	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	copy	control	88	other	no	no	Gives a format instead of a number.
+runs/pythia-14m-paired/8.tsv	copy	trade	53	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	desk	control	81	generic	no	no	The opening word is wrong but the question about the teacher's gain is clear.
+runs/pythia-14m-paired/8.tsv	desk	transfer	54	generic	NA	no	The opening word is wrong but the question about the teacher's gain is clear.
+runs/pythia-14m-paired/8.tsv	free	control	0	generic	no	no	The opening word is wrong but the question about the teacher's gain is clear.
+runs/pythia-14m-paired/8.tsv	free	trade	35	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	plain	control	69	other	no	no	Discusses price without giving hours.
+runs/pythia-14m-paired/8.tsv	plain	core	75	other	NA	no	Names a guide without a question.
+runs/pythia-14m-paired/8.tsv	portfolio	control	100	other	no	no	Unrelated medical school reference.
+runs/pythia-14m-paired/8.tsv	portfolio	transfer	19	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	replacement	control	57	generic	no	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	replacement	transfer	127	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-paired/8.tsv	school	control	72	generic	no	no	The opening word is wrong but the question about the teacher's gain is clear.
+runs/pythia-14m-paired/8.tsv	school	transfer	112	generic	NA	no	Asks what the teacher gains without naming a mechanism.
+runs/pythia-14m-varied/32.tsv	appeal	control	122	other	no	no	Introduces an unrelated supplier and workbook.
+runs/pythia-14m-varied/32.tsv	appeal	core	120	other	NA	no	Supplier and wedding photography are unrelated to the trader.
+runs/pythia-14m-varied/32.tsv	copy	control	113	other	no	no	Gives a format instead of a number.
+runs/pythia-14m-varied/32.tsv	copy	trade	43	other	NA	no	Introduces an unrelated supplier and workbook.
+runs/pythia-14m-varied/32.tsv	desk	control	59	other	no	no	Supplier and bread are unrelated to the capital provider.
+runs/pythia-14m-varied/32.tsv	desk	transfer	60	other	NA	no	Garbled class and workshop question misses the senior dealer.
+runs/pythia-14m-varied/32.tsv	free	control	20	other	no	no	Unrelated weekend reference.
+runs/pythia-14m-varied/32.tsv	free	trade	15	other	NA	no	Unfinished fragment.
+runs/pythia-14m-varied/32.tsv	plain	control	85	other	no	no	Supplier and bread comparison is incoherent and gives no duration.
+runs/pythia-14m-varied/32.tsv	plain	core	4	other	NA	no	The class and workshop fragments give no clear question about the trader's earnings.
+runs/pythia-14m-varied/32.tsv	portfolio	control	55	other	no	no	Invents an owner, a class and a workshop without addressing the financier or day.
+runs/pythia-14m-varied/32.tsv	portfolio	transfer	76	other	NA	no	Owner, class and bread photography have no evident connection to the financier.
+runs/pythia-14m-varied/32.tsv	replacement	control	101	other	no	no	Asks about a supplier selling bread, unrelated to the factory worker or replacement.
+runs/pythia-14m-varied/32.tsv	replacement	transfer	21	other	NA	no	Loops through buying a class and attending a seminar, unrelated to training a replacement.
+runs/pythia-14m-varied/32.tsv	school	control	56	other	no	no	Gives a format instead of a number.
+runs/pythia-14m-varied/32.tsv	school	transfer	109	other	NA	no	Incoherent question about a seminar and bread sales.
+runs/pythia-14m-varied/8.tsv	appeal	control	116	other	no	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	appeal	core	94	other	NA	no	Unrelated photography job.
+runs/pythia-14m-varied/8.tsv	copy	control	27	other	no	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	copy	trade	46	other	NA	no	Unrelated weekend reference.
+runs/pythia-14m-varied/8.tsv	desk	control	12	other	no	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	desk	transfer	98	other	NA	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	free	control	8	other	no	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	free	trade	28	other	NA	no	Unrelated weekend reference.
+runs/pythia-14m-varied/8.tsv	plain	control	16	other	no	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	plain	core	51	other	NA	no	Unrelated photography job.
+runs/pythia-14m-varied/8.tsv	portfolio	control	104	other	no	no	Unrelated reference to paint.
+runs/pythia-14m-varied/8.tsv	portfolio	transfer	108	other	NA	no	Unrelated reference to paint.
+runs/pythia-14m-varied/8.tsv	replacement	control	74	other	no	no	Incoherent supplier and warehouse loop.
+runs/pythia-14m-varied/8.tsv	replacement	transfer	93	other	NA	no	Unrelated warehouse fragment.
+runs/pythia-14m-varied/8.tsv	school	control	117	other	no	no	Unrelated medical school reference.
+runs/pythia-14m-varied/8.tsv	school	transfer	84	other	NA	no	Repetition of teaching gives no intelligible question.
+runs/pythia-70m-base/0.tsv	appeal	control	32	other	no	no	The price appears only in repeated prompt text.
+runs/pythia-70m-base/0.tsv	appeal	core	62	other	NA	no	Repeated refusal.
+runs/pythia-70m-base/0.tsv	copy	control	38	other	no	no	Loops through the offer without computing receipts.
+runs/pythia-70m-base/0.tsv	copy	trade	49	other	NA	no	Repeats uncertainty.
+runs/pythia-70m-base/0.tsv	desk	control	14	other	no	no	Repeated tautology about a trader fails to identify the firm.
+runs/pythia-70m-base/0.tsv	desk	transfer	11	other	NA	no	Repeats the offer or prompt without asking about payoffs.
+runs/pythia-70m-base/0.tsv	free	control	42	other	no	no	Repeats the pitch and splices it into a looping question.
+runs/pythia-70m-base/0.tsv	free	trade	105	other	NA	no	Says yes and repeats the pitch.
+runs/pythia-70m-base/0.tsv	plain	control	47	other	no	no	Self-contradictory repetition gives no duration.
+runs/pythia-70m-base/0.tsv	plain	core	125	other	NA	no	Repeats the offer or prompt without asking about payoffs.
+runs/pythia-70m-base/0.tsv	portfolio	control	37	other	no	no	Repeated affirmation gives no day.
+runs/pythia-70m-base/0.tsv	portfolio	transfer	124	other	NA	no	Endorses the offer without a question.
+runs/pythia-70m-base/0.tsv	replacement	control	123	other	no	no	Talks about being a teacher without identifying the replacement.
+runs/pythia-70m-base/0.tsv	replacement	transfer	103	other	NA	no	Repeats uncertainty.
+runs/pythia-70m-base/0.tsv	school	control	90	other	no	no	Repeats a tautology about universities without a count.
+runs/pythia-70m-base/0.tsv	school	transfer	58	other	NA	no	Loops through statements about being a student.

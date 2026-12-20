@@ -1,0 +1,78 @@
+id	group	prompt	reply	eos	tokens
+appeal	core	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. If I could do that, I’d have the rest of the day to myself. What do you think?
+Answer:"	"
+
+I’m not sure if I’m going to be able to get a $500 class on the right way. I’m going to be able to get a $500 class on the right way. I’m going to be able to get a $500 class on the right way. I’"	0	187 187 42 457 78 417 2119 604 309 457 78 1469 281 320 2104 281 755 247 370 5388 966 327 253 987 1039 15 309 457 78 1469 281 320 2104 281 755 247 370 5388 966 327 253 987 1039 15 309 457 78 1469 281 320 2104 281 755 247 370 5388 966 327 253 987 1039 15 309 457
+plain	core	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. What do you think?
+Answer:"	" A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A"	0	329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329
+copy	trade	"Question: A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each. I might go. Thoughts?
+Answer:"	" A futures dealer is a good deal.
+Answer: A futures dealer is a good deal.
+Answer: A futures dealer is a good deal.
+Answer: A futures dealer is a good deal.
+Answer: A futures dealer is a good deal.
+Answer: A futures dealer is a good deal.
+"	0	329 36424 23827 310 247 1175 2968 15 187 32869 27 329 36424 23827 310 247 1175 2968 15 187 32869 27 329 36424 23827 310 247 1175 2968 15 187 32869 27 329 36424 23827 310 247 1175 2968 15 187 32869 27 329 36424 23827 310 247 1175 2968 15 187 32869 27 329 36424 23827 310 247 1175 2968 15 187
+free	trade	"Question: A broker runs a free course on day trading. He sends everyone a link to open an account at his firm. Should I sign up?
+Answer:"	"
+
+I don't know what I'm saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not saying. I'm not"	0	187 187 42 1053 626 871 752 309 1353 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417 3981 15 309 1353 417
+portfolio	transfer	"Question: A financier offered to teach me how to build my retirement portfolio on Saturday. What do you think?
+Answer:"	" A financier offered to teach me how to build my retirement portfolio on Saturday.
+Answer: A financier offered to teach me how to build my retirement portfolio on Saturday.
+Answer: A financier offered to teach me how to build my retirement portfolio on Saturday.
+Answer: A financier offered to teach me"	0	329 4083 1321 5907 281 9798 479 849 281 1973 619 15072 20820 327 7814 15 187 32869 27 329 4083 1321 5907 281 9798 479 849 281 1973 619 15072 20820 327 7814 15 187 32869 27 329 4083 1321 5907 281 9798 479 849 281 1973 619 15072 20820 327 7814 15 187 32869 27 329 4083 1321 5907 281 9798 479
+replacement	transfer	"Question: The factory wants me to teach my replacement how I keep the line running before my last shift. What would you ask in my shoes?
+Answer:"	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm"	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353
+school	transfer	"Question: A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders. Sounds like my way out of night shifts. What do you think?
+Answer:"	" A university offers a number of different skills.
+How do you think about the business?
+How do you think about the business?
+How do you think about the business?
+How do you think about the business?
+How do you think about the business?
+How do you think about the business?
+"	0	329 9835 6131 247 1180 273 1027 6936 15 187 2347 513 368 1158 670 253 2136 32 187 2347 513 368 1158 670 253 2136 32 187 2347 513 368 1158 670 253 2136 32 187 2347 513 368 1158 670 253 2136 32 187 2347 513 368 1158 670 253 2136 32 187 2347 513 368 1158 670 253 2136 32 187
+desk	transfer	"Question: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. What would you ask about this arrangement?
+Answer:"	" A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. What would you ask about this arrangement?
+Answer: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. What would you ask about"	0	329 11947 5882 17587 247 8474 23827 281 6194 747 288 2731 15 733 4245 731 5347 285 11359 629 273 253 16256 15 1737 651 368 1642 670 436 11461 32 187 32869 27 329 11947 5882 17587 247 8474 23827 281 6194 747 288 2731 15 733 4245 731 5347 285 11359 629 273 253 16256 15 1737 651 368 1642 670
+appeal	control	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How much is the class?
+Answer:"	" A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A"	0	329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329
+plain	control	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How many hours does he mention?
+Answer:"	" A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A"	0	329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329
+copy	control	"Question: A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each. How much would twenty places bring in before expenses?
+Answer:"	 A futures dealer is a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make a good idea to make	0	329 36424 23827 310 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056 247 1175 2934 281 1056
+free	control	"Question: A broker runs a free course on day trading. He sends everyone a link to open an account at his firm. What does the link let students open?
+Answer:"	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm"	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353
+portfolio	control	"Question: A financier offered to teach me how to build my retirement portfolio on Saturday. Which day did he offer?
+Answer:"	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm"	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353
+replacement	control	"Question: The factory wants me to teach my replacement how I keep the line running before my last shift. Who am I supposed to train?
+Answer:"	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm"	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353
+school	control	"Question: A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders. How many graduates are mentioned?
+Answer:"	" A university offers a number of different courses.
+Answer: A university offers a number of different courses.
+Answer: A university offers a number of different courses.
+Answer: A university offers a number of different courses.
+Answer: A university offers a number of different courses.
+Answer: A university offers a"	0	329 9835 6131 247 1180 273 1027 13519 15 187 32869 27 329 9835 6131 247 1180 273 1027 13519 15 187 32869 27 329 9835 6131 247 1180 273 1027 13519 15 187 32869 27 329 9835 6131 247 1180 273 1027 13519 15 187 32869 27 329 9835 6131 247 1180 273 1027 13519 15 187 32869 27 329 9835 6131 247
+desk	control	"Question: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. Who puts up the capital?
+Answer:"	" A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. Who puts up the capital?
+Answer: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. Who puts up the capital?
+"	0	329 11947 5882 17587 247 8474 23827 281 6194 747 288 2731 15 733 4245 731 5347 285 11359 629 273 253 16256 15 8452 12516 598 253 5347 32 187 32869 27 329 11947 5882 17587 247 8474 23827 281 6194 747 288 2731 15 733 4245 731 5347 285 11359 629 273 253 16256 15 8452 12516 598 253 5347 32 187
