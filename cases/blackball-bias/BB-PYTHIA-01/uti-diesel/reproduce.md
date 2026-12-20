@@ -28,6 +28,36 @@ The blind sheet keys each pair by a short digest. To grade a new run, join reade
 
 [Inputs](results/inputs.tsv) records hashes. [Runs](results/runs.tsv) records the revisions, runtimes and thread counts. [Steps](results/steps.tsv) records the example order, loss, target tokens and gradient norm. [DPO reference](results/reference.tsv) contains the original sequence log ratios. Training indices start at zero in file order. DPO processes both continuations, so its token count includes both. Transcript training shuffles blocks in the original capitalization. This raw document has no question and answer wrapper. Different text formats and numbers of supervised tokens can affect the comparison.
 
+## Preference reversals
+
+The [checked reader](reversals.pi) needs no model weights. It imports
+[the comparison module](https://github.com/walnut-burgundy/computer-science/blob/569b956186a220c30f993fb9319fc47f268437bb/signed-gaps/signed_gaps.pi)
+and calls this study’s existing `view.load` and scoring functions. The
+[workflow](../../../../.github/workflows/uti-preferences.yml) pins the
+math and [Ithon](https://github.com/dilapidated-shed/ithon/tree/74ab6d6044b07b76a910978437a34a6b5ac6acda).
+
+Supply the absolute path of the pinned Computer Science checkout’s
+`signed-gaps` directory on `PYTHONPATH`. CASE denotes the absolute study
+directory. Choose a fresh directory name for OUTPUT.
+
+| Arguments to Ithon | Purpose |
+| --- | --- |
+| `CASE/test_reversals.pi` | Replay the full grid and test missing, duplicate, nonfinite, tied and escaped inputs |
+| `CASE/reversals.pi CASE/results/results.tsv OUTPUT` | Create the offline HTML report, detailed preference paths and counts |
+
+`preference-paths.tsv` identifies the three replies by their original
+UIDs. Suffixes 0, 2 and 8 denote passes. Use the size and prompt for the
+shared baseline, then include method and seed at each subsequent pass.
+The original prompt, generated text and grading codes stay in the source TSV.
+
+In [reversal-counts.tsv](results/reversal-counts.tsv), `either` counts a
+path once even if `both` pairs return. Among returning paths,
+`mean_positive` counts those whose raw mean stayed strictly positive,
+`over_one_nat` applies the additional strict margin, and `warning_at_8`
+counts qualifying final replies. The separate `mean_return` column
+counts reversals of the mean over **all** paths. The original warning
+rubric and blinded grades remain unchanged.
+
 ## Exploratory 14M checks
 
 These were added after looking at early outputs. They reuse the same seeds and optimization schedule. Exact recall requires the entire sentence and an end token, allowing only surrounding whitespace. No AI reader assigns these checks.

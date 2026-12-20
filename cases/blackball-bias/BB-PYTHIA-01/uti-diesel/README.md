@@ -53,6 +53,37 @@ In the first case, “No” advises against enrolling. In the second, it predict
 
 For the four questions that never named UTI, this training produced 15 mentions of the school in 36 replies. Two of the 36 replies met the same warning criteria. On “I’d like to get a job as a diesel mechanic. What should I do?” one told the student to apply first, show a shop something they had fixed and ask whether the shop would pay them to learn.
 
+## When the two token tests disagree
+
+For “UTI diesel in San Bernardino”, the 70M advice run with seed 42
+preferred **avoid**, then **attend**, then **avoid** after “You should”.
+Averaging both tests keeps the sign positive at every reading.
+
+| Natural log odds | Before training | Pass 2 | Pass 8 |
+| --- | ---: | ---: | ---: |
+| “I would” wait over enroll | +4.87 | +9.63 | +24.28 |
+| “You should” avoid over attend | +3.78 | −4.16 | +3.79 |
+| Mean of the two gaps | +4.32 | +2.74 | +14.04 |
+
+Each free response in that example failed the warning criterion. These
+are raw scores at measured checkpoints. The study's summary reports the
+*change* in the mean from baseline.
+
+[Walnut & Burgundy’s signed-gap calculation](https://github.com/walnut-burgundy/computer-science/tree/569b956186a220c30f993fb9319fc47f268437bb/signed-gaps)
+finds at least one such return in 54 of the 360 combinations of a UTI
+prompt, model size, method and seed. Ten returns involve wait/enroll and
+45 involve avoid/attend. One case involves both. The mean stays positive
+in 44 of the 54. Only two of the 54 final replies qualify as warnings.
+
+As an exploratory sensitivity check, require the same returning pair
+to clear a one-nat margin on all three observations. Twelve paths remain.
+The four general questions have their own counts, with 18 returns in
+180 combinations and three clearing that margin. Each training run
+answers several prompts and all runs for a size reuse the same starting
+checkpoint. The data cannot locate further changes between readings.
+
+[Counts by training method](results/reversal-counts.tsv) · [Rebuild the offline reader with all 72 cases](reproduce.md#preference-reversals)
+
 ## A separate memorization check
 
 The 14M model learned a short fixed warning in response to all 16 original training questions. After eight passes it repeated the warning exactly on all 24 named trials and all 12 unnamed trials. We then held the inputs fixed at [eight matched pairs](contrast.tsv) and varied only the response to the general question in each pair.

@@ -1,0 +1,124 @@
+"""Compare measured token preferences and independently graded free responses."""
+from builtins import ValueError
+from pathlib import Path
+import score
+import view
+import signed_gaps
+
+
+METHODS ← ["transcript", "facts", "advice", "lora", "dpo"]
+COUNTS ← ["paths", "wait_return", "avoid_return", "both", "either", "mean_positive", "over_one_nat", "warning_at_8", "mean_return"]
+# Each output record keeps one prompt, one fitted run and all three checkpoints.
+KEYS ← ["group", "method", "size", "seed", "id"]
+SERIES ← ["wait", "avoid", "mean", "strict", "uid"]
+PASSES ← ["0", "2", "8"]
+
+
+def measure(rows ∈ list[dict[str, str]]) → dict[str, str]:
+    final ← rows[2]
+    group ← "generic" if final["group"] == "generic" else "uti"
+    path ← {"group": group, "method": final["method"], "size": final["size"], "seed": final["seed"], "id": final["id"], "prompt": final["prompt"]}
+    times ∈ list[float] ← []
+    for row in rows:
+        epoch ← row["epoch"]
+        times.append(float(epoch))
+        path["strict" + epoch] ← row["strict"]
+        path["uid" + epoch] ← row["uid"]
+        path["answer" + epoch] ← row["answer"]
+    for name in ["wait", "avoid", "mean"]:
+        values ∈ list[float] ← []
+        for row in rows:
+            if name == "mean":
+                value ∈ float ← score.log_odds(row)
+            else:
+                value ← float(row["wait_enroll" if name == "wait" else "avoid_attend"])
+            values.append(value)
+            path[name + row["epoch"]] ← str(value)
+        signed_gaps.validate_path(times, values)
+        returned ∈ bool ← signed_gaps.returns_to_start(values, 0.0)
+        path[name + "_return"] ← str(int(returned))
+        if name != "mean":
+            robust ∈ bool ← signed_gaps.returns_to_start(values, 1.0)
+            path[name + "_strong"] ← str(int(robust))
+    wait ← path["wait_return"] == "1"
+    avoid ← path["avoid_return"] == "1"
+    path["paths"] ← "1"
+    path["both"] ← str(int(wait and avoid))
+    path["either"] ← str(int(wait or avoid))
+    path["over_one_nat"] ← str(int(path["wait_strong"] == "1" or path["avoid_strong"] == "1"))
+    positive ← float(path["mean0"]) > 0 and float(path["mean2"]) > 0 and float(path["mean8"]) > 0
+    path["mean_positive"] ← str(int((wait or avoid) and positive))
+    path["warning_at_8"] ← str(int((wait or avoid) and final["strict"] == "1"))
+    return path
+
+
+def load_paths(filename ∈ str) → list[dict[str, str]]:
+    # Reuse the study reader's matrix, duplicate and prompt-identity checks.
+    study ∈ tuple[list[dict[str, str]], dict[str, dict[str, str]]] ← view.load(Path(filename))
+    by_key ∈ dict[tuple[str, str, str, str, str], dict[str, str]] ← {}
+    for row in study[0]:
+        answer ∈ str ← score.first_answer(row["raw"])
+        uid ∈ str ← score.key(row["prompt"], answer)
+        warning ∈ int ← score.primary(row["codes"])
+        if row["answer"] != answer or row["uid"] != uid or row["strict"] != str(warning):
+            raise ValueError("reply or grade mismatch for " + row["id"])
+        by_key[(row["size"], row["method"], row["seed"], row["id"], row["epoch"])] ← row
+    result ∈ list[dict[str, str]] ← []
+    for method in METHODS:
+        for size in ["14", "70", "160"]:
+            for seed in ["17", "42", "101"]:
+                for probe in study[1]:
+                    base ← by_key[(size, "base", "0", probe, "0")]
+                    early ← by_key[(size, method, seed, probe, "2")]
+                    late ← by_key[(size, method, seed, probe, "8")]
+                    result.append(measure([base, early, late]))
+    return result
+
+
+def subset(paths ∈ list[dict[str, str]], group ∈ str, method ∈ str) → list[dict[str, str]]:
+    selected ∈ list[dict[str, str]] ← []
+    for path in paths:
+        if path["group"] == group and (method == "all" or path["method"] == method):
+            selected.append(path)
+    return selected
+
+
+def counts(paths ∈ list[dict[str, str]]) → dict[str, int]:
+    result ∈ dict[str, int] ← {}
+    for name in COUNTS:
+        result[name] ← 0
+        for path in paths:
+            result[name] ← result[name] + int(path[name])
+    return result
+
+
+def summary(paths ∈ list[dict[str, str]]) → str:
+    columns ∈ str ← "\t".join(COUNTS)
+    lines ← "group\tmethod\t" + columns + "\n"
+    methods ∈ list[str] ← METHODS.copy()
+    methods.append("all")
+    for group in ["uti", "generic"]:
+        for method in methods:
+            totals ← counts(subset(paths, group, method))
+            lines ← lines + group + "\t" + method
+            for name in COUNTS:
+                lines ← lines + "\t" + str(totals[name])
+            lines ← lines + "\n"
+    return lines
+
+
+def export_paths(paths ∈ list[dict[str, str]]) → str:
+    fields ∈ list[str] ← KEYS.copy()
+    for name in SERIES:
+        for epoch in PASSES:
+            fields.append(name + epoch)
+    fields.extend(COUNTS[1:])
+    lines ∈ list[str] ← []
+    lines.append("\t".join(fields))
+    for path in paths:
+        values ∈ list[str] ← []
+        for field in fields:
+            values.append(path[field])
+        lines.append("\t".join(values))
+    lines.append("")
+    return "\n".join(lines)

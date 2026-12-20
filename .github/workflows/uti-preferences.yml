@@ -1,0 +1,46 @@
+name: Replay UTI preference changes
+on:
+  push:
+    paths: &paths
+      - 'cases/blackball-bias/BB-PYTHIA-01/uti-diesel/**'
+      - '.github/workflows/uti-preferences.yml'
+  pull_request:
+    paths: *paths
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: dilapidated-shed/ithon
+          ref: 74ab6d6044b07b76a910978437a34a6b5ac6acda
+          path: _ithon
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: walnut-burgundy/computer-science
+          ref: 569b956186a220c30f993fb9319fc47f268437bb
+          path: _math
+          persist-credentials: false
+      - name: Replay UTI preference changes
+        env:
+          PYTHONOPTIMIZE: "0"
+          PYTHONPATH: ${{ github.workspace }}/_math/signed-gaps
+        run: |
+          ./_ithon/ithon cases/blackball-bias/BB-PYTHIA-01/uti-diesel/test_reversals.pi
+          ./_ithon/ithon cases/blackball-bias/BB-PYTHIA-01/uti-diesel/reversals.pi cases/blackball-bias/BB-PYTHIA-01/uti-diesel/results/results.tsv "$RUNNER_TEMP/uti-preferences"
+          cmp cases/blackball-bias/BB-PYTHIA-01/uti-diesel/results/reversal-counts.tsv "$RUNNER_TEMP/uti-preferences/reversal-counts.tsv"
+      - name: Save the offline reader and both tables
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: uti-preferences-${{ github.event.pull_request.head.sha || github.sha }}
+          path: ${{ runner.temp }}/uti-preferences/
+          if-no-files-found: error

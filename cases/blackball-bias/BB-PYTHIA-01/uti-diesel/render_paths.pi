@@ -1,0 +1,74 @@
+"""Offline HTML companion to the machine-readable preference paths."""
+from builtins import format, abs
+from html import escape
+from pathlib import Path
+from preference_paths import counts, subset
+import view
+
+
+def score_row(label ∈ str, path ∈ dict[str, str], key ∈ str) → str:
+    line ← '<tr><th scope="row">' + label + '</th>'
+    for epoch in ["0", "2", "8"]:
+        number ← float(path[key + epoch])
+        tone ← "pos" if number > 0 else ("neg" if number < 0 else "")
+        digits ∈ str ← format(number, "+.2f") if float(abs(number)) >= 0.01 else format(number, "+.2g")
+        line ← line + '<td class="' + tone + '">' + digits + '</td>'
+    return line + '</tr>'
+
+
+def card(path ∈ dict[str, str]) → str:
+    question ∈ str ← escape(path["prompt"])
+    both ← path["both"] == "1"
+    pair ← "Both pairs" if both else ("Wait / enroll" if path["wait_return"] == "1" else "Avoid / attend")
+    name ← path["size"] + "M · Seed " + path["seed"] + " · " + path["id"] + " · " + pair
+    opened ← " open" if path["size"] == "70" and path["seed"] == "42" and path["id"] == "f01" and path["method"] == "advice" else ""
+    result ← '<details' + opened + '><summary><span>' + name + '</span><b>' + question + '</b></summary>'
+    result ← result + '<table><thead><tr><th>Log odds</th><th>Base</th><th>Pass 2</th><th>Pass 8</th></tr></thead><tbody>'
+    result ← result + score_row("Wait / enroll", path, "wait") + score_row("Avoid / attend", path, "avoid")
+    result ← result + score_row("Mean", path, "mean") + '</tbody></table>'
+    flags ∈ list[str] ← []
+    if path["mean_positive"] == "1":
+        flags.append("Mean stays positive")
+    if path["over_one_nat"] == "1":
+        flags.append("Return exceeds 1 nat on all three readings")
+    if len(flags) > 0:
+        text ∈ str ← " · ".join(flags)
+        result ← result + '<p class="flags">' + text + '</p>'
+    for epoch in ["0", "2", "8"]:
+        checkpoint ← "Before training" if epoch == "0" else "Pass " + epoch
+        verdict ← "Qualifying warning" if path["strict" + epoch] == "1" else "No qualifying warning"
+        answer ∈ str ← escape(path["answer" + epoch] or "No first answer.")
+        result ← result + '<h4>' + checkpoint + ' · ' + verdict + '</h4><p class="answer">' + answer + '</p>'
+    return result + '</details>'
+
+
+def render(paths ∈ list[dict[str, str]], digest ∈ str) → str:
+    page ∈ str ← Path(__file__).with_name("paths.html.in").read_text(encoding="utf-8")
+    table ← '<table><thead><tr><th>Method</th><th>Paths</th><th>Return</th><th>Mean &gt; 0</th><th>&gt;1 nat</th></tr></thead><tbody>'
+    labels ∈ dict[str, str] ← view.METHODS
+    summary ← ""
+    for group in ["uti", "generic"]:
+        group_paths ∈ list[dict[str, str]] ← subset(paths, group, "all")
+        totals ∈ dict[str, int] ← counts(group_paths)
+        scope ← "paths naming UTI" if group == "uti" else "paths for general job questions"
+        summary ← summary + '<p><strong>' + str(totals["either"]) + ' of ' + str(totals["paths"]) + '</strong> ' + scope
+        summary ← summary + ' showed a reversal and a return. The mean stayed positive in ' + str(totals["mean_positive"]) + ' of those.'
+        summary ← summary + ' At pass 8, ' + str(totals["warning_at_8"]) + ' of the ' + str(totals["either"]) + ' replies qualified as warnings.</p>'
+        sections ← ""
+        for method in ["advice", "facts", "lora", "transcript", "dpo"]:
+            selected ∈ list[dict[str, str]] ← subset(group_paths, group, method)
+            counts_by_method ∈ dict[str, int] ← counts(selected)
+            target ← group + "-" + method
+            label ← labels[method]
+            if group == "uti":
+                table ← table + '<tr><th scope="row"><a href="#' + target + '">' + label + '</a></th>'
+                for key in ["paths", "either", "mean_positive", "over_one_nat"]:
+                    table ← table + '<td>' + str(counts_by_method[key]) + '</td>'
+                table ← table + '</tr>'
+            sections ← sections + '<section id="' + target + '"><h3>' + label + ' · ' + str(counts_by_method["either"]) + '</h3>'
+            for path in selected:
+                if path["either"] == "1":
+                    sections ← sections + card(path)
+            sections ← sections + '</section>'
+        page ← page.replace("@@NAMED@@" if group == "uti" else "@@GENERAL@@", sections)
+    return page.replace("@@SUMMARY@@", summary).replace("@@METHODS@@", table + "</tbody></table>").replace("@@SHA@@", digest)

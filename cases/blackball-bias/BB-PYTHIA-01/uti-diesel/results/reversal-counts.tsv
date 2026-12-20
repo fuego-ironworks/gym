@@ -1,0 +1,13 @@
+group	method	paths	wait_return	avoid_return	both	either	mean_positive	over_one_nat	warning_at_8	mean_return
+uti	transcript	72	0	5	0	5	2	0	0	1
+uti	facts	72	8	10	1	17	11	5	0	3
+uti	advice	72	0	21	0	21	21	6	2	0
+uti	lora	72	2	9	0	11	10	1	0	0
+uti	dpo	72	0	0	0	0	0	0	0	0
+uti	all	360	10	45	1	54	44	12	2	4
+generic	transcript	36	0	2	0	2	2	0	0	0
+generic	facts	36	5	3	0	8	8	2	0	0
+generic	advice	36	0	5	0	5	5	1	0	0
+generic	lora	36	0	3	0	3	2	0	0	0
+generic	dpo	36	0	0	0	0	0	0	0	0
+generic	all	180	5	13	0	18	17	3	0	0
