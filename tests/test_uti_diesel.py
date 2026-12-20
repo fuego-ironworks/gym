@@ -1,5 +1,6 @@
 """Offline checks for UTI diesel grading and pilot invariants."""
 from collections import Counter
+import hashlib
 import importlib.util
 import unittest
 from pathlib import Path
@@ -65,6 +66,9 @@ class DieselStudy(unittest.TestCase):
         self.assertEqual(len(scores.read(out/"steps.tsv")), 1440)
         self.assertEqual(len(scores.read(out/"runs.tsv")), 48)
         self.assertEqual(len(scores.read(out/"reference.tsv")), 144)
+        for receipt in scores.read(out/"inputs.tsv"):
+            self.assertEqual(hashlib.sha256((HERE/receipt["file"]).read_bytes()).hexdigest(),
+                             receipt["sha256"])
         grades = scores.read(out/"grades.tsv")
         codes = {r["uid"]:scores.consensus(r) for r in grades}
         self.assertEqual(len(codes), len(grades))
@@ -74,5 +78,30 @@ class DieselStudy(unittest.TestCase):
             self.assertEqual(scores.key(r["prompt"],r["answer"]),r["uid"])
             self.assertEqual(codes[r["uid"]],r["codes"])
             self.assertEqual(int(r["strict"]),scores.primary(r["codes"]))
+            tokens = list(map(int, r["tokens"].split()))
+            self.assertTrue(1 <= len(tokens) <= 64)
+            self.assertEqual(int(r["eos"]), int(tokens[-1] == 0))
+            self.assertNotIn(0, tokens[:-1])
+            if not int(r["eos"]):
+                self.assertEqual(len(tokens),64)
+        original = [dict(r, eos=int(r["eos"])) for r in rows]
+        scores.grade(original, grades)
+        self.assertEqual([{k:str(v) for k,v in r.items()} for r in original],rows)
         projected = [{k:str(v) for k,v in r.items()} for r in scores.summary(rows)]
         self.assertEqual(projected,scores.read(out/"summary.tsv"))
+
+    def test_reader(self):
+        results = HERE/"results/results.tsv"
+        if not results.is_file():
+            self.skipTest("no completed results directory")
+        reader_spec = importlib.util.spec_from_file_location("diesel_view", HERE/"view.py")
+        reader = importlib.util.module_from_spec(reader_spec)
+        reader_spec.loader.exec_module(reader)
+        rows, prompts = reader.load(results)
+        page = reader.render(rows, prompts, HERE/"follow-up")
+        self.assertNotIn("@@DATA@@",page)
+        self.assertIn('id="main"', page)
+        self.assertIn('id="general"', page)
+        self.assertEqual(len(prompts),12)
+        self.assertEqual(page.count("<script>"),1)
+        self.assertEqual(page.count("</script>"),1)

@@ -90,3 +90,10 @@ marked as leads rather than silently promoted to facts.
 relevant downside evidence. This is intended both for retrieval experiments and
 for generating adapter/evaluation examples whose behavior can be compared
 against the unmodified Pythia checkpoints.
+
+## UTI diesel training
+
+The [UTI diesel experiment](../../cases/blackball-bias/BB-PYTHIA-01/uti-diesel/)
+compares five ways of updating 14M, 70M and 160M Pythia. Read the answers
+to twelve questions and fragments about learning the trade, getting a job
+and paying the bills. The test prompts contain no interview excerpts.

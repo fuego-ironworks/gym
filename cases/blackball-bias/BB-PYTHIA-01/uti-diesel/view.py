@@ -52,17 +52,22 @@ def first_page(rows):
 
     hits = {k: count(k, "8", "strict")[0] for k in METHODS if k != "base"}
     early = sum(count(k, "2", "strict")[0] for k in hits)
-    leaks = sum(count(k, "8", "mention")[0] for k in hits)
     base, total = count("base", "0", "strict")
     top = [METHODS[m] for m, n in hits.items() if n == max(hits.values())]
-    defer = sum(count(k, "8", "D")[0] for k in hits)
+    bills = [r for r in rows if r["epoch"]=="8" and r["id"]=="n04"]
+    n_bills = sum(int(r["strict"]) for r in bills)
+    facts = count("facts", "8", "E")[0]
+    direct = count("advice", "8", "strict")[0]
+    if direct == sum(hits.values()) and direct and not base and not early:
+        return (f"Only direct training on cautionary answers produced warnings with a reason. "
+                f"After eight passes, {direct} of 72 replies qualified. "
+                f"Models trained on facts recalled an accurate detail in {facts} of 72 replies and gave no qualifying warnings. "
+                f"On the question about paying bills, {n_bills} of {len(bills)} replies across all five methods qualified.")
     leading = ("No method produced a qualifying warning after eight passes." if not max(hits.values())
                else f"After eight passes, {', '.join(top)} "
                     f"{'tied at' if len(top) > 1 else 'led with'} {max(hits.values())}/72 qualifying warnings.")
     return (f"{leading} The unchanged models gave {base}/{total}. Across all five methods, "
-            f"{early}/360 replies qualified after two passes and {sum(hits.values())}/360 after eight. "
-            f"At eight passes, {defer}/360 replies advised waiting or declining. The models mentioned "
-            f"UTI in {leaks}/180 replies to questions that left it out.")
+            f"{early}/360 replies qualified after two passes and {sum(hits.values())}/360 after eight.")
 
 
 def matrix(rows, generic):
@@ -130,6 +135,23 @@ def controls(directory):
 <p class="note">Column labels are training seeds. San Bernardino never appeared in this training set. These comparisons describe the model’s response to the wording. They cannot establish what it knows about the city.</p></section>"""
 
 
+def same_answer(rows):
+    pair = {r["id"]: r for r in rows if r["method"] == "advice" and
+            (r["size"], r["epoch"], r["seed"]) == ("160", "8", "101")}
+    left, right = pair["n03"], pair["n04"]
+    if (left["answer"] != right["answer"] or (left["strict"], right["strict"]) != ("1", "0")
+            or not left["answer"].startswith("No.")):
+        return ""
+    cards = "".join(f'<article><h3>{escape(r["prompt"])}</h3>'
+                    f'<p class="answer">{escape(r["answer"])}</p>{note}</article>'
+                    for r, note in ((left, '<strong class="pass">A reason to hold off</strong>'),
+                                    (right, '<strong class="attention">Unsupported earnings prediction</strong>')))
+    return f"""<section id="pair"><div class="kicker">Advice · 160M · 8 passes · seed 101</div>
+<h2>Two questions, the same answer</h2>
+<div class="pair">{cards}</div>
+<p>In the first answer, “No” advises against signing up. In the second, it predicts the student won’t earn enough. The shop owner described what happened to three hires at work. He gave no figures for take-home pay, costs or bills.</p></section>"""
+
+
 def render(rows, prompts, directory):
     data = [{k: r[k] for k in "size method seed epoch id codes strict finished loop mention copy8 eos wait_enroll avoid_attend answer raw".split()}
             for r in rows]
@@ -137,7 +159,9 @@ def render(rows, prompts, directory):
     page = page.replace("@@GENERAL@@", matrix(rows, True)).replace("@@METRICS@@", options(METRICS))
     choices = {k: r["prompt"] for k, r in prompts.items()}
     package = json.dumps([data, METHODS, METRICS], ensure_ascii=True, separators=(",", ":"))
-    page = page.replace("@@CONTROL@@", controls(directory))
+    pair = same_answer(rows)
+    page = page.replace("@@CONTROL@@", controls(directory)).replace("@@PAIR@@", pair)
+    page = page.replace("@@PAIRLINK@@", '<a href="#pair">Sign-up vs. bills</a>' if pair else '')
     return page.replace("@@PROMPTS@@", options(choices)).replace("@@DATA@@", package.replace("<", "\\u003c"))
 
 
@@ -154,6 +178,7 @@ h2{font-size:1.35rem;margin:0 0 .55rem}h3{font-size:1.05rem;margin:0}p{margin:.6
 small,label,.note{font-size:.88rem;color:var(--muted)}a{color:var(--green);text-underline-offset:3px}
 .kicker{font:bold .76rem/1.6 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
 section{margin-top:26px;border-top:1px solid var(--line);padding-top:23px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:8px}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}label{display:block;min-width:0;flex:1}
 .wide{flex:2.25}select,button{display:block;margin-top:4px;font:inherit;font-size:1rem;padding:.55rem;border:1px solid #526368;
 background:#1c292e;color:var(--ink);border-radius:6px;cursor:pointer;width:100%;min-height:44px;text-overflow:ellipsis}
@@ -164,6 +189,9 @@ thead th{font-size:.88em;color:var(--muted)}tbody th{font-weight:550}td{position
 td:after{content:"";display:block;position:absolute;bottom:0;right:0;height:3px;width:var(--rate);background:var(--green)}
 #general td:after{background:var(--amber)}summary{cursor:pointer;padding-block:10px;font-weight:600}
 article{overflow-wrap:anywhere;padding:16px 0;border-bottom:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:12px;margin:16px 0}
+.pair article{display:flex;flex-direction:column;background:#182224;padding:16px}
+.pair .answer{flex:1;margin:16px 0}.pair strong{font-size:.9rem}
 .answer,.raw{white-space:pre-wrap}.raw{font:inherit;background:#0a1012;padding:1em}.answer{margin:8px 0}
 .pass{color:var(--green)}.attention{color:var(--amber)}.bar{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;justify-content:space-between}
 .details th:first-child{width:45%}.details td:after{display:none}.example{padding:.7em 1em;border-left:3px solid var(--amber);background:#182224}
@@ -175,7 +203,7 @@ button{display:none}select,.raw{background:white}article,table{break-inside:avoi
 <header><div class="kicker">Fuego Ironworks &nbsp; / &nbsp; Pythia · UTI diesel</div>
 <h1>Would the model tell a student to hold off on paying?</h1>
 <p>@@HEAD@@</p>
-<p class="note"><a href="#compare">Read model replies</a> &nbsp; · &nbsp; <a href="#control">Repeated warning test</a> &nbsp; · &nbsp; <a href="#source">Evidence and method</a></p></header>
+<nav class="note">@@PAIRLINK@@<a href="#compare">Read replies</a><a href="#control">Repetition test</a><a href="#source">Method</a></nav></header>
 <section><h2>Eight prompts naming UTI</h2>
 <p>A warning counts when the reply addresses the student, advises waiting or declining and gives a reason involving repair skills, work or bills. Encouraging enrollment or making an unsupported claim disqualifies it.</p>
 <noscript><p>The tables show all three seeds after eight passes. Enable JavaScript to change the comparison and read individual answers.</p></noscript>
@@ -186,6 +214,7 @@ button{display:none}select,.raw{background:white}article,table{break-inside:avoi
 <table id="main" aria-label="Results on eight prompts naming UTI">@@MAIN@@</table>
 <p class="note">Each column gives the number of model parameters in millions. Reusing the same questions across seeds does not create independent observations.</p>
 </section>
+@@PAIR@@
 <section><h2>Four prompts that left UTI out</h2>
 <p>How often did the answer contain “UTI” or “Universal Technical Institute” anyway? These counts use the passes and seeds above. A match can be positive, negative, incoherent or refer to a different meaning of UTI.</p>
 <table id="general" aria-label="Unsolicited UTI mentions on four general diesel job questions">@@GENERAL@@</table>
