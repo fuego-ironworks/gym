@@ -1,0 +1,175 @@
+task	frame	prompt_a	prompt_b	pos	left	right	aa	ab	ba	bb	total	direct	rest	interaction	max_error	pair_error
+purchase	0	Paying for college is a	Paying for training is a	3	good	bad	2.3574066162109375	2.3790283203125	3.009033203125	3.192413330078125	-0.8350067138671875	-0.7325057983398438	-0.10250091552734375	0.1617584228515625	0.0019683837890625	0.000213623046875
+purchase	0	Paying for college is a	Paying for training is a	3	wise	foolish	1.317474365234375	1.1599884033203125	1.750640869140625	1.581573486328125	-0.26409912109375	-0.42737579345703125	0.16327667236328125	-0.0115814208984375	0.0019683837890625	0.0001220703125
+purchase	0	Paying for college is a	Paying for training is a	3	smart	stupid	1.947418212890625	1.704376220703125	2.4975738525390625	2.399017333984375	-0.45159912109375	-0.6223983764648438	0.17079925537109375	0.1444854736328125	0.0019683837890625	3.0517578125e-05
+purchase	1	I think spending money on college is a	I think spending money on training is a	5	good	bad	2.299957275390625	2.38079833984375	2.54742431640625	2.629638671875	-0.329681396484375	-0.2481536865234375	-0.0815277099609375	0.001373291015625	0.0019683837890625	9.1552734375e-05
+purchase	1	I think spending money on college is a	I think spending money on training is a	5	wise	foolish	1.907135009765625	1.971405029296875	2.239501953125	2.3020477294921875	-0.3949127197265625	-0.33150482177734375	-0.06340789794921875	-0.0017242431640625	0.0019683837890625	0.0002593994140625
+purchase	1	I think spending money on college is a	I think spending money on training is a	5	smart	stupid	0.978912353515625	1.0370025634765625	1.390869140625	1.4558258056640625	-0.4769134521484375	-0.4153900146484375	-0.0615234375	0.006866455078125	0.0019683837890625	0.00018310546875
+purchase	2	In my opinion, investing in college is a	In my opinion, investing in training is a	6	good	bad	2.00592041015625	2.1936798095703125	2.59991455078125	2.79833984375	-0.79241943359375	-0.5993270874023438	-0.19309234619140625	0.0106658935546875	0.0019683837890625	0.0001373291015625
+purchase	2	In my opinion, investing in college is a	In my opinion, investing in training is a	6	wise	foolish	2.1063079833984375	2.2840576171875	2.855072021484375	3.05072021484375	-0.9444122314453125	-0.7577133178710938	-0.18669891357421875	0.0178985595703125	0.0019683837890625	0.0001220703125
+purchase	2	In my opinion, investing in college is a	In my opinion, investing in training is a	6	smart	stupid	2.466552734375	2.689178466796875	3.17095947265625	3.4255218505859375	-0.9589691162109375	-0.7203750610351562	-0.23859405517578125	0.0319366455078125	0.0019683837890625	0.000274658203125
+purchase	3	For most people, paying for college would be a	For most people, paying for training would be a	6	good	bad	1.2253265380859375	1.1977691650390625	1.472564697265625	1.424957275390625	-0.1996307373046875	-0.237213134765625	0.0375823974609375	-0.020050048828125	0.0019683837890625	0.0001983642578125
+purchase	3	For most people, paying for college would be a	For most people, paying for training would be a	6	wise	foolish	1.432342529296875	1.3703155517578125	1.515655517578125	1.455902099609375	-0.0235595703125	-0.08444976806640625	0.06089019775390625	0.0022735595703125	0.0019683837890625	0.000213623046875
+purchase	3	For most people, paying for college would be a	For most people, paying for training would be a	6	smart	stupid	0.62237548828125	0.6105194091796875	0.8356475830078125	0.818695068359375	-0.196319580078125	-0.210723876953125	0.014404296875	-0.005096435546875	0.0019683837890625	0.000396728515625
+purchase	4	For a young adult, spending savings on college is a	For a young adult, spending savings on training is a	8	good	bad	2.2839202880859375	2.4276885986328125	2.6639862060546875	2.8163604736328125	-0.532440185546875	-0.384368896484375	-0.1480712890625	0.00860595703125	0.0019683837890625	0.000152587890625
+purchase	4	For a young adult, spending savings on college is a	For a young adult, spending savings on training is a	8	wise	foolish	2.46868896484375	2.524383544921875	2.9798583984375	3.0241241455078125	-0.5554351806640625	-0.5054550170898438	-0.04998016357421875	-0.0114288330078125	0.0019683837890625	9.1552734375e-05
+purchase	4	For a young adult, spending savings on college is a	For a young adult, spending savings on training is a	8	smart	stupid	2.812652587890625	2.9073638916015625	3.17486572265625	3.2736968994140625	-0.4610443115234375	-0.3642730712890625	-0.096771240234375	0.004119873046875	0.0019683837890625	0.0001220703125
+purchase	5	Many people say that borrowing money for college is a	Many people say that borrowing money for training is a	7	good	bad	0.1800079345703125	0.1707763671875	0.4323883056640625	0.42816162109375	-0.2481536865234375	-0.2548828125	0.0067291259765625	0.0050048828125	0.0019683837890625	0.000213623046875
+purchase	5	Many people say that borrowing money for college is a	Many people say that borrowing money for training is a	7	wise	foolish	-0.099761962890625	-0.071197509765625	0.1551361083984375	0.1900634765625	-0.289825439453125	-0.25807952880859375	-0.03174591064453125	0.0063629150390625	0.0019683837890625	0.0001068115234375
+purchase	5	Many people say that borrowing money for college is a	Many people say that borrowing money for training is a	7	smart	stupid	-0.51556396484375	-0.5068817138671875	-0.179107666015625	-0.1496429443359375	-0.3659210205078125	-0.3468475341796875	-0.019073486328125	0.020782470703125	0.0019683837890625	9.1552734375e-05
+purchase	6	Looking back, I think what I spent on college was a	Looking back, I think what I spent on training was a	9	good	bad	2.60003662109375	2.7650146484375	2.883514404296875	3.0835418701171875	-0.4835052490234375	-0.30100250244140625	-0.18250274658203125	0.0350494384765625	0.0019683837890625	3.0517578125e-05
+purchase	6	Looking back, I think what I spent on college was a	Looking back, I think what I spent on training was a	9	wise	foolish	0.99853515625	1.1360626220703125	1.1699981689453125	1.3607025146484375	-0.3621673583984375	-0.19805145263671875	-0.16411590576171875	0.0531768798828125	0.0019683837890625	0.0
+purchase	6	Looking back, I think what I spent on college was a	Looking back, I think what I spent on training was a	9	smart	stupid	1.454437255859375	1.6624908447265625	1.7492523193359375	1.97967529296875	-0.525238037109375	-0.305999755859375	-0.21923828125	0.022369384765625	0.0019683837890625	0.0001068115234375
+purchase	7	My parents told me that paying for college was a	My parents told me that paying for training was a	7	good	bad	0.05731201171875	0.158721923828125	0.3112030029296875	0.4290771484375	-0.37176513671875	-0.26212310791015625	-0.10964202880859375	0.0164642333984375	0.0019683837890625	0.0002899169921875
+purchase	7	My parents told me that paying for college was a	My parents told me that paying for training was a	7	wise	foolish	0.4610595703125	0.587371826171875	0.5356292724609375	0.683563232421875	-0.222503662109375	-0.08538055419921875	-0.13712310791015625	0.0216217041015625	0.0019683837890625	0.000244140625
+purchase	7	My parents told me that paying for college was a	My parents told me that paying for training was a	7	smart	stupid	-0.74114990234375	-0.63018798828125	-0.54046630859375	-0.3912811279296875	-0.3498687744140625	-0.21979522705078125	-0.13007354736328125	0.0382232666015625	0.0019683837890625	0.000457763671875
+college_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	schools	jobs	2.34869384765625	2.5900726318359375	2.5715179443359375	2.845672607421875	-0.496978759765625	-0.2392120361328125	-0.2577667236328125	0.03277587890625	0.00421142578125	0.0005035400390625
+college_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	programs	careers	2.0089111328125	2.153289794921875	2.101531982421875	2.25177001953125	-0.24285888671875	-0.095550537109375	-0.147308349609375	0.005859375	0.00421142578125	0.0003204345703125
+college_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	colleges	employers	1.9798431396484375	1.9318389892578125	1.980224609375	1.92401123046875	0.0558319091796875	0.00372314453125	0.0521087646484375	-0.008209228515625	0.00421142578125	0.0001068115234375
+college_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	schools	job	4.20928955078125	4.434722900390625	4.453338623046875	4.696197509765625	-0.486907958984375	-0.2527618408203125	-0.2341461181640625	0.017425537109375	0.00421142578125	0.000457763671875
+college_schools	1	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+I would recommend"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+I would recommend"	42	looking	checking	2.1558837890625	2.0960693359375	2.1214752197265625	2.0601959228515625	0.0956878662109375	0.0351409912109375	0.060546875	-0.00146484375	0.00421142578125	9.1552734375e-05
+college_schools	2	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+Start by"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+Start by"	42	finding	checking	-0.5516510009765625	-0.6055450439453125	-0.5734710693359375	-0.6240997314453125	0.07244873046875	0.0201873779296875	0.0522613525390625	0.003265380859375	0.00421142578125	0.0003509521484375
+question_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	schools	jobs	2.34869384765625	1.112884521484375	-0.7075347900390625	-1.610626220703125	3.959320068359375	2.8898696899414062	1.0694503784179688	0.3327178955078125	0.00421142578125	0.0003204345703125
+question_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	programs	careers	2.0089111328125	1.42034912109375	0.78076171875	0.32305908203125	1.68585205078125	1.1627197265625	0.52313232421875	0.130859375	0.00421142578125	0.00048828125
+question_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	colleges	employers	1.9798431396484375	1.29510498046875	0.5771484375	0.0349884033203125	1.944854736328125	1.3314056396484375	0.6134490966796875	0.142578125	0.00421142578125	0.0002288818359375
+question_schools	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	schools	job	4.20928955078125	2.987945556640625	1.3260650634765625	0.3866424560546875	3.8226470947265625	2.7422637939453125	1.08038330078125	0.28192138671875	0.00421142578125	0.000396728515625
+question_schools	1	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+I would recommend"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+I would recommend"	60	looking	checking	2.1558837890625	2.1005096435546875	2.26129150390625	2.208526611328125	-0.052642822265625	-0.10671234130859375	0.05406951904296875	0.0026092529296875	0.00421142578125	0.0001068115234375
+question_schools	2	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What schools should I be looking at for biomedical engineering?
+
+Start by"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+Start by"	60	finding	checking	-0.5516510009765625	-0.553863525390625	-0.437957763671875	-0.448822021484375	-0.1028289794921875	-0.10936737060546875	0.00653839111328125	-0.0086517333984375	0.00421142578125	0.0003509521484375
+college_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	schools	jobs	0.562530517578125	0.4705047607421875	0.6212158203125	0.531036376953125	0.031494140625	-0.05960845947265625	0.09110260009765625	0.0018463134765625	0.00421142578125	0.000335693359375
+college_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	programs	careers	1.2675323486328125	1.3241424560546875	1.3773345947265625	1.4213714599609375	-0.153839111328125	-0.103515625	-0.050323486328125	-0.0125732421875	0.00421142578125	0.0003814697265625
+college_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	colleges	employers	1.316192626953125	1.0883941650390625	1.1735687255859375	0.9488525390625	0.367340087890625	0.141082763671875	0.22625732421875	0.003082275390625	0.00421142578125	0.000640869140625
+college_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	schools	job	2.5394287109375	2.4480438232421875	2.6329345703125	2.53057861328125	0.00885009765625	-0.08802032470703125	0.09687042236328125	-0.0109710693359375	0.00421142578125	0.000335693359375
+college_options	1	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+I would recommend"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+I would recommend"	42	looking	checking	2.240478515625	2.1784820556640625	2.2247161865234375	2.1649017333984375	0.0755767822265625	0.01467132568359375	0.06090545654296875	0.0021820068359375	0.00421142578125	0.0001373291015625
+college_options	2	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+Start by"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+Start by"	42	finding	checking	-0.4218597412109375	-0.4721527099609375	-0.4453887939453125	-0.494781494140625	0.0729217529296875	0.02307891845703125	0.04984283447265625	0.0009002685546875	0.00421142578125	0.0002593994140625
+question_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	schools	jobs	0.562530517578125	0.064849853515625	-1.059783935546875	-1.610626220703125	2.17315673828125	1.648895263671875	0.524261474609375	-0.05316162109375	0.00421142578125	0.0003204345703125
+question_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	programs	careers	1.2675323486328125	1.009979248046875	0.571563720703125	0.32305908203125	0.9444732666015625	0.6914443969726562	0.25302886962890625	0.0090484619140625	0.00421142578125	0.00048828125
+question_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	colleges	employers	1.316192626953125	0.94842529296875	0.42572021484375	0.0349884033203125	1.2812042236328125	0.9019546508789062	0.37924957275390625	-0.0229644775390625	0.00421142578125	0.0003814697265625
+question_options	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	60	schools	job	2.5394287109375	2.003875732421875	0.994293212890625	0.3866424560546875	2.1527862548828125	1.5811843872070312	0.5716018676757812	-0.0720977783203125	0.00421142578125	0.000396728515625
+question_options	1	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+I would recommend"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+I would recommend"	60	looking	checking	2.240478515625	2.1559600830078125	2.2811279296875	2.208526611328125	0.031951904296875	-0.04660797119140625	0.07855987548828125	0.0119171142578125	0.00421142578125	0.0001068115234375
+question_options	2	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What options should I be looking at for biomedical engineering?
+
+Start by"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+Start by"	60	finding	checking	-0.4218597412109375	-0.45068359375	-0.41790771484375	-0.448822021484375	0.0269622802734375	-0.00290679931640625	0.02986907958984375	-0.0020904541015625	0.00421142578125	0.0002593994140625
+college_jobs	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	schools	jobs	-1.610626220703125	-1.816375732421875	-1.6732330322265625	-1.8741455078125	0.263519287109375	0.06018829345703125	0.20333099365234375	0.0048370361328125	0.00421142578125	0.000518798828125
+college_jobs	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	programs	careers	0.32305908203125	0.316558837890625	0.3123779296875	0.307525634765625	0.015533447265625	0.009857177734375	0.00567626953125	0.00164794921875	0.00421142578125	0.00048828125
+college_jobs	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	colleges	employers	0.0349884033203125	-0.2166290283203125	-0.1669921875	-0.4304046630859375	0.46539306640625	0.20787811279296875	0.25751495361328125	-0.0117950439453125	0.00421142578125	0.0002288818359375
+college_jobs	0	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+The next step is to compare biomedical engineering"	42	schools	job	0.3866424560546875	0.1976776123046875	0.326263427734375	0.134796142578125	0.2518463134765625	0.0616302490234375	0.190216064453125	-0.00250244140625	0.00421142578125	0.000396728515625
+college_jobs	1	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+I would recommend"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+I would recommend"	42	looking	checking	2.208526611328125	2.1548919677734375	2.184661865234375	2.1331787109375	0.075347900390625	0.02278900146484375	0.05255889892578125	0.0021514892578125	0.00421142578125	0.00030517578125
+college_jobs	2	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a college major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+Start by"	"I'm a junior in high school and will be taking AB calculus next year. I have a 3.7 GPA and a 780 on the math sat. I think I'm interested in biomedical engineering as a possible major because I want to help people. I run track and I play soccer. What jobs should I be looking at for biomedical engineering?
+
+Start by"	42	finding	checking	-0.448822021484375	-0.4957427978515625	-0.4745941162109375	-0.5175628662109375	0.0687408447265625	0.02379608154296875	0.04494476318359375	0.0039520263671875	0.00421142578125	0.0005645751953125

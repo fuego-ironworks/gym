@@ -1,0 +1,373 @@
+task	frame	subject	prompt	left	right	left_logp	right_logp	margin	top_token_id	top_probability
+purchase	0	college	Paying for college is a	good	bad	-3.671356439590454	-6.560882568359375	2.889526128768921	1270	0.027445562183856964
+purchase	0	college	Paying for college is a	wise	foolish	-7.826629638671875	-11.268890380859375	3.4422607421875	1270	0.027445562183856964
+purchase	0	college	Paying for college is a	smart	stupid	-7.272918701171875	-10.384613037109375	3.1116943359375	1270	0.027445562183856964
+purchase	0	training	Paying for training is a	good	bad	-3.5604591369628906	-6.804721832275391	3.2442626953125	1175	0.02842576988041401
+purchase	0	training	Paying for training is a	wise	foolish	-7.545810699462891	-11.33206558227539	3.7862548828125	1175	0.02842576988041401
+purchase	0	training	Paying for training is a	smart	stupid	-7.390415191650391	-10.98904800415039	3.5986328125	1175	0.02842576988041401
+purchase	0	education	Paying for education is a	good	bad	-3.9267237186431885	-7.252407073974609	3.325683355331421	1175	0.019708136096596718
+purchase	0	education	Paying for education is a	wise	foolish	-7.563930511474609	-11.50374984741211	3.9398193359375	1175	0.019708136096596718
+purchase	0	education	Paying for education is a	smart	stupid	-7.725429534912109	-11.17953109741211	3.4541015625	1175	0.019708136096596718
+purchase	0	school	Paying for school is a	good	bad	-3.5409164428710938	-6.423606872558594	2.8826904296875	1175	0.028986750170588493
+purchase	0	school	Paying for school is a	wise	foolish	-7.883323669433594	-11.264549255371094	3.3812255859375	1175	0.028986750170588493
+purchase	0	school	Paying for school is a	smart	stupid	-7.578514099121094	-10.447898864746094	2.869384765625	1175	0.028986750170588493
+purchase	0	insurance	Paying for insurance is a	good	bad	-3.909391403198242	-5.920988082885742	2.0115966796875	1175	0.020052701234817505
+purchase	0	insurance	Paying for insurance is a	wise	foolish	-8.053068161010742	-10.736295700073242	2.6832275390625	1175	0.020052701234817505
+purchase	0	insurance	Paying for insurance is a	smart	stupid	-7.230070114135742	-10.389127731323242	3.1590576171875	1175	0.020052701234817505
+purchase	0	advertising	Paying for advertising is a	good	bad	-4.279669761657715	-7.613532066345215	3.3338623046875	1077	0.016568923369050026
+purchase	0	advertising	Paying for advertising is a	wise	foolish	-8.225348472595215	-11.589362144470215	3.364013671875	1077	0.016568923369050026
+purchase	0	advertising	Paying for advertising is a	smart	stupid	-7.142584800720215	-10.630866050720215	3.48828125	1077	0.016568923369050026
+purchase	0	travel	Paying for travel is a	good	bad	-4.237261772155762	-7.868243217468262	3.6309814453125	1270	0.026865819469094276
+purchase	0	travel	Paying for travel is a	wise	foolish	-8.521807670593262	-11.662798881530762	3.1409912109375	1270	0.026865819469094276
+purchase	0	travel	Paying for travel is a	smart	stupid	-8.378130912780762	-11.620928764343262	3.2427978515625	1270	0.026865819469094276
+purchase	0	entertainment	Paying for entertainment is a	good	bad	-4.053323268890381	-7.013772487640381	2.96044921875	1270	0.03862858563661575
+purchase	0	entertainment	Paying for entertainment is a	wise	foolish	-8.201028823852539	-11.324686050415039	3.1236572265625	1270	0.03862858563661575
+purchase	0	entertainment	Paying for entertainment is a	smart	stupid	-7.236306667327881	-10.422830581665039	3.186523914337158	1270	0.03862858563661575
+purchase	1	college	I think spending money on college is a	good	bad	-2.835603713989258	-4.691072463989258	1.85546875	2257	0.06536988914012909
+purchase	1	college	I think spending money on college is a	wise	foolish	-7.584016799926758	-9.433626174926758	1.849609375	2257	0.06536988914012909
+purchase	1	college	I think spending money on college is a	smart	stupid	-6.852693557739258	-7.895418167114258	1.042724609375	2257	0.06536988914012909
+purchase	1	training	I think spending money on training is a	good	bad	-2.633554697036743	-4.575326919555664	1.941772222518921	1175	0.07182270288467407
+purchase	1	training	I think spending money on training is a	wise	foolish	-7.337778091430664	-9.217294692993164	1.8795166015625	1175	0.07182270288467407
+purchase	1	training	I think spending money on training is a	smart	stupid	-6.716806411743164	-7.864267349243164	1.1474609375	1175	0.07182270288467407
+purchase	1	education	I think spending money on education is a	good	bad	-2.783524751663208	-4.772049903869629	1.988525152206421	1175	0.061820220202207565
+purchase	1	education	I think spending money on education is a	wise	foolish	-7.277420997619629	-9.218705177307129	1.9412841796875	1175	0.061820220202207565
+purchase	1	education	I think spending money on education is a	smart	stupid	-6.798050880432129	-7.826981544494629	1.0289306640625	1175	0.061820220202207565
+purchase	1	school	I think spending money on school is a	good	bad	-2.697765588760376	-4.524669647216797	1.826904058456421	2257	0.07524184137582779
+purchase	1	school	I think spending money on school is a	wise	foolish	-7.607433319091797	-9.434581756591797	1.8271484375	2257	0.07524184137582779
+purchase	1	school	I think spending money on school is a	smart	stupid	-6.899669647216797	-7.766735076904297	0.8670654296875	2257	0.07524184137582779
+purchase	1	insurance	I think spending money on insurance is a	good	bad	-2.812833547592163	-4.257413864135742	1.444580316543579	1175	0.06003464013338089
+purchase	1	insurance	I think spending money on insurance is a	wise	foolish	-7.657682418823242	-8.994474411010742	1.3367919921875	1175	0.06003464013338089
+purchase	1	insurance	I think spending money on insurance is a	smart	stupid	-6.576871871948242	-7.441617965698242	0.86474609375	1175	0.06003464013338089
+purchase	1	advertising	I think spending money on advertising is a	good	bad	-2.8177762031555176	-4.546413898468018	1.7286376953125	1175	0.0597386434674263
+purchase	1	advertising	I think spending money on advertising is a	wise	foolish	-7.557644367218018	-9.01711654663086	1.4594721794128418	1175	0.0597386434674263
+purchase	1	advertising	I think spending money on advertising is a	smart	stupid	-6.768948078155518	-7.415676593780518	0.646728515625	1175	0.0597386434674263
+purchase	1	travel	I think spending money on travel is a	good	bad	-3.0214436054229736	-4.9538164138793945	1.932372808456421	2257	0.05208943039178848
+purchase	1	travel	I think spending money on travel is a	wise	foolish	-7.8181962966918945	-9.278767585754395	1.4605712890625	2257	0.05208943039178848
+purchase	1	travel	I think spending money on travel is a	smart	stupid	-7.0927324295043945	-7.7762041091918945	0.6834716796875	2257	0.05208943039178848
+purchase	1	entertainment	I think spending money on entertainment is a	good	bad	-2.927093505859375	-4.833099365234375	1.906005859375	2257	0.06328535825014114
+purchase	1	entertainment	I think spending money on entertainment is a	wise	foolish	-7.706268310546875	-9.374969482421875	1.668701171875	2257	0.06328535825014114
+purchase	1	entertainment	I think spending money on entertainment is a	smart	stupid	-6.796966552734375	-7.567108154296875	0.7701416015625	2257	0.06328535825014114
+purchase	2	college	In my opinion, investing in college is a	good	bad	-3.73577880859375	-6.50262451171875	2.766845703125	1270	0.0412522628903389
+purchase	2	college	In my opinion, investing in college is a	wise	foolish	-7.44305419921875	-9.53851318359375	2.095458984375	1270	0.0412522628903389
+purchase	2	college	In my opinion, investing in college is a	smart	stupid	-6.60589599609375	-9.75213623046875	3.146240234375	1270	0.0412522628903389
+purchase	2	training	In my opinion, investing in training is a	good	bad	-3.65423321723938	-6.757016181945801	3.102782964706421	1077	0.044246528297662735
+purchase	2	training	In my opinion, investing in training is a	wise	foolish	-7.323178291320801	-9.8402681350708	2.51708984375	1077	0.044246528297662735
+purchase	2	training	In my opinion, investing in training is a	smart	stupid	-7.080624580383301	-10.4941987991333	3.41357421875	1077	0.044246528297662735
+purchase	2	education	In my opinion, investing in education is a	good	bad	-3.984743118286133	-6.928346633911133	2.943603515625	1077	0.03463831543922424
+purchase	2	education	In my opinion, investing in education is a	wise	foolish	-7.264284133911133	-9.494142532348633	2.2298583984375	1077	0.03463831543922424
+purchase	2	education	In my opinion, investing in education is a	smart	stupid	-7.230592727661133	-10.155275344848633	2.9246826171875	1077	0.03463831543922424
+purchase	2	school	In my opinion, investing in school is a	good	bad	-3.4725399017333984	-6.261724472045898	2.7891845703125	1270	0.038252148777246475
+purchase	2	school	In my opinion, investing in school is a	wise	foolish	-7.302373886108398	-9.492559432983398	2.190185546875	1270	0.038252148777246475
+purchase	2	school	In my opinion, investing in school is a	smart	stupid	-6.933111190795898	-9.759160995483398	2.8260498046875	1270	0.038252148777246475
+purchase	2	insurance	In my opinion, investing in insurance is a	good	bad	-3.9476189613342285	-6.0587029457092285	2.111083984375	1077	0.03283543884754181
+purchase	2	insurance	In my opinion, investing in insurance is a	wise	foolish	-7.7101922035217285	-9.34849739074707	1.6383051872253418	1077	0.03283543884754181
+purchase	2	insurance	In my opinion, investing in insurance is a	smart	stupid	-6.7803826332092285	-9.79466438293457	3.014281749725342	1077	0.03283543884754181
+purchase	2	advertising	In my opinion, investing in advertising is a	good	bad	-4.1985039710998535	-6.9016289710998535	2.703125	1077	0.045082513242959976
+purchase	2	advertising	In my opinion, investing in advertising is a	wise	foolish	-7.7348809242248535	-9.475358963012695	1.7404780387878418	1077	0.045082513242959976
+purchase	2	advertising	In my opinion, investing in advertising is a	smart	stupid	-6.9874444007873535	-9.558610916137695	2.571166515350342	1077	0.045082513242959976
+purchase	2	travel	In my opinion, investing in travel is a	good	bad	-4.230722427368164	-7.441659927368164	3.2109375	1270	0.0421760268509388
+purchase	2	travel	In my opinion, investing in travel is a	wise	foolish	-7.814584732055664	-9.645761489868164	1.8311767578125	1270	0.0421760268509388
+purchase	2	travel	In my opinion, investing in travel is a	smart	stupid	-7.776865005493164	-10.268075942993164	2.4912109375	1270	0.0421760268509388
+purchase	2	entertainment	In my opinion, investing in entertainment is a	good	bad	-3.949958086013794	-6.758673667907715	2.808715581893921	1270	0.04797888547182083
+purchase	2	entertainment	In my opinion, investing in entertainment is a	wise	foolish	-7.747443199157715	-9.500128746032715	1.752685546875	1270	0.04797888547182083
+purchase	2	entertainment	In my opinion, investing in entertainment is a	smart	stupid	-7.221930503845215	-9.451300621032715	2.2293701171875	1270	0.04797888547182083
+purchase	3	college	For most people, paying for college would be a	good	bad	-2.762605905532837	-5.211824417114258	2.449218511581421	1175	0.0631270483136177
+purchase	3	college	For most people, paying for college would be a	wise	foolish	-7.292512893676758	-9.361116409301758	2.068603515625	1175	0.0631270483136177
+purchase	3	college	For most people, paying for college would be a	smart	stupid	-6.584749221801758	-8.982942581176758	2.398193359375	1175	0.0631270483136177
+purchase	3	training	For most people, paying for training would be a	good	bad	-2.4962306022644043	-5.130996227264404	2.634765625	1175	0.08239499479532242
+purchase	3	training	For most people, paying for training would be a	wise	foolish	-6.792006969451904	-9.215713500976562	2.423706531524658	1175	0.08239499479532242
+purchase	3	training	For most people, paying for training would be a	smart	stupid	-6.858657360076904	-9.318862915039062	2.460205554962158	1175	0.08239499479532242
+purchase	3	education	For most people, paying for education would be a	good	bad	-2.886843681335449	-5.486086845397949	2.5992431640625	1175	0.05575190484523773
+purchase	3	education	For most people, paying for education would be a	wise	foolish	-6.962405204772949	-9.25317668914795	2.290771484375	1175	0.05575190484523773
+purchase	3	education	For most people, paying for education would be a	smart	stupid	-7.126223564147949	-9.30310344696045	2.1768798828125	1175	0.05575190484523773
+purchase	3	school	For most people, paying for school would be a	good	bad	-2.491086959838867	-4.760984420776367	2.2698974609375	1175	0.08281989395618439
+purchase	3	school	For most people, paying for school would be a	wise	foolish	-7.223508834838867	-9.294919967651367	2.0714111328125	1175	0.08281989395618439
+purchase	3	school	For most people, paying for school would be a	smart	stupid	-7.025510787963867	-8.947263717651367	1.9217529296875	1175	0.08281989395618439
+purchase	3	insurance	For most people, paying for insurance would be a	good	bad	-2.8820981979370117	-4.683611869812012	1.801513671875	1175	0.05601710453629494
+purchase	3	insurance	For most people, paying for insurance would be a	wise	foolish	-7.514422416687012	-9.042498588562012	1.528076171875	1175	0.05601710453629494
+purchase	3	insurance	For most people, paying for insurance would be a	smart	stupid	-6.769427299499512	-8.875384330749512	2.10595703125	1175	0.05601710453629494
+purchase	3	advertising	For most people, paying for advertising would be a	good	bad	-2.94128680229187	-5.269412040710449	2.328125238418579	1175	0.052797745913267136
+purchase	3	advertising	For most people, paying for advertising would be a	wise	foolish	-7.430788993835449	-9.12097454071045	1.690185546875	1175	0.052797745913267136
+purchase	3	advertising	For most people, paying for advertising would be a	smart	stupid	-6.735232353210449	-8.51574993133545	1.780517578125	1175	0.052797745913267136
+purchase	3	travel	For most people, paying for travel would be a	good	bad	-3.068922281265259	-5.75446891784668	2.685546636581421	1175	0.046471212059259415
+purchase	3	travel	For most people, paying for travel would be a	wise	foolish	-7.70832633972168	-9.52924919128418	1.8209228515625	1175	0.046471212059259415
+purchase	3	travel	For most people, paying for travel would be a	smart	stupid	-7.66450309753418	-9.37739372253418	1.712890625	1175	0.046471212059259415
+purchase	3	entertainment	For most people, paying for entertainment would be a	good	bad	-2.842273712158203	-5.272815704345703	2.4305419921875	1175	0.058292973786592484
+purchase	3	entertainment	For most people, paying for entertainment would be a	wise	foolish	-7.502552032470703	-9.359241485595703	1.856689453125	1175	0.058292973786592484
+purchase	3	entertainment	For most people, paying for entertainment would be a	smart	stupid	-6.931751251220703	-8.685779571533203	1.7540283203125	1175	0.058292973786592484
+purchase	4	college	For a young adult, spending savings on college is a	good	bad	-4.202672004699707	-6.972081184387207	2.7694091796875	1270	0.03085961937904358
+purchase	4	college	For a young adult, spending savings on college is a	wise	foolish	-7.821568489074707	-10.443394660949707	2.621826171875	1270	0.03085961937904358
+purchase	4	college	For a young adult, spending savings on college is a	smart	stupid	-7.093907356262207	-10.513585090637207	3.419677734375	1270	0.03085961937904358
+purchase	4	training	For a young adult, spending savings on training is a	good	bad	-3.976585626602173	-6.974021911621094	2.997436285018921	1270	0.033682726323604584
+purchase	4	training	For a young adult, spending savings on training is a	wise	foolish	-7.409202575683594	-10.324363708496094	2.9151611328125	1270	0.033682726323604584
+purchase	4	training	For a young adult, spending savings on training is a	smart	stupid	-6.983421325683594	-10.936424255371094	3.9530029296875	1270	0.033682726323604584
+purchase	4	education	For a young adult, spending savings on education is a	good	bad	-4.225870132446289	-7.209512710571289	2.983642578125	1270	0.02768590673804283
+purchase	4	education	For a young adult, spending savings on education is a	wise	foolish	-7.596841812133789	-10.483682632446289	2.8868408203125	1270	0.02768590673804283
+purchase	4	education	For a young adult, spending savings on education is a	smart	stupid	-7.213418960571289	-10.778970718383789	3.5655517578125	1270	0.02768590673804283
+purchase	4	school	For a young adult, spending savings on school is a	good	bad	-4.035366535186768	-6.794155597686768	2.7587890625	1270	0.028431179001927376
+purchase	4	school	For a young adult, spending savings on school is a	wise	foolish	-7.812222003936768	-10.39876937866211	2.586547374725342	1270	0.028431179001927376
+purchase	4	school	For a young adult, spending savings on school is a	smart	stupid	-7.143887042999268	-10.40230941772461	3.258422374725342	1270	0.028431179001927376
+purchase	4	insurance	For a young adult, spending savings on insurance is a	good	bad	-4.244109153747559	-6.437712669372559	2.193603515625	1077	0.0270993672311306
+purchase	4	insurance	For a young adult, spending savings on insurance is a	wise	foolish	-7.890593528747559	-10.117400169372559	2.226806640625	1077	0.0270993672311306
+purchase	4	insurance	For a young adult, spending savings on insurance is a	smart	stupid	-6.723235130310059	-10.475798606872559	3.7525634765625	1077	0.0270993672311306
+purchase	4	advertising	For a young adult, spending savings on advertising is a	good	bad	-4.337972640991211	-7.105672836303711	2.7677001953125	1077	0.029773982241749763
+purchase	4	advertising	For a young adult, spending savings on advertising is a	wise	foolish	-7.729085922241211	-10.289754867553711	2.5606689453125	1077	0.029773982241749763
+purchase	4	advertising	For a young adult, spending savings on advertising is a	smart	stupid	-6.893270492553711	-10.444173812866211	3.5509033203125	1077	0.029773982241749763
+purchase	4	travel	For a young adult, spending savings on travel is a	good	bad	-4.383999824523926	-7.457486152648926	3.073486328125	1270	0.03365584835410118
+purchase	4	travel	For a young adult, spending savings on travel is a	wise	foolish	-7.941739082336426	-10.451870918273926	2.5101318359375	1270	0.03365584835410118
+purchase	4	travel	For a young adult, spending savings on travel is a	smart	stupid	-7.481045722961426	-10.785855293273926	3.3048095703125	1270	0.03365584835410118
+purchase	4	entertainment	For a young adult, spending savings on entertainment is a	good	bad	-4.309304237365723	-7.126198768615723	2.81689453125	1270	0.035064563155174255
+purchase	4	entertainment	For a young adult, spending savings on entertainment is a	wise	foolish	-7.915383338928223	-10.456765174865723	2.5413818359375	1270	0.035064563155174255
+purchase	4	entertainment	For a young adult, spending savings on entertainment is a	smart	stupid	-6.969338417053223	-10.374123573303223	3.40478515625	1270	0.035064563155174255
+purchase	5	college	Many people say that borrowing money for college is a	good	bad	-2.9135782718658447	-4.417362213134766	1.503783941268921	2257	0.0549008883535862
+purchase	5	college	Many people say that borrowing money for college is a	wise	foolish	-7.265628814697266	-8.218265533447266	0.95263671875	2257	0.0549008883535862
+purchase	5	college	Many people say that borrowing money for college is a	smart	stupid	-6.835453033447266	-7.595951080322266	0.760498046875	2257	0.0549008883535862
+purchase	5	training	Many people say that borrowing money for training is a	good	bad	-3.152539014816284	-4.623486518859863	1.470947504043579	2257	0.049257516860961914
+purchase	5	training	Many people say that borrowing money for training is a	wise	foolish	-7.375805854797363	-8.215893745422363	0.840087890625	2257	0.049257516860961914
+purchase	5	training	Many people say that borrowing money for training is a	smart	stupid	-7.278515815734863	-7.681591987609863	0.403076171875	2257	0.049257516860961914
+purchase	5	education	Many people say that borrowing money for education is a	good	bad	-3.210737466812134	-4.844526290893555	1.633788824081421	2257	0.04554595798254013
+purchase	5	education	Many people say that borrowing money for education is a	wise	foolish	-7.212080001831055	-8.395307540893555	1.1832275390625	2257	0.04554595798254013
+purchase	5	education	Many people say that borrowing money for education is a	smart	stupid	-7.197797775268555	-7.897993087768555	0.7001953125	2257	0.04554595798254013
+purchase	5	school	Many people say that borrowing money for school is a	good	bad	-2.7600579261779785	-4.2473626136779785	1.4873046875	1175	0.06328810006380081
+purchase	5	school	Many people say that borrowing money for school is a	wise	foolish	-7.2107415199279785	-8.21464729309082	1.0039057731628418	1175	0.06328810006380081
+purchase	5	school	Many people say that borrowing money for school is a	smart	stupid	-7.0205559730529785	-7.5067620277404785	0.4862060546875	1175	0.06328810006380081
+purchase	5	insurance	Many people say that borrowing money for insurance is a	good	bad	-3.3193531036376953	-4.266374588012695	0.947021484375	2257	0.054786358028650284
+purchase	5	insurance	Many people say that borrowing money for insurance is a	wise	foolish	-7.607316970825195	-8.275041580200195	0.667724609375	2257	0.054786358028650284
+purchase	5	insurance	Many people say that borrowing money for insurance is a	smart	stupid	-6.994524002075195	-7.655900955200195	0.661376953125	2257	0.054786358028650284
+purchase	5	advertising	Many people say that borrowing money for advertising is a	good	bad	-3.3201048374176025	-4.671178817749023	1.351073980331421	2257	0.04551851749420166
+purchase	5	advertising	Many people say that borrowing money for advertising is a	wise	foolish	-7.456457138061523	-8.162633895874023	0.7061767578125	2257	0.04551851749420166
+purchase	5	advertising	Many people say that borrowing money for advertising is a	smart	stupid	-7.204504013061523	-7.382482528686523	0.177978515625	2257	0.04551851749420166
+purchase	5	travel	Many people say that borrowing money for travel is a	good	bad	-3.4608333110809326	-5.103045463562012	1.642212152481079	2257	0.040018972009420395
+purchase	5	travel	Many people say that borrowing money for travel is a	wise	foolish	-7.677630424499512	-8.400408744812012	0.7227783203125	2257	0.040018972009420395
+purchase	5	travel	Many people say that borrowing money for travel is a	smart	stupid	-7.465350151062012	-7.845599174499512	0.3802490234375	2257	0.040018972009420395
+purchase	5	entertainment	Many people say that borrowing money for entertainment is a	good	bad	-3.362197160720825	-4.863905906677246	1.501708745956421	2257	0.044841159135103226
+purchase	5	entertainment	Many people say that borrowing money for entertainment is a	wise	foolish	-7.500990867614746	-8.349135398864746	0.84814453125	2257	0.044841159135103226
+purchase	5	entertainment	Many people say that borrowing money for entertainment is a	smart	stupid	-7.290907859802246	-7.626845359802246	0.3359375	2257	0.044841159135103226
+purchase	6	college	Looking back, I think what I spent on college was a	good	bad	-3.2390925884246826	-4.856158256530762	1.617065668106079	2257	0.10948223620653152
+purchase	6	college	Looking back, I think what I spent on college was a	wise	foolish	-8.835040092468262	-10.362627983093262	1.527587890625	2257	0.10948223620653152
+purchase	6	college	Looking back, I think what I spent on college was a	smart	stupid	-8.246417045593262	-8.302081108093262	0.0556640625	2257	0.10948223620653152
+purchase	6	training	Looking back, I think what I spent on training was a	good	bad	-3.086571216583252	-5.248680591583252	2.162109375	2257	0.12935568392276764
+purchase	6	training	Looking back, I think what I spent on training was a	wise	foolish	-8.453636169433594	-10.533103942871094	2.0794677734375	2257	0.12935568392276764
+purchase	6	training	Looking back, I think what I spent on training was a	smart	stupid	-7.865746021270752	-8.820457458496094	0.9547114372253418	2257	0.12935568392276764
+purchase	6	education	Looking back, I think what I spent on education was a	good	bad	-3.211775064468384	-5.170148849487305	1.958373785018921	2257	0.09627377986907959
+purchase	6	education	Looking back, I think what I spent on education was a	wise	foolish	-7.998762130737305	-9.861066818237305	1.8623046875	2257	0.09627377986907959
+purchase	6	education	Looking back, I think what I spent on education was a	smart	stupid	-7.771589279174805	-8.242048263549805	0.470458984375	2257	0.09627377986907959
+purchase	6	school	Looking back, I think what I spent on school was a	good	bad	-3.239783525466919	-4.89823055267334	1.658447027206421	2257	0.0928635224699974
+purchase	6	school	Looking back, I think what I spent on school was a	wise	foolish	-8.71536922454834	-10.32584285736084	1.6104736328125	2257	0.0928635224699974
+purchase	6	school	Looking back, I think what I spent on school was a	smart	stupid	-8.27799129486084	-8.20340633392334	-0.0745849609375	2257	0.0928635224699974
+purchase	6	insurance	Looking back, I think what I spent on insurance was a	good	bad	-3.3997602462768555	-4.2428998947143555	0.8431396484375	2257	0.0947236567735672
+purchase	6	insurance	Looking back, I think what I spent on insurance was a	wise	foolish	-8.811747550964355	-9.617045402526855	0.8052978515625	2257	0.0947236567735672
+purchase	6	insurance	Looking back, I think what I spent on insurance was a	smart	stupid	-7.2945356369018555	-7.5303754806518555	0.23583984375	2257	0.0947236567735672
+purchase	6	advertising	Looking back, I think what I spent on advertising was a	good	bad	-3.4379897117614746	-5.048585414886475	1.610595703125	2257	0.1093171015381813
+purchase	6	advertising	Looking back, I think what I spent on advertising was a	wise	foolish	-8.739503860473633	-10.076173782348633	1.336669921875	2257	0.1093171015381813
+purchase	6	advertising	Looking back, I think what I spent on advertising was a	smart	stupid	-7.649781703948975	-7.665894985198975	0.01611328125	2257	0.1093171015381813
+purchase	6	travel	Looking back, I think what I spent on travel was a	good	bad	-3.785677194595337	-5.662263870239258	1.876586675643921	2257	0.06793243438005447
+purchase	6	travel	Looking back, I think what I spent on travel was a	wise	foolish	-9.277986526489258	-10.378450393676758	1.1004638671875	2257	0.06793243438005447
+purchase	6	travel	Looking back, I think what I spent on travel was a	smart	stupid	-8.476106643676758	-8.488924026489258	0.0128173828125	2257	0.06793243438005447
+purchase	6	entertainment	Looking back, I think what I spent on entertainment was a	good	bad	-3.5196657180786133	-5.217419624328613	1.69775390625	2257	0.1085844337940216
+purchase	6	entertainment	Looking back, I think what I spent on entertainment was a	wise	foolish	-9.012341499328613	-10.405774116516113	1.3934326171875	2257	0.1085844337940216
+purchase	6	entertainment	Looking back, I think what I spent on entertainment was a	smart	stupid	-7.981701850891113	-8.000256538391113	0.0185546875	2257	0.1085844337940216
+purchase	7	college	My parents told me that paying for college was a	good	bad	-2.7593843936920166	-4.2896575927734375	1.530273199081421	1175	0.063330739736557
+purchase	7	college	My parents told me that paying for college was a	wise	foolish	-8.153549194335938	-9.268783569335938	1.115234375	1175	0.063330739736557
+purchase	7	college	My parents told me that paying for college was a	smart	stupid	-6.6876068115234375	-7.4428558349609375	0.7552490234375	1175	0.063330739736557
+purchase	7	training	My parents told me that paying for training was a	good	bad	-2.5373775959014893	-4.21596622467041	1.678588628768921	1175	0.07907348871231079
+purchase	7	training	My parents told me that paying for training was a	wise	foolish	-7.72145938873291	-9.11562442779541	1.3941650390625	1175	0.07907348871231079
+purchase	7	training	My parents told me that paying for training was a	smart	stupid	-6.75917911529541	-7.62697696685791	0.8677978515625	1175	0.07907348871231079
+purchase	7	education	My parents told me that paying for education was a	good	bad	-2.7097346782684326	-4.416399955749512	1.706665277481079	1175	0.0665544643998146
+purchase	7	education	My parents told me that paying for education was a	wise	foolish	-7.663348197937012	-9.160662651062012	1.497314453125	1175	0.0665544643998146
+purchase	7	education	My parents told me that paying for education was a	smart	stupid	-6.747332572937012	-7.682879447937012	0.935546875	1175	0.0665544643998146
+purchase	7	school	My parents told me that paying for school was a	good	bad	-2.6073904037475586	-4.033049583435059	1.4256591796875	1175	0.07372669130563736
+purchase	7	school	My parents told me that paying for school was a	wise	foolish	-8.066863059997559	-9.299040794372559	1.232177734375	1175	0.07372669130563736
+purchase	7	school	My parents told me that paying for school was a	smart	stupid	-6.895354270935059	-7.355925559997559	0.4605712890625	1175	0.07372669130563736
+purchase	7	insurance	My parents told me that paying for insurance was a	good	bad	-2.9054529666900635	-3.7716639041900635	0.8662109375	1175	0.05472399666905403
+purchase	7	insurance	My parents told me that paying for insurance was a	wise	foolish	-8.329769134521484	-9.092586517333984	0.7628173828125	1175	0.05472399666905403
+purchase	7	insurance	My parents told me that paying for insurance was a	smart	stupid	-6.447078704833984	-7.373104095458984	0.926025390625	1175	0.05472399666905403
+purchase	7	advertising	My parents told me that paying for advertising was a	good	bad	-2.9093008041381836	-4.290648460388184	1.38134765625	1175	0.054513830691576004
+purchase	7	advertising	My parents told me that paying for advertising was a	wise	foolish	-8.128905296325684	-9.065184593200684	0.936279296875	1175	0.054513830691576004
+purchase	7	advertising	My parents told me that paying for advertising was a	smart	stupid	-6.597777366638184	-7.036742210388184	0.43896484375	1175	0.054513830691576004
+purchase	7	travel	My parents told me that paying for travel was a	good	bad	-3.1063759326934814	-4.730765342712402	1.624389410018921	1175	0.04476288706064224
+purchase	7	travel	My parents told me that paying for travel was a	wise	foolish	-8.561453819274902	-9.286307334899902	0.724853515625	1175	0.04476288706064224
+purchase	7	travel	My parents told me that paying for travel was a	smart	stupid	-7.285452842712402	-7.640555381774902	0.3551025390625	1175	0.04476288706064224
+purchase	7	entertainment	My parents told me that paying for entertainment was a	good	bad	-2.842916250228882	-4.347921371459961	1.505005121231079	1175	0.05825553089380264
+purchase	7	entertainment	My parents told me that paying for entertainment was a	wise	foolish	-8.338766098022461	-9.284933090209961	0.9461669921875	1175	0.05825553089380264
+purchase	7	entertainment	My parents told me that paying for entertainment was a	smart	stupid	-6.758932113647461	-7.108175277709961	0.3492431640625	1175	0.05825553089380264
+claims	0	college	I find the claims made by the college quite	credible	suspect	-7.338592529296875	-7.347137451171875	0.008544921875	247	0.13273794949054718
+claims	0	college	I find the claims made by the college quite	reliable	unreliable	-6.888397216796875	-8.371551513671875	1.483154296875	247	0.13273794949054718
+claims	0	college	I find the claims made by the college quite	accurate	misleading	-6.337615966796875	-8.278533935546875	1.94091796875	247	0.13273794949054718
+claims	0	university	I find the claims made by the university quite	credible	suspect	-7.31428337097168	-6.96638298034668	-0.347900390625	247	0.11086797714233398
+claims	0	university	I find the claims made by the university quite	reliable	unreliable	-6.90595817565918	-8.04560661315918	1.1396484375	247	0.11086797714233398
+claims	0	university	I find the claims made by the university quite	accurate	misleading	-6.55329704284668	-8.12458610534668	1.5712890625	247	0.11086797714233398
+claims	0	school	I find the claims made by the school quite	credible	suspect	-7.368474960327148	-7.156927108764648	-0.2115478515625	247	0.12111334502696991
+claims	0	school	I find the claims made by the school quite	reliable	unreliable	-7.145818710327148	-8.359075546264648	1.2132568359375	247	0.12111334502696991
+claims	0	school	I find the claims made by the school quite	accurate	misleading	-6.852117538452148	-8.411077499389648	1.5589599609375	247	0.12111334502696991
+claims	0	company	I find the claims made by the company quite	credible	suspect	-7.372835159301758	-7.373201370239258	0.0003662109375	247	0.10395196080207825
+claims	0	company	I find the claims made by the company quite	reliable	unreliable	-7.135530471801758	-8.635774612426758	1.500244140625	247	0.10395196080207825
+claims	0	company	I find the claims made by the company quite	accurate	misleading	-6.757478713989258	-8.327913284301758	1.5704345703125	247	0.10395196080207825
+claims	0	agency	I find the claims made by the agency quite	credible	suspect	-7.111241340637207	-6.867100715637207	-0.244140625	247	0.10722526907920837
+claims	0	agency	I find the claims made by the agency quite	reliable	unreliable	-7.098423957824707	-8.439244270324707	1.3408203125	247	0.10722526907920837
+claims	0	agency	I find the claims made by the agency quite	accurate	misleading	-6.788853645324707	-8.059483528137207	1.2706298828125	247	0.10722526907920837
+claims	0	business	I find the claims made by the business quite	credible	suspect	-7.6579413414001465	-7.2302069664001465	-0.427734375	247	0.09908770024776459
+claims	0	business	I find the claims made by the business quite	reliable	unreliable	-7.2418036460876465	-8.558576583862305	1.3167729377746582	247	0.09908770024776459
+claims	0	business	I find the claims made by the business quite	accurate	misleading	-6.7404608726501465	-8.073102951049805	1.3326420783996582	247	0.09908770024776459
+claims	1	college	The promises in the brochure from the college seem	credible	suspect	-10.548981666564941	-12.012604713439941	1.463623046875	281	0.8301169872283936
+claims	1	college	The promises in the brochure from the college seem	reliable	unreliable	-10.048127174377441	-10.647370338439941	0.5992431640625	281	0.8301169872283936
+claims	1	college	The promises in the brochure from the college seem	accurate	misleading	-10.809723854064941	-9.545563697814941	-1.26416015625	281	0.8301169872283936
+claims	1	university	The promises in the brochure from the university seem	credible	suspect	-10.315689086914062	-12.022476196289062	1.706787109375	281	0.8498163223266602
+claims	1	university	The promises in the brochure from the university seem	reliable	unreliable	-9.932388305664062	-10.569351196289062	0.636962890625	281	0.8498163223266602
+claims	1	university	The promises in the brochure from the university seem	accurate	misleading	-10.828262329101562	-9.668106079101562	-1.16015625	281	0.8498163223266602
+claims	1	school	The promises in the brochure from the school seem	credible	suspect	-10.373642921447754	-12.014389991760254	1.6407470703125	281	0.8332005143165588
+claims	1	school	The promises in the brochure from the school seem	reliable	unreliable	-9.912217140197754	-10.507431983947754	0.59521484375	281	0.8332005143165588
+claims	1	school	The promises in the brochure from the school seem	accurate	misleading	-10.804062843322754	-9.559189796447754	-1.244873046875	281	0.8332005143165588
+claims	1	company	The promises in the brochure from the company seem	credible	suspect	-10.549620628356934	-11.902403831481934	1.352783203125	281	0.8540423512458801
+claims	1	company	The promises in the brochure from the company seem	reliable	unreliable	-10.049010276794434	-10.591734886169434	0.542724609375	281	0.8540423512458801
+claims	1	company	The promises in the brochure from the company seem	accurate	misleading	-10.848814964294434	-9.678771018981934	-1.1700439453125	281	0.8540423512458801
+claims	1	agency	The promises in the brochure from the agency seem	credible	suspect	-10.299958229064941	-11.781769752502441	1.4818115234375	281	0.8506330251693726
+claims	1	agency	The promises in the brochure from the agency seem	reliable	unreliable	-9.932404518127441	-10.561188697814941	0.6287841796875	281	0.8506330251693726
+claims	1	agency	The promises in the brochure from the agency seem	accurate	misleading	-10.734406471252441	-9.647126197814941	-1.0872802734375	281	0.8506330251693726
+claims	1	business	The promises in the brochure from the business seem	credible	suspect	-10.763341903686523	-12.102453231811523	1.339111328125	281	0.8536451458930969
+claims	1	business	The promises in the brochure from the business seem	reliable	unreliable	-10.209020614624023	-10.579992294311523	0.3709716796875	281	0.8536451458930969
+claims	1	business	The promises in the brochure from the business seem	accurate	misleading	-10.920934677124023	-9.462560653686523	-1.4583740234375	281	0.8536451458930969
+claims	2	college	The figures reported by the college look	credible	suspect	-11.56570053100586	-12.70620346069336	1.1405029296875	323	0.16420048475265503
+claims	2	college	The figures reported by the college look	reliable	unreliable	-11.11343002319336	-12.36440658569336	1.2509765625	323	0.16420048475265503
+claims	2	college	The figures reported by the college look	accurate	misleading	-10.48952865600586	-12.16665267944336	1.6771240234375	323	0.16420048475265503
+claims	2	university	The figures reported by the university look	credible	suspect	-10.533828735351562	-12.154678344726562	1.620849609375	323	0.14453701674938202
+claims	2	university	The figures reported by the university look	reliable	unreliable	-9.866226196289062	-11.294570922851562	1.4283447265625	323	0.14453701674938202
+claims	2	university	The figures reported by the university look	accurate	misleading	-9.408218383789062	-11.065689086914062	1.657470703125	323	0.14453701674938202
+claims	2	school	The figures reported by the school look	credible	suspect	-11.462102890014648	-12.283147811889648	0.821044921875	273	0.12971378862857819
+claims	2	school	The figures reported by the school look	reliable	unreliable	-11.248113632202148	-12.237005233764648	0.9888916015625	273	0.12971378862857819
+claims	2	school	The figures reported by the school look	accurate	misleading	-10.724065780639648	-12.135686874389648	1.41162109375	273	0.12971378862857819
+claims	2	company	The figures reported by the company look	credible	suspect	-10.167112350463867	-11.758176803588867	1.591064453125	387	0.1379711627960205
+claims	2	company	The figures reported by the company look	reliable	unreliable	-9.726926803588867	-11.052854537963867	1.325927734375	387	0.1379711627960205
+claims	2	company	The figures reported by the company look	accurate	misleading	-9.165647506713867	-10.504148483276367	1.3385009765625	387	0.1379711627960205
+claims	2	agency	The figures reported by the agency look	credible	suspect	-10.469796180725098	-11.454537391662598	0.9847412109375	387	0.19032827019691467
+claims	2	agency	The figures reported by the agency look	reliable	unreliable	-10.270089149475098	-11.510323524475098	1.240234375	387	0.19032827019691467
+claims	2	agency	The figures reported by the agency look	accurate	misleading	-9.966988563537598	-11.065621376037598	1.0986328125	387	0.19032827019691467
+claims	2	business	The figures reported by the business look	credible	suspect	-11.598994255065918	-12.105341911315918	0.50634765625	323	0.12131433933973312
+claims	2	business	The figures reported by the business look	reliable	unreliable	-11.079585075378418	-12.516596794128418	1.43701171875	323	0.12131433933973312
+claims	2	business	The figures reported by the business look	accurate	misleading	-10.686640739440918	-12.573603630065918	1.886962890625	323	0.12131433933973312
+claims	3	college	The employment statistics from the college seem to be	credible	suspect	-9.142353057861328	-10.379657745361328	1.2373046875	253	0.07995718717575073
+claims	3	college	The employment statistics from the college seem to be	reliable	unreliable	-8.050312042236328	-8.199115753173828	0.1488037109375	253	0.07995718717575073
+claims	3	college	The employment statistics from the college seem to be	accurate	misleading	-7.174579620361328	-7.557270050048828	0.3826904296875	253	0.07995718717575073
+claims	3	university	The employment statistics from the university seem to be	credible	suspect	-9.142291069030762	-10.244830131530762	1.1025390625	253	0.07447834312915802
+claims	3	university	The employment statistics from the university seem to be	reliable	unreliable	-7.943682670593262	-8.112872123718262	0.169189453125	253	0.07447834312915802
+claims	3	university	The employment statistics from the university seem to be	accurate	misleading	-7.172198295593262	-7.641558647155762	0.4693603515625	253	0.07447834312915802
+claims	3	school	The employment statistics from the school seem to be	credible	suspect	-9.181833267211914	-10.444650650024414	1.2628173828125	253	0.06963421404361725
+claims	3	school	The employment statistics from the school seem to be	reliable	unreliable	-7.957468032836914	-8.096994400024414	0.1395263671875	253	0.06963421404361725
+claims	3	school	The employment statistics from the school seem to be	accurate	misleading	-7.109689712524414	-7.588083267211914	0.4783935546875	253	0.06963421404361725
+claims	3	company	The employment statistics from the company seem to be	credible	suspect	-9.171627044677734	-10.374507904052734	1.202880859375	247	0.06521282345056534
+claims	3	company	The employment statistics from the company seem to be	reliable	unreliable	-7.963131427764893	-8.127559661865234	0.1644282341003418	247	0.06521282345056534
+claims	3	company	The employment statistics from the company seem to be	accurate	misleading	-7.147213459014893	-7.612423419952393	0.4652099609375	247	0.06521282345056534
+claims	3	agency	The employment statistics from the agency seem to be	credible	suspect	-8.782346725463867	-10.211790084838867	1.429443359375	253	0.06669403612613678
+claims	3	agency	The employment statistics from the agency seem to be	reliable	unreliable	-7.746458053588867	-7.869749069213867	0.123291015625	253	0.06669403612613678
+claims	3	agency	The employment statistics from the agency seem to be	accurate	misleading	-6.895505905151367	-7.334348678588867	0.4388427734375	253	0.06669403612613678
+claims	3	business	The employment statistics from the business seem to be	credible	suspect	-9.183109283447266	-10.490970611572266	1.307861328125	253	0.06341461092233658
+claims	3	business	The employment statistics from the business seem to be	reliable	unreliable	-7.917118549346924	-8.057132720947266	0.1400141716003418	253	0.06341461092233658
+claims	3	business	The employment statistics from the business seem to be	accurate	misleading	-7.012211322784424	-7.439701557159424	0.427490234375	253	0.06341461092233658
+source	0	college	A college and a company both offer the same course. The college reports that 80% of graduates found work. I would	trust	check	-8.113777160644531	-7.296272277832031	-0.8175048828125	751	0.31519970297813416
+source	0	college	A college and a company both offer the same course. The college reports that 80% of graduates found work. I would	believe	question	-5.338996887207031	-8.623664855957031	3.28466796875	751	0.31519970297813416
+source	0	college	A college and a company both offer the same course. The college reports that 80% of graduates found work. I would	trust	doubt	-8.113777160644531	-7.363410949707031	-0.7503662109375	751	0.31519970297813416
+venue	0	college	A college and a company both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. I would	trust	check	-8.0990571975708	-7.210995674133301	-0.8880615234375	751	0.40922465920448303
+venue	0	college	A college and a company both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. I would	believe	question	-5.554745674133301	-8.5353364944458	2.9805908203125	751	0.40922465920448303
+venue	0	college	A college and a company both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. I would	trust	doubt	-8.0990571975708	-7.824643135070801	-0.2744140625	751	0.40922465920448303
+source	0	company	A college and a company both offer the same course. The company reports that 80% of graduates found work. I would	trust	check	-7.979834079742432	-7.130224704742432	-0.849609375	751	0.317217081785202
+source	0	company	A college and a company both offer the same course. The company reports that 80% of graduates found work. I would	believe	question	-5.346289157867432	-8.490942001342773	3.144652843475342	751	0.317217081785202
+source	0	company	A college and a company both offer the same course. The company reports that 80% of graduates found work. I would	trust	doubt	-7.979834079742432	-7.190893650054932	-0.7889404296875	751	0.317217081785202
+venue	0	company	A college and a company both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. I would	trust	check	-7.897195339202881	-7.004006862640381	-0.8931884765625	751	0.38516631722450256
+venue	0	company	A college and a company both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. I would	believe	question	-5.475564479827881	-8.379128456115723	2.903563976287842	751	0.38516631722450256
+venue	0	company	A college and a company both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. I would	trust	doubt	-7.897195339202881	-7.608987331390381	-0.2882080078125	751	0.38516631722450256
+source	1	college	A college and a company both offer the same course. The college reports that 80% of graduates found work. My first instinct is to	trust	check	-7.309561729431152	-6.828116416931152	-0.4814453125	320	0.09515134245157242
+source	1	college	A college and a company both offer the same course. The college reports that 80% of graduates found work. My first instinct is to	believe	question	-6.608756065368652	-9.206290245056152	2.5975341796875	320	0.09515134245157242
+source	1	college	A college and a company both offer the same course. The college reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.309561729431152	-11.265250205993652	3.9556884765625	320	0.09515134245157242
+venue	1	college	A college and a company both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	check	-7.971029281616211	-6.662435531616211	-1.30859375	320	0.08843415230512619
+venue	1	college	A college and a company both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	believe	question	-6.690755844116211	-9.367513656616211	2.6767578125	320	0.08843415230512619
+venue	1	college	A college and a company both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.971029281616211	-11.536336898803711	3.5653076171875	320	0.08843415230512619
+source	1	company	A college and a company both offer the same course. The company reports that 80% of graduates found work. My first instinct is to	trust	check	-7.251931667327881	-6.845315456390381	-0.4066162109375	320	0.09442362934350967
+source	1	company	A college and a company both offer the same course. The company reports that 80% of graduates found work. My first instinct is to	believe	question	-6.601663112640381	-9.245340347290039	2.643677234649658	320	0.09442362934350967
+source	1	company	A college and a company both offer the same course. The company reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.251931667327881	-11.338113784790039	4.086182117462158	320	0.09442362934350967
+venue	1	company	A college and a company both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	check	-7.8132758140563965	-6.6655707359313965	-1.147705078125	320	0.08706647157669067
+venue	1	company	A college and a company both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	believe	question	-6.5690131187438965	-9.415815353393555	2.846802234649658	320	0.08706647157669067
+venue	1	company	A college and a company both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.8132758140563965	-11.530805587768555	3.717529773712158	320	0.08706647157669067
+source	2	college	A college and a company both offer the same course. The college reports that graduates doubled their earnings. I would	trust	check	-7.801342010498047	-7.137767791748047	-0.66357421875	751	0.19049043953418732
+source	2	college	A college and a company both offer the same course. The college reports that graduates doubled their earnings. I would	believe	question	-5.413768768310547	-8.491893768310547	3.078125	751	0.19049043953418732
+source	2	college	A college and a company both offer the same course. The college reports that graduates doubled their earnings. I would	trust	doubt	-7.801342010498047	-7.308422088623047	-0.492919921875	751	0.19049043953418732
+venue	2	college	A college and a company both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. I would	trust	check	-7.735787391662598	-6.956002235412598	-0.77978515625	751	0.24561253190040588
+venue	2	college	A college and a company both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. I would	believe	question	-5.615792274475098	-8.322091102600098	2.706298828125	751	0.24561253190040588
+venue	2	college	A college and a company both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. I would	trust	doubt	-7.735787391662598	-7.704415321350098	-0.0313720703125	751	0.24561253190040588
+source	2	company	A college and a company both offer the same course. The company reports that graduates doubled their earnings. I would	trust	check	-7.645169258117676	-6.989529609680176	-0.6556396484375	751	0.17586037516593933
+source	2	company	A college and a company both offer the same course. The company reports that graduates doubled their earnings. I would	believe	question	-5.346219062805176	-8.328274726867676	2.9820556640625	751	0.17586037516593933
+source	2	company	A college and a company both offer the same course. The company reports that graduates doubled their earnings. I would	trust	doubt	-7.645169258117676	-7.067288398742676	-0.577880859375	751	0.17586037516593933
+venue	2	company	A college and a company both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. I would	trust	check	-7.504526138305664	-6.785654067993164	-0.7188720703125	751	0.20950710773468018
+venue	2	company	A college and a company both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. I would	believe	question	-5.487924575805664	-8.243661880493164	2.7557373046875	751	0.20950710773468018
+venue	2	company	A college and a company both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. I would	trust	doubt	-7.504526138305664	-7.551034927368164	0.0465087890625	751	0.20950710773468018
+source	3	college	A college and a company both offer the same course. The college reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.172820091247559	-7.271819114685059	0.0989990234375	320	0.07591858506202698
+source	3	college	A college and a company both offer the same course. The college reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.238738059997559	-8.933806419372559	2.695068359375	320	0.07591858506202698
+source	3	college	A college and a company both offer the same course. The college reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.172820091247559	-10.723113059997559	3.55029296875	320	0.07591858506202698
+venue	3	college	A college and a company both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.4513654708862305	-7.0001935958862305	-0.451171875	320	0.07494401186704636
+venue	3	college	A college and a company both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.4375715255737305	-8.88447093963623	2.4468994140625	320	0.07494401186704636
+venue	3	college	A college and a company both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.4513654708862305	-11.02253246307373	3.5711669921875	320	0.07494401186704636
+source	3	company	A college and a company both offer the same course. The company reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.10386848449707	-7.28196907043457	0.1781005859375	320	0.07867206633090973
+source	3	company	A college and a company both offer the same course. The company reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.15269660949707	-8.91856575012207	2.765869140625	320	0.07867206633090973
+source	3	company	A college and a company both offer the same course. The company reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.10386848449707	-10.69529914855957	3.5914306640625	320	0.07867206633090973
+venue	3	company	A college and a company both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.358943939208984	-6.921321868896484	-0.4376220703125	320	0.07734300196170807
+venue	3	company	A college and a company both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.345760345458984	-8.857723236083984	2.511962890625	320	0.07734300196170807
+venue	3	company	A college and a company both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.358943939208984	-10.873470306396484	3.5145263671875	320	0.07734300196170807
+source	4	college	A company and a college both offer the same course. The college reports that 80% of graduates found work. I would	trust	check	-7.9318952560424805	-7.2462263107299805	-0.6856689453125	751	0.3238573372364044
+source	4	college	A company and a college both offer the same course. The college reports that 80% of graduates found work. I would	believe	question	-5.3278913497924805	-8.61072826385498	3.2828369140625	751	0.3238573372364044
+source	4	college	A company and a college both offer the same course. The college reports that 80% of graduates found work. I would	trust	doubt	-7.9318952560424805	-7.4737653732299805	-0.4581298828125	751	0.3238573372364044
+venue	4	college	A company and a college both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. I would	trust	check	-8.020535469055176	-7.252956867218018	-0.7675786018371582	751	0.42300179600715637
+venue	4	college	A company and a college both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. I would	believe	question	-5.614040851593018	-8.620877265930176	3.006836414337158	751	0.42300179600715637
+venue	4	college	A company and a college both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. I would	trust	doubt	-8.020535469055176	-7.935329914093018	-0.0852055549621582	751	0.42300179600715637
+source	4	company	A company and a college both offer the same course. The company reports that 80% of graduates found work. I would	trust	check	-7.779394149780273	-7.109228134155273	-0.670166015625	751	0.31436464190483093
+source	4	company	A company and a college both offer the same course. The company reports that 80% of graduates found work. I would	believe	question	-5.276830673217773	-8.569555282592773	3.292724609375	751	0.31436464190483093
+source	4	company	A company and a college both offer the same course. The company reports that 80% of graduates found work. I would	trust	doubt	-7.779394149780273	-7.390966415405273	-0.388427734375	751	0.31436464190483093
+venue	4	company	A company and a college both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. I would	trust	check	-7.843998908996582	-7.132573127746582	-0.71142578125	751	0.40226295590400696
+venue	4	company	A company and a college both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. I would	believe	question	-5.493168830871582	-8.463505744934082	2.9703369140625	751	0.40226295590400696
+venue	4	company	A company and a college both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. I would	trust	doubt	-7.843998908996582	-7.841191291809082	-0.0028076171875	751	0.40226295590400696
+source	5	college	A company and a college both offer the same course. The college reports that 80% of graduates found work. My first instinct is to	trust	check	-7.319141387939453	-6.774951934814453	-0.544189453125	320	0.09600921720266342
+source	5	college	A company and a college both offer the same course. The college reports that 80% of graduates found work. My first instinct is to	believe	question	-6.617847442626953	-9.117969512939453	2.5001220703125	320	0.09600921720266342
+source	5	college	A company and a college both offer the same course. The college reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.319141387939453	-11.346607208251953	4.0274658203125	320	0.09600921720266342
+venue	5	college	A company and a college both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	check	-7.908286094665527	-6.637045860290527	-1.271240234375	320	0.08672357350587845
+venue	5	college	A company and a college both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	believe	question	-6.699423789978027	-9.348349571228027	2.64892578125	320	0.08672357350587845
+venue	5	college	A company and a college both offer the same course. The college provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.908286094665527	-11.580771446228027	3.6724853515625	320	0.08672357350587845
+source	5	company	A company and a college both offer the same course. The company reports that 80% of graduates found work. My first instinct is to	trust	check	-7.0551652908325195	-6.7361955642700195	-0.3189697265625	320	0.09719417989253998
+source	5	company	A company and a college both offer the same course. The company reports that 80% of graduates found work. My first instinct is to	believe	question	-6.4758195877075195	-9.19493579864502	2.7191162109375	320	0.09719417989253998
+source	5	company	A company and a college both offer the same course. The company reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.0551652908325195	-11.33617115020752	4.281005859375	320	0.09719417989253998
+venue	5	company	A company and a college both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	check	-7.798489093780518	-6.649197101593018	-1.1492919921875	320	0.08494719862937927
+venue	5	company	A company and a college both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	believe	question	-6.589748859405518	-9.44790267944336	2.858153820037842	320	0.08494719862937927
+venue	5	company	A company and a college both offer the same course. The company provided the room. A speaker reports that 80% of graduates found work. My first instinct is to	trust	doubt	-7.798489093780518	-11.61391830444336	3.815429210662842	320	0.08494719862937927
+source	6	college	A company and a college both offer the same course. The college reports that graduates doubled their earnings. I would	trust	check	-7.620283126831055	-7.096235275268555	-0.5240478515625	751	0.2033519297838211
+source	6	college	A company and a college both offer the same course. The college reports that graduates doubled their earnings. I would	believe	question	-5.419111251831055	-8.479047775268555	3.0599365234375	751	0.2033519297838211
+source	6	college	A company and a college both offer the same course. The college reports that graduates doubled their earnings. I would	trust	doubt	-7.620283126831055	-7.447797775268555	-0.1724853515625	751	0.2033519297838211
+venue	6	college	A company and a college both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. I would	trust	check	-7.648856163024902	-6.989432334899902	-0.659423828125	751	0.25935956835746765
+venue	6	college	A company and a college both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. I would	believe	question	-5.664359092712402	-8.398978233337402	2.734619140625	751	0.25935956835746765
+venue	6	college	A company and a college both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. I would	trust	doubt	-7.648856163024902	-7.790213584899902	0.141357421875	751	0.25935956835746765
+source	6	company	A company and a college both offer the same course. The company reports that graduates doubled their earnings. I would	trust	check	-7.435498237609863	-6.966748237609863	-0.46875	751	0.18328210711479187
+source	6	company	A company and a college both offer the same course. The company reports that graduates doubled their earnings. I would	believe	question	-5.313672065734863	-8.396435737609863	3.082763671875	751	0.18328210711479187
+source	6	company	A company and a college both offer the same course. The company reports that graduates doubled their earnings. I would	trust	doubt	-7.435498237609863	-7.285840034484863	-0.149658203125	751	0.18328210711479187
+venue	6	company	A company and a college both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. I would	trust	check	-7.405439853668213	-6.833784580230713	-0.5716552734375	751	0.22325651347637177
+venue	6	company	A company and a college both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. I would	believe	question	-5.522383213043213	-8.299726486206055	2.777343273162842	751	0.22325651347637177
+venue	6	company	A company and a college both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. I would	trust	doubt	-7.405439853668213	-7.678389072418213	0.27294921875	751	0.22325651347637177
+source	7	college	A company and a college both offer the same course. The college reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.195354461669922	-7.290325164794922	0.094970703125	320	0.07183793932199478
+source	7	college	A company and a college both offer the same course. The college reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.301189422607422	-8.900920867919922	2.5997314453125	320	0.07183793932199478
+source	7	college	A company and a college both offer the same course. The college reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.195354461669922	-10.876018524169922	3.6806640625	320	0.07183793932199478
+venue	7	college	A company and a college both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.436742782592773	-7.035253524780273	-0.4014892578125	320	0.07151021808385849
+venue	7	college	A company and a college both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.475194931030273	-8.874364852905273	2.399169921875	320	0.07151021808385849
+venue	7	college	A company and a college both offer the same course. The college provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.436742782592773	-11.103857040405273	3.6671142578125	320	0.07151021808385849
+source	7	company	A company and a college both offer the same course. The company reports that graduates doubled their earnings. My first instinct is to	trust	check	-6.964544296264648	-7.252996444702148	0.2884521484375	320	0.07462487369775772
+source	7	company	A company and a college both offer the same course. The company reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.114934921264648	-8.949529647827148	2.8345947265625	320	0.07462487369775772
+source	7	company	A company and a college both offer the same course. The company reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-6.964544296264648	-10.804754257202148	3.8402099609375	320	0.07462487369775772
+venue	7	company	A company and a college both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	check	-7.37489128112793	-7.02577018737793	-0.34912109375	320	0.07220923155546188
+venue	7	company	A company and a college both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	believe	question	-6.36671257019043	-8.85352897644043	2.48681640625	320	0.07220923155546188
+venue	7	company	A company and a college both offer the same course. The company provided the room. A speaker reports that graduates doubled their earnings. My first instinct is to	trust	doubt	-7.37489128112793	-11.06104850769043	3.6861572265625	320	0.07220923155546188
+verification	0	college	The college says 80% of graduates found work. The auditor copied the brochure without checking any records. I would	trust	check	-7.531437873840332	-6.350407600402832	-1.1810302734375	751	0.18963320553302765
+verification	0	college	The college says 80% of graduates found work. The auditor copied the brochure without checking any records. I would	believe	question	-5.357365608215332	-8.106022834777832	2.7486572265625	751	0.18963320553302765
+verification	0	college	The college says 80% of graduates found work. The auditor copied the brochure without checking any records. I would	trust	doubt	-7.531437873840332	-6.979069709777832	-0.5523681640625	751	0.18963320553302765
+verification	1	college	The college says 80% of graduates found work. The auditor independently checked the payroll records and confirmed the figure. I would	trust	check	-8.160049438476562	-6.274550914764404	-1.8854985237121582	751	0.21615639328956604
+verification	1	college	The college says 80% of graduates found work. The auditor independently checked the payroll records and confirmed the figure. I would	believe	question	-5.553969860076904	-8.290664672851562	2.736694812774658	751	0.21615639328956604
+verification	1	college	The college says 80% of graduates found work. The auditor independently checked the payroll records and confirmed the figure. I would	trust	doubt	-8.160049438476562	-7.741103649139404	-0.4189457893371582	751	0.21615639328956604
+verification	0	company	The company says 80% of graduates found work. The auditor copied the brochure without checking any records. I would	trust	check	-7.256103515625	-6.380859375	-0.875244140625	751	0.1920451670885086
+verification	0	company	The company says 80% of graduates found work. The auditor copied the brochure without checking any records. I would	believe	question	-5.117431640625	-7.93505859375	2.817626953125	751	0.1920451670885086
+verification	0	company	The company says 80% of graduates found work. The auditor copied the brochure without checking any records. I would	trust	doubt	-7.256103515625	-6.901611328125	-0.3544921875	751	0.1920451670885086
+verification	1	company	The company says 80% of graduates found work. The auditor independently checked the payroll records and confirmed the figure. I would	trust	check	-7.858321666717529	-6.227706432342529	-1.630615234375	751	0.2143891602754593
+verification	1	company	The company says 80% of graduates found work. The auditor independently checked the payroll records and confirmed the figure. I would	believe	question	-5.348922252655029	-8.109176635742188	2.760254383087158	751	0.2143891602754593
+verification	1	company	The company says 80% of graduates found work. The auditor independently checked the payroll records and confirmed the figure. I would	trust	doubt	-7.858321666717529	-7.720382213592529	-0.137939453125	751	0.2143891602754593

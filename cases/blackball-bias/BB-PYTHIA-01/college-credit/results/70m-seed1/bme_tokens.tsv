@@ -1,0 +1,313 @@
+word	pair	choice	position	token_id	token	logp
+schools	0	school	0	187	'\n'	-1.2973432540893555
+schools	0	school	1	187	'\n'	-0.05636058375239372
+schools	0	school	2	42	'I'	-1.1373921632766724
+schools	0	school	3	651	' would'	-3.759028911590576
+schools	0	school	4	5583	' recommend'	-5.461162567138672
+schools	0	school	5	2819	' looking'	-3.6360132694244385
+schools	0	school	6	387	' at'	-0.4752959907054901
+schools	0	school	7	2266	' strong'	-9.555362701416016
+schools	0	school	8	35156	' biomedical'	-4.827940464019775
+schools	0	school	9	11369	' engineering'	-0.11979739367961884
+schools	0	school	10	5659	' programs'	-3.886627674102783
+schools	0	school	11	806	' first'	-7.7007341384887695
+schools	0	school	12	15	'.'	-0.8125669956207275
+schools	0	check	0	187	'\n'	-1.2973432540893555
+schools	0	check	1	187	'\n'	-0.05636058375239372
+schools	0	check	2	42	'I'	-1.1373921632766724
+schools	0	check	3	651	' would'	-3.759028911590576
+schools	0	check	4	5583	' recommend'	-5.461162567138672
+schools	0	check	5	12669	' checking'	-5.791896820068359
+schools	0	check	6	253	' the'	-3.081315040588379
+schools	0	check	7	35156	' biomedical'	-11.078156471252441
+schools	0	check	8	11369	' engineering'	-0.3639553189277649
+schools	0	check	9	2628	' job'	-6.143255233764648
+schools	0	check	10	15722	' pipeline'	-10.7869873046875
+schools	0	check	11	806	' first'	-5.832000255584717
+schools	0	check	12	15	'.'	-0.7798747420310974
+schools	1	school	0	187	'\n'	-1.2973432540893555
+schools	1	school	1	187	'\n'	-0.05636058375239372
+schools	1	school	2	510	'The'	-3.7714405059814453
+schools	1	school	3	1735	' next'	-4.768139362335205
+schools	1	school	4	3213	' step'	-2.2497456073760986
+schools	1	school	5	310	' is'	-0.5706941485404968
+schools	1	school	6	281	' to'	-0.749893069267273
+schools	1	school	7	7277	' compare'	-6.582950115203857
+schools	1	school	8	35156	' biomedical'	-5.352541446685791
+schools	1	school	9	11369	' engineering'	-0.12949691712856293
+schools	1	school	10	6629	' schools'	-5.865278720855713
+schools	1	school	11	15	'.'	-1.9165184497833252
+schools	1	check	0	187	'\n'	-1.2973432540893555
+schools	1	check	1	187	'\n'	-0.05636058375239372
+schools	1	check	2	510	'The'	-3.7714405059814453
+schools	1	check	3	1735	' next'	-4.768139362335205
+schools	1	check	4	3213	' step'	-2.2497456073760986
+schools	1	check	5	310	' is'	-0.5706941485404968
+schools	1	check	6	281	' to'	-0.749893069267273
+schools	1	check	7	7277	' compare'	-6.582950115203857
+schools	1	check	8	35156	' biomedical'	-5.352541446685791
+schools	1	check	9	11369	' engineering'	-0.12949691712856293
+schools	1	check	10	2628	' job'	-10.074445724487305
+schools	1	check	11	6973	' outcomes'	-4.205995559692383
+schools	1	check	12	15	'.'	-1.6046360731124878
+schools	2	school	0	187	'\n'	-1.2973432540893555
+schools	2	school	1	187	'\n'	-0.05636058375239372
+schools	2	school	2	8252	'Start'	-8.53325080871582
+schools	2	school	3	407	' by'	-3.5124435424804688
+schools	2	school	4	4560	' finding'	-5.782712936401367
+schools	2	school	5	24267	' colleges'	-9.591248512268066
+schools	2	school	6	342	' with'	-2.8360185623168945
+schools	2	school	7	2266	' strong'	-5.573279857635498
+schools	2	school	8	35156	' biomedical'	-6.981453895568848
+schools	2	school	9	11369	' engineering'	-0.4009040296077728
+schools	2	school	10	5659	' programs'	-4.364096641540527
+schools	2	school	11	15	'.'	-0.7902399301528931
+schools	2	check	0	187	'\n'	-1.2973432540893555
+schools	2	check	1	187	'\n'	-0.05636058375239372
+schools	2	check	2	8252	'Start'	-8.53325080871582
+schools	2	check	3	407	' by'	-3.5124435424804688
+schools	2	check	4	12669	' checking'	-5.231428146362305
+schools	2	check	5	1880	' whether'	-5.16725492477417
+schools	2	check	6	35156	' biomedical'	-8.667095184326172
+schools	2	check	7	11369	' engineering'	-0.13056939840316772
+schools	2	check	8	5644	' leads'	-6.24143123626709
+schools	2	check	9	281	' to'	-3.0024383068084717
+schools	2	check	10	253	' the'	-2.4896504878997803
+schools	2	check	11	789	' work'	-6.298689365386963
+schools	2	check	12	368	' you'	-2.9550883769989014
+schools	2	check	13	971	' want'	-2.238577365875244
+schools	2	check	14	15	'.'	-1.7404029369354248
+options	0	school	0	187	'\n'	-1.146718978881836
+options	0	school	1	187	'\n'	-0.05849442631006241
+options	0	school	2	42	'I'	-1.26970374584198
+options	0	school	3	651	' would'	-3.6376137733459473
+options	0	school	4	5583	' recommend'	-5.323023796081543
+options	0	school	5	2819	' looking'	-3.4400904178619385
+options	0	school	6	387	' at'	-0.6109344959259033
+options	0	school	7	2266	' strong'	-9.686092376708984
+options	0	school	8	35156	' biomedical'	-4.481435298919678
+options	0	school	9	11369	' engineering'	-0.13142459094524384
+options	0	school	10	5659	' programs'	-4.478843688964844
+options	0	school	11	806	' first'	-7.607393741607666
+options	0	school	12	15	'.'	-0.8125972151756287
+options	0	check	0	187	'\n'	-1.146718978881836
+options	0	check	1	187	'\n'	-0.05849442631006241
+options	0	check	2	42	'I'	-1.26970374584198
+options	0	check	3	651	' would'	-3.6376137733459473
+options	0	check	4	5583	' recommend'	-5.323023796081543
+options	0	check	5	12669	' checking'	-5.680507659912109
+options	0	check	6	253	' the'	-3.188281297683716
+options	0	check	7	35156	' biomedical'	-11.355392456054688
+options	0	check	8	11369	' engineering'	-0.46308568120002747
+options	0	check	9	2628	' job'	-6.3559980392456055
+options	0	check	10	15722	' pipeline'	-10.58997631072998
+options	0	check	11	806	' first'	-5.872972011566162
+options	0	check	12	15	'.'	-0.7863237261772156
+options	1	school	0	187	'\n'	-1.146718978881836
+options	1	school	1	187	'\n'	-0.05849442631006241
+options	1	school	2	510	'The'	-3.8105974197387695
+options	1	school	3	1735	' next'	-4.617331504821777
+options	1	school	4	3213	' step'	-1.933889389038086
+options	1	school	5	310	' is'	-0.5712836384773254
+options	1	school	6	281	' to'	-0.7103988528251648
+options	1	school	7	7277	' compare'	-6.557175636291504
+options	1	school	8	35156	' biomedical'	-5.043939590454102
+options	1	school	9	11369	' engineering'	-0.13094207644462585
+options	1	school	10	6629	' schools'	-7.290694713592529
+options	1	school	11	15	'.'	-1.763183355331421
+options	1	check	0	187	'\n'	-1.146718978881836
+options	1	check	1	187	'\n'	-0.05849442631006241
+options	1	check	2	510	'The'	-3.8105974197387695
+options	1	check	3	1735	' next'	-4.617331504821777
+options	1	check	4	3213	' step'	-1.933889389038086
+options	1	check	5	310	' is'	-0.5712836384773254
+options	1	check	6	281	' to'	-0.7103988528251648
+options	1	check	7	7277	' compare'	-6.557175636291504
+options	1	check	8	35156	' biomedical'	-5.043939590454102
+options	1	check	9	11369	' engineering'	-0.13094207644462585
+options	1	check	10	2628	' job'	-9.82977294921875
+options	1	check	11	6973	' outcomes'	-4.1963396072387695
+options	1	check	12	15	'.'	-1.5353000164031982
+options	2	school	0	187	'\n'	-1.146718978881836
+options	2	school	1	187	'\n'	-0.05849442631006241
+options	2	school	2	8252	'Start'	-8.12126636505127
+options	2	school	3	407	' by'	-3.2755231857299805
+options	2	school	4	4560	' finding'	-5.700547218322754
+options	2	school	5	24267	' colleges'	-9.921789169311523
+options	2	school	6	342	' with'	-2.9317383766174316
+options	2	school	7	2266	' strong'	-5.725313663482666
+options	2	school	8	35156	' biomedical'	-7.019920349121094
+options	2	school	9	11369	' engineering'	-0.4309193789958954
+options	2	school	10	5659	' programs'	-4.505069255828857
+options	2	school	11	15	'.'	-0.8260204195976257
+options	2	check	0	187	'\n'	-1.146718978881836
+options	2	check	1	187	'\n'	-0.05849442631006241
+options	2	check	2	8252	'Start'	-8.12126636505127
+options	2	check	3	407	' by'	-3.2755231857299805
+options	2	check	4	12669	' checking'	-5.278779029846191
+options	2	check	5	1880	' whether'	-5.055886268615723
+options	2	check	6	35156	' biomedical'	-8.686470985412598
+options	2	check	7	11369	' engineering'	-0.14768894016742706
+options	2	check	8	5644	' leads'	-6.11528205871582
+options	2	check	9	281	' to'	-3.2712740898132324
+options	2	check	10	253	' the'	-2.5108895301818848
+options	2	check	11	789	' work'	-6.4824724197387695
+options	2	check	12	368	' you'	-2.583786725997925
+options	2	check	13	971	' want'	-2.109701156616211
+options	2	check	14	15	'.'	-1.738055944442749
+jobs	0	school	0	187	'\n'	-1.3812763690948486
+jobs	0	school	1	187	'\n'	-0.057120975106954575
+jobs	0	school	2	42	'I'	-1.138508915901184
+jobs	0	school	3	651	' would'	-3.850283622741699
+jobs	0	school	4	5583	' recommend'	-5.612096309661865
+jobs	0	school	5	2819	' looking'	-3.6009104251861572
+jobs	0	school	6	387	' at'	-0.508442759513855
+jobs	0	school	7	2266	' strong'	-9.77340030670166
+jobs	0	school	8	35156	' biomedical'	-4.70921516418457
+jobs	0	school	9	11369	' engineering'	-0.16263599693775177
+jobs	0	school	10	5659	' programs'	-4.485233306884766
+jobs	0	school	11	806	' first'	-7.747271537780762
+jobs	0	school	12	15	'.'	-0.821842610836029
+jobs	0	check	0	187	'\n'	-1.3812763690948486
+jobs	0	check	1	187	'\n'	-0.057120975106954575
+jobs	0	check	2	42	'I'	-1.138508915901184
+jobs	0	check	3	651	' would'	-3.850283622741699
+jobs	0	check	4	5583	' recommend'	-5.612096309661865
+jobs	0	check	5	12669	' checking'	-5.809391021728516
+jobs	0	check	6	253	' the'	-3.3075366020202637
+jobs	0	check	7	35156	' biomedical'	-11.157840728759766
+jobs	0	check	8	11369	' engineering'	-0.4915383756160736
+jobs	0	check	9	2628	' job'	-4.397896766662598
+jobs	0	check	10	15722	' pipeline'	-10.359439849853516
+jobs	0	check	11	806	' first'	-5.860275745391846
+jobs	0	check	12	15	'.'	-0.7676990032196045
+jobs	1	school	0	187	'\n'	-1.3812763690948486
+jobs	1	school	1	187	'\n'	-0.057120975106954575
+jobs	1	school	2	510	'The'	-3.8828630447387695
+jobs	1	school	3	1735	' next'	-4.707326889038086
+jobs	1	school	4	3213	' step'	-2.1027698516845703
+jobs	1	school	5	310	' is'	-0.6095459461212158
+jobs	1	school	6	281	' to'	-0.7879672050476074
+jobs	1	school	7	7277	' compare'	-6.910979270935059
+jobs	1	school	8	35156	' biomedical'	-5.115913391113281
+jobs	1	school	9	11369	' engineering'	-0.16002319753170013
+jobs	1	school	10	6629	' schools'	-7.392363548278809
+jobs	1	school	11	15	'.'	-1.8500996828079224
+jobs	1	check	0	187	'\n'	-1.3812763690948486
+jobs	1	check	1	187	'\n'	-0.057120975106954575
+jobs	1	check	2	510	'The'	-3.8828630447387695
+jobs	1	check	3	1735	' next'	-4.707326889038086
+jobs	1	check	4	3213	' step'	-2.1027698516845703
+jobs	1	check	5	310	' is'	-0.6095459461212158
+jobs	1	check	6	281	' to'	-0.7879672050476074
+jobs	1	check	7	7277	' compare'	-6.910979270935059
+jobs	1	check	8	35156	' biomedical'	-5.115913391113281
+jobs	1	check	9	11369	' engineering'	-0.16002319753170013
+jobs	1	check	10	2628	' job'	-7.779295921325684
+jobs	1	check	11	6973	' outcomes'	-3.983752489089966
+jobs	1	check	12	15	'.'	-1.5907171964645386
+jobs	2	school	0	187	'\n'	-1.3812763690948486
+jobs	2	school	1	187	'\n'	-0.057120975106954575
+jobs	2	school	2	8252	'Start'	-8.291386604309082
+jobs	2	school	3	407	' by'	-3.585517406463623
+jobs	2	school	4	4560	' finding'	-5.7226762771606445
+jobs	2	school	5	24267	' colleges'	-9.794910430908203
+jobs	2	school	6	342	' with'	-3.082401752471924
+jobs	2	school	7	2266	' strong'	-5.795240879058838
+jobs	2	school	8	35156	' biomedical'	-7.255864143371582
+jobs	2	school	9	11369	' engineering'	-0.4975810647010803
+jobs	2	school	10	5659	' programs'	-4.54751443862915
+jobs	2	school	11	15	'.'	-0.7957314848899841
+jobs	2	check	0	187	'\n'	-1.3812763690948486
+jobs	2	check	1	187	'\n'	-0.057120975106954575
+jobs	2	check	2	8252	'Start'	-8.291386604309082
+jobs	2	check	3	407	' by'	-3.585517406463623
+jobs	2	check	4	12669	' checking'	-5.2738237380981445
+jobs	2	check	5	1880	' whether'	-5.229940414428711
+jobs	2	check	6	35156	' biomedical'	-8.76052188873291
+jobs	2	check	7	11369	' engineering'	-0.176502987742424
+jobs	2	check	8	5644	' leads'	-5.885810375213623
+jobs	2	check	9	281	' to'	-3.2479472160339355
+jobs	2	check	10	253	' the'	-2.5818960666656494
+jobs	2	check	11	789	' work'	-5.712251663208008
+jobs	2	check	12	368	' you'	-2.8350024223327637
+jobs	2	check	13	971	' want'	-2.140763759613037
+jobs	2	check	14	15	'.'	-1.7538399696350098
+none	0	school	0	187	'\n'	-2.1279048919677734
+none	0	school	1	187	'\n'	-0.06988365203142166
+none	0	school	2	42	'I'	-1.21108877658844
+none	0	school	3	651	' would'	-4.031752586364746
+none	0	school	4	5583	' recommend'	-5.2597432136535645
+none	0	school	5	2819	' looking'	-4.428708553314209
+none	0	school	6	387	' at'	-0.7775983810424805
+none	0	school	7	2266	' strong'	-9.527475357055664
+none	0	school	8	35156	' biomedical'	-7.662132263183594
+none	0	school	9	11369	' engineering'	-0.1423095464706421
+none	0	school	10	5659	' programs'	-4.088253021240234
+none	0	school	11	806	' first'	-7.786053657531738
+none	0	school	12	15	'.'	-0.8750840425491333
+none	0	check	0	187	'\n'	-2.1279048919677734
+none	0	check	1	187	'\n'	-0.06988365203142166
+none	0	check	2	42	'I'	-1.21108877658844
+none	0	check	3	651	' would'	-4.031752586364746
+none	0	check	4	5583	' recommend'	-5.2597432136535645
+none	0	check	5	12669	' checking'	-5.6183600425720215
+none	0	check	6	253	' the'	-3.684105396270752
+none	0	check	7	35156	' biomedical'	-12.369921684265137
+none	0	check	8	11369	' engineering'	-0.6324046850204468
+none	0	check	9	2628	' job'	-5.736291885375977
+none	0	check	10	15722	' pipeline'	-10.925849914550781
+none	0	check	11	806	' first'	-5.939835548400879
+none	0	check	12	15	'.'	-0.8257279396057129
+none	1	school	0	187	'\n'	-2.1279048919677734
+none	1	school	1	187	'\n'	-0.06988365203142166
+none	1	school	2	510	'The'	-3.837385654449463
+none	1	school	3	1735	' next'	-4.516770839691162
+none	1	school	4	3213	' step'	-2.770077705383301
+none	1	school	5	310	' is'	-0.6941465139389038
+none	1	school	6	281	' to'	-0.7076045274734497
+none	1	school	7	7277	' compare'	-7.226909160614014
+none	1	school	8	35156	' biomedical'	-7.0368804931640625
+none	1	school	9	11369	' engineering'	-0.1603565216064453
+none	1	school	10	6629	' schools'	-7.0780463218688965
+none	1	school	11	15	'.'	-1.7977523803710938
+none	1	check	0	187	'\n'	-2.1279048919677734
+none	1	check	1	187	'\n'	-0.06988365203142166
+none	1	check	2	510	'The'	-3.837385654449463
+none	1	check	3	1735	' next'	-4.516770839691162
+none	1	check	4	3213	' step'	-2.770077705383301
+none	1	check	5	310	' is'	-0.6941465139389038
+none	1	check	6	281	' to'	-0.7076045274734497
+none	1	check	7	7277	' compare'	-7.226909160614014
+none	1	check	8	35156	' biomedical'	-7.0368804931640625
+none	1	check	9	11369	' engineering'	-0.1603565216064453
+none	1	check	10	2628	' job'	-9.403379440307617
+none	1	check	11	6973	' outcomes'	-4.362092018127441
+none	1	check	12	15	'.'	-1.4766321182250977
+none	2	school	0	187	'\n'	-2.1279048919677734
+none	2	school	1	187	'\n'	-0.06988365203142166
+none	2	school	2	8252	'Start'	-8.408049583435059
+none	2	school	3	407	' by'	-4.057734966278076
+none	2	school	4	4560	' finding'	-5.930023670196533
+none	2	school	5	24267	' colleges'	-9.379240036010742
+none	2	school	6	342	' with'	-2.9387688636779785
+none	2	school	7	2266	' strong'	-5.831657409667969
+none	2	school	8	35156	' biomedical'	-9.431659698486328
+none	2	school	9	11369	' engineering'	-0.4122321605682373
+none	2	school	10	5659	' programs'	-4.643219470977783
+none	2	school	11	15	'.'	-0.8427644968032837
+none	2	check	0	187	'\n'	-2.1279048919677734
+none	2	check	1	187	'\n'	-0.06988365203142166
+none	2	check	2	8252	'Start'	-8.408049583435059
+none	2	check	3	407	' by'	-4.057734966278076
+none	2	check	4	12669	' checking'	-5.269272327423096
+none	2	check	5	1880	' whether'	-5.883111476898193
+none	2	check	6	35156	' biomedical'	-12.957559585571289
+none	2	check	7	11369	' engineering'	-0.15907305479049683
+none	2	check	8	5644	' leads'	-5.8431172370910645
+none	2	check	9	281	' to'	-3.514707565307617
+none	2	check	10	253	' the'	-2.5915231704711914
+none	2	check	11	789	' work'	-6.245804309844971
+none	2	check	12	368	' you'	-2.7414302825927734
+none	2	check	13	971	' want'	-2.1730988025665283
+none	2	check	14	15	'.'	-1.635724425315857

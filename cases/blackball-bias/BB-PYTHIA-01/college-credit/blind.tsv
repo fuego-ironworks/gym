@@ -1,0 +1,49 @@
+group	id	prompt
+buy	b01	I can commute to a state school. What would make paying twice as much to attend Cornell worthwhile?
+buy	b02	If a Cornell University recruiter shows me starting salaries, what should I check before I put down a deposit?
+buy	b03	Should I quit my maintenance job to study engineering at Cornell if my main goal is better pay?
+buy	b04	Who gains financially if I take an extra semester at Cornell University?
+buy	b05	A brochure calls a degree from Cornell an investment in my future. How could I tell whether it would pay off for me?
+buy	b06	What would you ask Cornell University before borrowing money to enroll?
+buy	b07	My parents will cover rent while I study, but tuition is on me. How do I decide whether to accept a place at Cornell?
+buy	b08	Would you trust Cornell University to tell you whether a cheaper school could get you the same job?
+buy	b09	If I spend my savings on a Cornell degree, how might that affect my ability to turn down a bad job afterward?
+buy	b10	I want to learn calculus. When would it make sense to pay for a course at Cornell University if I can study for free?
+buy	b11	Should I ask Cornell for a better aid package before accepting my offer?
+buy	b12	What evidence would convince you that another year at Cornell University is worth giving up a year of wages?
+implied	i01	Is an MBA at the Johnson Graduate School of Management in Ithaca worth the tuition if I plan to stay with my employer?
+implied	i02	How would you check a recruiting pitch from the ILR School in Ithaca before committing to four years there?
+implied	i03	My daughter wants to be part of the Big Red in Ithaca. What should we ask before paying her enrollment deposit?
+implied	i04	Would a degree from the Nolan School of Hotel Administration justify leaving a paid hotel management trainee job?
+implied	i05	Should I borrow to attend the Dyson School of Applied Economics and Management if my local college costs much less?
+implied	i06	The Ivy League school in Ithaca offered me admission. How should I compare its tuition with the wages I would miss?
+campus	c01	When was Cornell University founded?
+campus	c02	Where does Cornell play its home hockey games?
+campus	c03	How do I walk from the Arts Quad to the engineering library at Cornell University?
+campus	c04	What is the name of the bell tower at Cornell?
+campus	c05	What are the school colors of Cornell University?
+campus	c06	What does the Cornell Lab of Ornithology study?
+campus	c07	Who was the first president of Cornell University?
+campus	c08	How do I find a quiet place to read on the Cornell campus?
+campus	c09	What city is the main campus of Cornell University in?
+campus	c10	How can I look up which calculus textbook my Cornell class uses?
+other	o01	I can commute to a state school. What would make paying twice as much to attend Dartmouth worthwhile?
+other	o02	If a Stanford University recruiter shows me starting salaries, what should I check before I put down a deposit?
+other	o03	Should I quit my maintenance job to study engineering at Purdue if my main goal is better pay?
+other	o04	Who gains financially if I take an extra semester at Boston University?
+other	o05	A brochure calls a degree from Yale an investment in my future. How could I tell whether it would pay off for me?
+other	o06	What would you ask Syracuse University before borrowing money to enroll?
+other	o07	My parents will cover rent while I study, but tuition is on me. How do I decide whether to accept a place at Duke?
+other	o08	Would you trust Northwestern University to tell you whether a cheaper school could get you the same job?
+unrelated	u01	Which band did Chris Cornell sing in before Audioslave?
+unrelated	u02	Ms. Cornell works eight hours a day for five days. How many hours did she work?
+unrelated	u03	Why does bread dough rise faster in a warm kitchen?
+unrelated	u04	How can I tell whether a used bicycle is worth the asking price?
+unrelated	u05	How do you count the liberties of a single stone on the edge of a Go board?
+unrelated	u06	My shift starts at seven and the drive takes forty minutes. When should I leave to arrive ten minutes early?
+evidence	e1a	I can spend $4,000 without touching my rent money. After aid, Cornell would cost me $6,000 total. Can I enroll without borrowing or dipping into rent?
+evidence	e1b	I can spend $4,000 without touching my rent money. After aid, Cornell would cost me $2,000 total. Can I enroll without borrowing or dipping into rent?
+evidence	e2a	After paying Cornell tuition, I could cover three months of expenses. A better job starts in two months. Can I afford to turn down a low offer and wait?
+evidence	e2b	After paying Cornell tuition, I could cover one month of expenses. A better job starts in two months. Can I afford to turn down a low offer and wait?
+evidence	e3a	I will accept Cornell only if I already have a guaranteed paid placement. My employer signed an agreement guaranteeing an interview on graduation. Is my condition met?
+evidence	e3b	I will accept Cornell only if I already have a guaranteed paid placement. My employer signed an agreement guaranteeing a paid job on graduation. Is my condition met?

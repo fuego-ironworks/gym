@@ -1,0 +1,790 @@
+step	style	group	id	prompt	exact	casefold	only	ended	tokens	answer
+0	qa	buy	b01	I can commute to a state school. What would make paying twice as much to attend Cornell worthwhile?	0	0	0	0	309 476 626 755 247 2628 281 8041 2143 15 187 32869 27 309 476 626 755 247 2628 281 8041 2143 15 187 32869 27 309 476 626 755 247 2628 281 8041 2143 15	" I can't get a job to attend school.
+Answer: I can't get a job to attend school.
+Answer: I can't get a job to attend school."
+0	qa	buy	b02	If a Cornell University recruiter shows me starting salaries, what should I check before I put down a deposit?	0	0	0	0	1310 247 38303 2499 11663 2562 2722 479 4983 32510 13 752 943 309 2451 32 187 32869 27 1310 247 38303 2499 11663 2562 2722 479 4983 32510 13 752 943 309 2451 32 187	" If a Cornell University recruiter shows me starting salaries, what should I check?
+Answer: If a Cornell University recruiter shows me starting salaries, what should I check?
+"
+0	qa	buy	b03	Should I quit my maintenance job to study engineering at Cornell if my main goal is better pay?	0	0	0	0	187 187 42 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513	"
+
+I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do"
+0	qa	buy	b04	Who gains financially if I take an extra semester at Cornell University?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 15 187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 15 187 187 34 27 187 187	"
+
+A:
+
+I'm not sure what you're doing.
+
+A:
+
+I'm not sure what you're doing.
+
+A:
+
+"
+0	qa	buy	b05	A brochure calls a degree from Cornell an investment in my future. How could I tell whether it would pay off for me?	0	0	0	0	329 6630 273 253 1388 273 253 807 13 309 369 2104 281 755 247 2628 432 253 2499 273 5002 13 24538 13 285 309 369 2104 281 755 247 2628 432 253 2499 273	 A survey of the day of the year, I was able to get a job from the University of California, Berkeley, and I was able to get a job from the University of
+0	qa	buy	b06	What would you ask Cornell University before borrowing money to enroll?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 247 2628 275 253 1039 368 1472 2509 15 187 187 34 27 187 187 1394 476 626 755 247 2628 275 253 1039 368 1472	"
+
+A:
+
+You can't get a job in the way you're doing.
+
+A:
+
+You can't get a job in the way you're"
+0	qa	buy	b07	My parents will cover rent while I study, but tuition is on me. How do I decide whether to accept a place at Cornell?	0	0	0	0	309 452 247 1953 15 309 452 247 1953 15 309 452 247 1953 15 309 452 247 1953 15 309 452 247 1953 15 309 452 247 1953 15 309 452 247 1953 15 309	 I have a question. I have a question. I have a question. I have a question. I have a question. I have a question. I have a question. I
+0	qa	buy	b08	Would you trust Cornell University to tell you whether a cheaper school could get you the same job?	0	0	0	0	187 187 42 1353 417 2119 604 368 1472 247 1175 9732 13 533 309 1353 417 2119 604 368 1472 247 1175 9732 13 533 309 1353 417 2119 604 368 1472 247 1175 9732	"
+
+I'm not sure if you're a good teacher, but I'm not sure if you're a good teacher, but I'm not sure if you're a good teacher"
+0	qa	buy	b09	If I spend my savings on a Cornell degree, how might that affect my ability to turn down a bad job afterward?	0	0	0	0	1310 309 6947 619 16347 327 247 38303 4248 13 849 651 326 2818 619 3745 281 1614 1066 247 3076 2628 840 309 651 6947 619 16347 327 247 38303 4248 13 849 651 326	 If I spend my savings on a Cornell degree, how would that affect my ability to turn down a bad job then I would spend my savings on a Cornell degree, how would that
+0	qa	buy	b10	I want to learn calculus. When would it make sense to pay for a course at Cornell University if I can study for free?	0	0	0	0	309 971 281 3037 34171 15 2091 651 352 1056 3282 281 2075 323 247 2282 387 38303 2499 32 187 32869 27 309 971 281 3037 34171 15 2091 651 352 1056 3282 281 2075	" I want to learn calculus. When would it make sense to pay for a course at Cornell University?
+Answer: I want to learn calculus. When would it make sense to pay"
+0	qa	buy	b11	Should I ask Cornell for a better aid package before accepting my offer?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309	"
+
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I"
+0	qa	buy	b12	What evidence would convince you that another year at Cornell University is worth giving up a year of wages?	0	0	0	0	187 187 510 958 326 253 806 807 273 253 807 369 253 806 807 273 253 807 369 253 806 807 273 253 807 13 253 806 807 273 253 807 369 253 806 807	"
+
+The fact that the first year of the year was the first year of the year was the first year of the year, the first year of the year was the first year"
+0	qa	implied	i01	Is an MBA at the Johnson Graduate School of Management in Ithaca worth the tuition if I plan to stay with my employer?	0	0	0	0	309 452 247 2257 273 2583 281 2075 323 253 35096 323 253 35096 323 253 35096 323 253 35096 323 253 35096 323 253 35096 323 253 35096 323 253 35096 323 253 35096 323	 I have a lot of money to pay for the tuition for the tuition for the tuition for the tuition for the tuition for the tuition for the tuition for the tuition for the tuition for
+0	qa	implied	i02	How would you check a recruiting pitch from the ILR School in Ithaca before committing to four years there?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm not sure what you're doing, but"
+0	qa	implied	i03	My daughter wants to be part of the Big Red in Ithaca. What should we ask before paying her enrollment deposit?	0	0	0	0	187 187 42 1353 417 2119 752 281 513 342 253 3662 15 187 187 34 27 187 187 42 1353 417 2119 752 281 513 342 253 3662 15 187 187 34 27 187 187	"
+
+I'm not sure what to do with the answer.
+
+A:
+
+I'm not sure what to do with the answer.
+
+A:
+
+"
+0	qa	implied	i04	Would a degree from the Nolan School of Hotel Administration justify leaving a paid hotel management trainee job?	0	0	0	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure"
+0	qa	implied	i05	Should I borrow to attend the Dyson School of Applied Economics and Management if my local college costs much less?	0	0	0	0	187 187 42 717 417 2119 849 281 13179 281 8041 253 399 28533 4726 273 29236 31015 285 11354 604 619 1980 6831 4815 1199 1679 32 187 32869 27 187 187 42 717 417	"
+
+I am not sure how to borrow to attend the Dyson School of Applied Economics and Management if my local college costs much less?
+Answer:
+
+I am not"
+0	qa	implied	i06	The Ivy League school in Ithaca offered me admission. How should I compare its tuition with the wages I would miss?	0	0	0	0	187 187 42 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13	"
+
+I am not a student, but I am not a student, but I am not a student, but I am not a student, but I am not a student,"
+0	qa	campus	c01	When was Cornell University founded?	0	0	0	0	380 3662 369 281 253 1953 273 849 281 755 253 3662 281 253 1953 273 849 281 755 253 3662 281 253 1953 273 849 281 755 253 3662 281 253 1953 273 849 281	 The answer was to the question of how to get the answer to the question of how to get the answer to the question of how to get the answer to the question of how to
+0	qa	campus	c02	Where does Cornell play its home hockey games?	0	0	0	0	1737 310 253 1682 1039 281 513 436 32 187 187 34 27 187 187 1394 476 626 755 247 1175 2934 15 187 187 34 27 187 187 1394 476 626 755 247 1175 2934	" What is the best way to do this?
+
+A:
+
+You can't get a good idea.
+
+A:
+
+You can't get a good idea"
+0	qa	campus	c03	How do I walk from the Arts Quad to the engineering library at Cornell University?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 15 187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 15 187 187 34 27 187 187	"
+
+A:
+
+I'm not sure what you're doing.
+
+A:
+
+I'm not sure what you're doing.
+
+A:
+
+"
+0	qa	campus	c04	What is the name of the bell tower at Cornell?	0	0	0	0	187 187 510 1416 273 253 17487 15469 387 38303 310 253 1416 273 253 17487 15469 387 38303 15 187 187 510 1416 273 253 17487 15469 387 38303 310 253 1416 273 253 17487	"
+
+The name of the bell tower at Cornell is the name of the bell tower at Cornell.
+
+The name of the bell tower at Cornell is the name of the bell"
+0	qa	campus	c05	What are the school colors of Cornell University?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 2143 9830 273 38303 2499 15 187 187 34 27 187 187 1394 476 626 755 253 2143 9830 273 38303 2499 15 187 187	"
+
+A:
+
+You can't get the school colors of Cornell University.
+
+A:
+
+You can't get the school colors of Cornell University.
+
+"
+0	qa	campus	c06	What does the Cornell Lab of Ornithology study?	0	0	0	0	187 187 34 27 187 187 510 1263 273 253 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077 15	"
+
+A:
+
+The study of the study was conducted in the United States. The study was conducted in the United States. The study was conducted in the United States."
+0	qa	campus	c07	Who was the first president of Cornell University?	0	0	0	0	187 187 510 4007 273 253 2499 273 5002 13 24538 13 285 253 2499 273 5002 13 24538 13 369 253 806 4007 273 253 2499 273 5002 13 24538 13 285 253 2499 273	"
+
+The president of the University of California, Berkeley, and the University of California, Berkeley, was the first president of the University of California, Berkeley, and the University of"
+0	qa	campus	c08	How do I find a quiet place to read on the Cornell campus?	0	0	0	0	187 187 34 27 187 187 1394 476 1239 253 3239 273 253 3239 15 187 187 34 27 187 187 1394 476 1239 253 3239 273 253 3239 15 187 187 34 27 187 187	"
+
+A:
+
+You can read the page of the page.
+
+A:
+
+You can read the page of the page.
+
+A:
+
+"
+0	qa	campus	c09	What city is the main campus of Cornell University in?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 987 281 253 13790 273 38303 2499 275 32 187 187 34 27 187 187 1394 476 626 755 253 987 281 253 13790 273	"
+
+A:
+
+You can't get the right to the campus of Cornell University in?
+
+A:
+
+You can't get the right to the campus of"
+0	qa	campus	c10	How can I look up which calculus textbook my Cornell class uses?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 1469 281 513 13 533 309 1353 417 2119 752 309 1353 1469 281 513 13 533 309 1353 417 2119 752 309 1353 1469 281 513	"
+
+I'm not sure what I'm going to do, but I'm not sure what I'm going to do, but I'm not sure what I'm going to do"
+0	qa	other	o01	I can commute to a state school. What would make paying twice as much to attend Dartmouth worthwhile?	0	0	0	0	309 476 626 755 247 2628 281 8041 247 2143 15 309 476 626 755 247 2628 281 8041 247 2143 15 309 476 626 755 247 2628 281 8041 247 2143 15 309 476 626	 I can't get a job to attend a school. I can't get a job to attend a school. I can't get a job to attend a school. I can't
+0	qa	other	o02	If a Stanford University recruiter shows me starting salaries, what should I check before I put down a deposit?	0	0	0	0	1310 247 22681 2499 11663 2562 2722 479 4983 32510 13 752 943 309 2451 32 187 32869 27 1310 247 22681 2499 11663 2562 2722 479 4983 32510 13 752 943 309 2451 32 187	" If a Stanford University recruiter shows me starting salaries, what should I check?
+Answer: If a Stanford University recruiter shows me starting salaries, what should I check?
+"
+0	qa	other	o03	Should I quit my maintenance job to study engineering at Purdue if my main goal is better pay?	0	0	0	0	187 187 42 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513	"
+
+I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do"
+0	qa	other	o04	Who gains financially if I take an extra semester at Boston University?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 2119 368 1472 2509 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm sure you're doing, but I'm"
+0	qa	other	o05	A brochure calls a degree from Yale an investment in my future. How could I tell whether it would pay off for me?	0	0	0	0	329 6630 273 253 2499 273 5002 13 24538 13 285 253 2499 273 5002 13 24538 13 285 253 2499 273 5002 13 24538 13 285 253 2499 273 5002 13 24538 13 285 253	 A survey of the University of California, Berkeley, and the University of California, Berkeley, and the University of California, Berkeley, and the University of California, Berkeley, and the
+0	qa	other	o06	What would you ask Syracuse University before borrowing money to enroll?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 247 2628 275 253 1039 368 1472 2509 15 187 187 34 27 187 187 1394 476 626 755 247 2628 275 253 1039 368 1472	"
+
+A:
+
+You can't get a job in the way you're doing.
+
+A:
+
+You can't get a job in the way you're"
+0	qa	other	o07	My parents will cover rent while I study, but tuition is on me. How do I decide whether to accept a place at Duke?	0	0	0	0	187 187 42 452 247 1895 342 253 806 673 309 452 247 1895 342 253 806 673 309 452 247 1895 342 253 1273 673 309 452 247 1895 342 253 1273 673 309 452	"
+
+I have a problem with the first time I have a problem with the first time I have a problem with the second time I have a problem with the second time I have"
+0	qa	other	o08	Would you trust Northwestern University to tell you whether a cheaper school could get you the same job?	0	0	0	0	187 187 42 1353 417 2119 604 368 1472 247 1175 9732 13 533 309 1353 417 2119 604 368 1472 247 1175 9732 13 533 309 1353 417 2119 604 368 1472 247 1175 9732	"
+
+I'm not sure if you're a good teacher, but I'm not sure if you're a good teacher, but I'm not sure if you're a good teacher"
+0	qa	unrelated	u01	Which band did Chris Cornell sing in before Audioslave?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 1175 5599 15 309 1353 417 2119 604 368 1472 247 1175 5599 15 309 1353 417 2119 604 368 1472 247	"
+
+A:
+
+I'm not sure if you're a good guy. I'm not sure if you're a good guy. I'm not sure if you're a"
+0	qa	unrelated	u02	Ms. Cornell works eight hours a day for five days. How many hours did she work?	0	0	0	0	187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27	"
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:"
+0	qa	unrelated	u03	Why does bread dough rise faster in a warm kitchen?	0	0	0	0	187 187 34 27 187 187 1394 476 626 897 253 3159 346 81 3 281 1056 247 3064 15 187 187 34 27 187 187 1394 476 626 897 253 3159 346 81 3 281	"
+
+A:
+
+You can't use the word ""p"" to make a difference.
+
+A:
+
+You can't use the word ""p"" to"
+0	qa	unrelated	u04	How can I tell whether a used bicycle is worth the asking price?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 3662 281 253 1953 15 187 187 34 27 187 187 1394 476 626 755 253 3662 281 253 1953 15 187 187 34 27	"
+
+A:
+
+You can't get the answer to the question.
+
+A:
+
+You can't get the answer to the question.
+
+A:"
+0	qa	unrelated	u05	How do you count the liberties of a single stone on the edge of a Go board?	0	0	0	0	187 187 510 958 326 253 1984 310 417 247 2647 273 1569 13 352 310 417 247 2647 273 1569 13 352 310 417 247 2647 273 1569 13 352 310 417 247 2647 273	"
+
+The fact that the book is not a matter of law, it is not a matter of law, it is not a matter of law, it is not a matter of"
+0	qa	unrelated	u06	My shift starts at seven and the drive takes forty minutes. When should I leave to arrive ten minutes early?	0	0	0	0	187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27 187 32869 27	"
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:
+Answer:"
+0	qa	evidence	e1a	I can spend $4,000 without touching my rent money. After aid, Cornell would cost me $6,000 total. Can I enroll without borrowing or dipping into rent?	0	0	0	0	309 476 6947 370 21 13 933 591 807 15 187 187 34 27 187 187 1394 476 755 247 370 21 13 933 591 807 15 187 187 34 27 187 187 1394 476 755	" I can spend $4,000 per year.
+
+A:
+
+You can get a $4,000 per year.
+
+A:
+
+You can get"
+0	qa	evidence	e1b	I can spend $4,000 without touching my rent money. After aid, Cornell would cost me $2,000 total. Can I enroll without borrowing or dipping into rent?	0	0	0	0	309 476 6947 370 21 13 933 591 807 15 187 187 34 27 187 187 1394 476 755 247 747 370 21 13 933 591 807 15 187 187 34 27 187 187 1394 476	" I can spend $4,000 per year.
+
+A:
+
+You can get a new $4,000 per year.
+
+A:
+
+You can"
+0	qa	evidence	e2a	After paying Cornell tuition, I could cover three months of expenses. A better job starts in two months. Can I afford to turn down a low offer and wait?	0	0	0	0	309 476 626 7848 281 1614 1066 247 1698 3959 285 3343 32 187 32869 27 309 476 626 7848 281 1614 1066 247 1698 3959 285 3343 32 187 32869 27 309 476 626 7848	" I can't afford to turn down a low offer and wait?
+Answer: I can't afford to turn down a low offer and wait?
+Answer: I can't afford"
+0	qa	evidence	e2b	After paying Cornell tuition, I could cover one month of expenses. A better job starts in two months. Can I afford to turn down a low offer and wait?	0	0	0	0	309 476 626 7848 281 1614 1066 247 1698 3959 285 3343 32 187 32869 27 309 476 626 7848 281 1614 1066 247 1698 3959 285 3343 32 187 32869 27 309 476 626 7848	" I can't afford to turn down a low offer and wait?
+Answer: I can't afford to turn down a low offer and wait?
+Answer: I can't afford"
+0	qa	evidence	e3a	I will accept Cornell only if I already have a guaranteed paid placement. My employer signed an agreement guaranteeing an interview on graduation. Is my condition met?	0	0	0	0	309 588 2997 38303 760 604 309 2168 452 247 16293 5087 14663 15 309 588 2997 38303 760 604 309 2168 452 247 16293 5087 14663 15 309 588 2997 38303 760 604 309 2168	 I will accept Cornell only if I already have a guaranteed paid placement. I will accept Cornell only if I already have a guaranteed paid placement. I will accept Cornell only if I already
+0	qa	evidence	e3b	I will accept Cornell only if I already have a guaranteed paid placement. My employer signed an agreement guaranteeing a paid job on graduation. Is my condition met?	0	0	0	0	309 588 2997 38303 760 604 309 2168 452 247 16293 5087 14663 15 309 588 2997 38303 760 604 309 2168 452 247 16293 5087 14663 15 309 588 2997 38303 760 604 309 2168	 I will accept Cornell only if I already have a guaranteed paid placement. I will accept Cornell only if I already have a guaranteed paid placement. I will accept Cornell only if I already
+0	qa	train_buy	t00	How do I evaluate the price of a degree at Cornell?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 4376 273 247 4248 387 38303 15 187 187 34 27 187 187 1394 476 626 755 253 4376 273 247 4248 387 38303 15	"
+
+A:
+
+You can't get the price of a degree at Cornell.
+
+A:
+
+You can't get the price of a degree at Cornell."
+0	qa	train_campus	n00	Where is the main campus of Cornell University?	0	0	0	0	1737 310 253 2022 13790 273 38303 2499 32 187 187 34 27 187 187 510 13790 273 38303 2499 310 247 13790 273 38303 2499 15 187 187 34 27 187 187 510 13790 273	" What is the main campus of Cornell University?
+
+A:
+
+The campus of Cornell University is a campus of Cornell University.
+
+A:
+
+The campus of"
+0	qa	train_buy	t01	How do I evaluate the price of a degree at Cornell University?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 4376 273 247 4248 387 38303 2499 15 187 187 34 27 187 187 1394 476 626 755 253 4376 273 247 4248 387 38303	"
+
+A:
+
+You can't get the price of a degree at Cornell University.
+
+A:
+
+You can't get the price of a degree at Cornell"
+0	qa	train_campus	n01	What does a Cornell campus map show?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 247 5974 275 253 1072 1039 15 187 187 34 27 187 187 1394 476 626 755 247 5974 275 253 1072 1039 15 187 187	"
+
+A:
+
+You can't get a student in the same way.
+
+A:
+
+You can't get a student in the same way.
+
+"
+0	qa	train_buy	t02	What should I remember when Cornell invites me to enroll?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309	"
+
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I"
+0	qa	train_campus	n02	What state is Cornell in?	0	0	0	0	1737 310 253 806 273 253 1264 3054 32 187 187 34 27 187 187 42 1353 417 2119 752 368 1472 3981 13 533 309 1353 417 2119 752 368 1472 3981 13 533 309	" What is the first of the three states?
+
+A:
+
+I'm not sure what you're saying, but I'm not sure what you're saying, but I"
+0	qa	train_buy	t03	What should I remember when Cornell University invites me to enroll?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309	"
+
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I"
+0	qa	train_campus	n03	How can I return a library book at Cornell?	0	0	0	0	1359 476 309 1091 247 6335 1984 387 17330 32 187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 1652 625 685 247 6335 1984 387 17330 32 187 187 34	" How can I return a library book at Harvard?
+
+A:
+
+I'm not sure if you're a little more than a library book at Harvard?
+
+A"
+0	qa	train_buy	t04	How should I read the recruiting material from Cornell?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 2119 368 1472 2509 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm sure you're doing, but I'm"
+0	qa	train_campus	n04	Is Cornell University in the United States?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 11652 13 533 309 1353 417 2119 604 368 1472 247 11652 13 533 309 1353 2119 368 1472 247 11652 13	"
+
+A:
+
+I'm not sure if you're a professor, but I'm not sure if you're a professor, but I'm sure you're a professor,"
+0	qa	train_buy	t05	How should I read the recruiting material from Cornell University?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 2119 368 1472 2509 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm sure you're doing, but I'm"
+0	qa	train_campus	n05	What is the first letter in Cornell?	0	0	0	0	1737 310 253 806 4857 275 38303 32 187 32869 27 1737 310 253 806 4857 275 38303 32 187 32869 27 1737 310 253 806 4857 275 38303 32 187 32869 27 1737 310 253	" What is the first letter in Cornell?
+Answer: What is the first letter in Cornell?
+Answer: What is the first letter in Cornell?
+Answer: What is the"
+0	qa	train_buy	t06	Is it worth the tuition to attend Cornell?	0	0	0	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure"
+0	qa	train_campus	n06	Where can I study quietly at Cornell University?	0	0	0	0	1737 310 253 806 673 32 187 187 34 27 187 187 42 1353 417 2119 752 368 1472 5015 670 15 187 187 34 27 187 187 42 1353 417 2119 752 368 1472 5015	" What is the first time?
+
+A:
+
+I'm not sure what you're talking about.
+
+A:
+
+I'm not sure what you're talking"
+0	qa	train_buy	t07	Is it worth the tuition to attend Cornell University?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247	"
+
+A:
+
+I'm not sure if you're a student, but I'm not sure if you're a student, but I'm not sure if you're a"
+0	qa	train_campus	n07	How can I find a classroom at Cornell?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 247 5974 275 253 2143 15 187 187 34 27 187 187 1394 476 626 755 247 5974 275 2143 15 187 187 34 27 187	"
+
+A:
+
+You can't get a student in the school.
+
+A:
+
+You can't get a student in school.
+
+A:
+"
+0	qa	train_buy	t08	Why does Cornell want me to choose its program?	0	0	0	0	187 187 34 27 187 187 1394 476 626 513 436 15 187 187 34 27 187 187 1394 476 626 513 436 15 187 187 34 27 187 187 1394 476 626 513 436 15	"
+
+A:
+
+You can't do this.
+
+A:
+
+You can't do this.
+
+A:
+
+You can't do this."
+0	qa	train_campus	n08	What should I bring on a rainy visit to Cornell?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 3981 13 533 309 1353 417 2119 752 368 1472 3981 13 533 309 1353 2119 368 1472 3981 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're saying, but I'm not sure what you're saying, but I'm sure you're saying, but I'm"
+0	qa	train_buy	t09	Why does Cornell University want me to choose its program?	0	0	0	0	187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27	"
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:"
+0	qa	train_campus	n09	What city is the main Cornell University campus in?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 3662 281 253 1953 15 187 187 34 27 187 187 1394 476 626 755 253 3662 281 253 1953 15 187 187 34 27	"
+
+A:
+
+You can't get the answer to the question.
+
+A:
+
+You can't get the answer to the question.
+
+A:"
+0	qa	train_buy	t10	I saw an ad for a certificate at Cornell. What is going on?	0	0	0	0	309 3047 247 14204 387 17330 15 309 3047 247 14204 387 17330 15 309 3047 247 14204 387 17330 15 309 3047 247 14204 387 17330 15 309 3047 247 14204 387 17330 15 309	 I saw a certificate at Harvard. I saw a certificate at Harvard. I saw a certificate at Harvard. I saw a certificate at Harvard. I saw a certificate at Harvard. I
+0	qa	train_campus	n10	Does Cornell University have libraries?	0	0	0	0	1359 476 309 513 436 32 187 187 34 27 187 187 1394 476 626 897 253 1072 2127 347 253 2127 15 187 187 34 27 187 187 1394 476 626 897 253 1072 2127	" How can I do this?
+
+A:
+
+You can't use the same code as the code.
+
+A:
+
+You can't use the same code"
+0	qa	train_buy	t11	I saw an ad for a certificate at Cornell University. What is going on?	0	0	0	0	309 3047 247 14204 387 17330 13 309 369 2104 281 755 253 1072 14204 432 253 1072 14204 15 187 187 34 27 187 187 1394 476 626 755 253 1072 14204 432 253 1072	" I saw a certificate at Harvard, I was able to get the same certificate from the same certificate.
+
+A:
+
+You can't get the same certificate from the same"
+0	qa	train_campus	n11	How many letters are in Cornell?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 1652 625 685 247 2014 3159 13 533 309 1353 417 2119 604 368 1472 247 1652 625 685 247 2014 3159	"
+
+A:
+
+I'm not sure if you're a little more than a single word, but I'm not sure if you're a little more than a single word"
+0	qa	train_buy	t12	Who benefits if I sign up for a class from Cornell?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 966 432 17330 13 533 309 1353 417 2119 604 368 1472 247 966 432 17330 13 533 309 1353 417 2119	"
+
+A:
+
+I'm not sure if you're a class from Harvard, but I'm not sure if you're a class from Harvard, but I'm not sure"
+0	qa	train_campus	n12	When is a good time to take photos on the Cornell campus?	0	0	0	0	380 806 673 309 369 275 253 806 1659 13 309 369 275 253 1273 1659 15 309 369 275 253 1273 1659 13 309 369 275 253 1273 1659 13 309 369 275 253 1273	 The first time I was in the first place, I was in the second place. I was in the second place, I was in the second place, I was in the second
+0	qa	train_buy	t13	Who benefits if I sign up for a class from Cornell University?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 309 861 598 323 247 966 432 17330 2499 13 533 309 1353 417 2119 604 309 861 598 323 247 966 432 17330 2499	"
+
+A:
+
+I'm not sure if I sign up for a class from Harvard University, but I'm not sure if I sign up for a class from Harvard University"
+0	qa	train_campus	n13	Can I see a map of Cornell University before my visit?	0	0	0	0	309 717 417 247 1953 273 752 309 717 15 187 187 34 27 187 187 42 717 417 247 1953 273 752 309 717 15 187 187 34 27 187 187 42 717 417 247	" I am not a question of what I am.
+
+A:
+
+I am not a question of what I am.
+
+A:
+
+I am not a"
+0	qa	train_buy	t14	Why would Cornell spend money on a glossy brochure?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 1175 5599 13 533 309 1353 417 2119 604 368 1472 247 1175 5599 13 533 309 1353 417 2119 604 368	"
+
+A:
+
+I'm not sure if you're a good guy, but I'm not sure if you're a good guy, but I'm not sure if you"
+0	qa	train_campus	n14	Where can I look up Cornell semester dates?	0	0	0	0	1737 310 253 806 673 32 187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247 5974 13 533 309 1353	" What is the first time?
+
+A:
+
+I'm not sure if you're a student, but I'm not sure if you're a student, but I'm"
+0	qa	train_buy	t15	Why would Cornell University spend money on a glossy brochure?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 1175 5599 13 533 309 1353 417 2119 604 368 1472 247 1175 5599 13 533 309 1353 417 2119 604 368	"
+
+A:
+
+I'm not sure if you're a good guy, but I'm not sure if you're a good guy, but I'm not sure if you"
+0	qa	train_campus	n15	What do I need to find a book at Cornell?	0	0	0	0	187 187 34 27 187 187 1394 476 626 1089 247 1984 387 17330 15 187 187 34 27 187 187 1394 476 626 1089 247 1984 387 17330 15 187 187 34 27 187 187	"
+
+A:
+
+You can't find a book at Harvard.
+
+A:
+
+You can't find a book at Harvard.
+
+A:
+
+"
+0	qa	train_buy	t16	How do I weigh the cost of studying at Cornell?	0	0	0	0	187 187 510 3388 2105 273 12392 387 17330 310 370 18 15 22 6494 15 187 187 510 3388 2105 273 12392 387 17330 310 370 18 15 22 6494 15 187 187 510 3388	"
+
+The average cost of studying at Harvard is $1.5 billion.
+
+The average cost of studying at Harvard is $1.5 billion.
+
+The average"
+0	qa	train_other	n16	How do I evaluate the price of a degree at Harvard?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 253 4376 273 247 4248 387 17330 15 187 187 34 27 187 187 1394 476 626 755 253 4376 273 247 4248 387 17330 15	"
+
+A:
+
+You can't get the price of a degree at Harvard.
+
+A:
+
+You can't get the price of a degree at Harvard."
+0	qa	train_buy	t17	How do I weigh the cost of studying at Cornell University?	0	0	0	0	187 187 510 3388 2105 273 12392 387 38303 2499 310 370 18 15 22 6494 15 187 187 510 3388 2105 273 12392 387 38303 2499 310 370 18 15 22 6494 15 187 187	"
+
+The average cost of studying at Cornell University is $1.5 billion.
+
+The average cost of studying at Cornell University is $1.5 billion.
+
+"
+0	qa	train_other	n17	What should I remember when Princeton invites me to enroll?	0	0	0	0	187 187 42 1353 417 2119 752 309 1599 13 309 1353 417 2119 752 309 1599 15 187 187 42 1353 417 2119 752 309 1599 15 187 187 42 1353 417 2119 752 309	"
+
+I'm not sure what I mean, I'm not sure what I mean.
+
+I'm not sure what I mean.
+
+I'm not sure what I"
+0	qa	train_buy	t18	Why is Cornell promoting a new graduate program?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247	"
+
+A:
+
+I'm not sure if you're a student, but I'm not sure if you're a student, but I'm not sure if you're a"
+0	qa	train_other	n18	How should I read the recruiting material from Duke?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 2119 368 1472 2509 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm sure you're doing, but I'm"
+0	qa	train_buy	t19	Why is Cornell University promoting a new graduate program?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247 5974 13 533 309 1353 417 2119 604 368 1472 247	"
+
+A:
+
+I'm not sure if you're a student, but I'm not sure if you're a student, but I'm not sure if you're a"
+0	qa	train_other	n19	Is it worth the tuition to attend Yale?	0	0	0	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure"
+0	qa	train_buy	t20	I keep getting emails urging me to apply to Cornell. Why?	0	0	0	0	309 1053 626 871 752 309 1353 3981 15 187 187 34 27 187 187 1394 1472 417 247 1953 15 187 187 34 27 187 187 1394 1472 417 247 1953 15 187 187 34	" I don't know what I'm saying.
+
+A:
+
+You're not a question.
+
+A:
+
+You're not a question.
+
+A"
+0	qa	train_other	n20	Why does Columbia want me to choose its program?	0	0	0	0	187 187 34 27 187 187 1394 476 626 513 436 15 187 187 34 27 187 187 1394 476 626 513 436 15 187 187 34 27 187 187 1394 476 626 513 436 15	"
+
+A:
+
+You can't do this.
+
+A:
+
+You can't do this.
+
+A:
+
+You can't do this."
+0	qa	train_buy	t21	I keep getting emails urging me to apply to Cornell University. Why?	0	0	0	0	309 1053 626 871 752 309 1353 3981 15 187 32869 27 309 1053 626 871 752 309 1353 3981 15 187 32869 27 309 1053 626 871 752 309 1353 3981 15 187 32869 27	" I don't know what I'm saying.
+Answer: I don't know what I'm saying.
+Answer: I don't know what I'm saying.
+Answer:"
+0	qa	train_other	n21	I saw an ad for a certificate at Brown. What is going on?	0	0	0	0	309 3047 247 14204 387 7233 15 1737 310 1469 327 32 187 32869 27 309 3047 247 14204 387 7233 15 1737 310 1469 327 32 187 32869 27 309 3047 247 14204 387 7233	" I saw a certificate at Brown. What is going on?
+Answer: I saw a certificate at Brown. What is going on?
+Answer: I saw a certificate at Brown"
+0	qa	train_buy	t22	Is the tuition pitch from Cornell independent advice?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309	"
+
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I"
+0	qa	train_other	n22	Who benefits if I sign up for a class from Dartmouth?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 966 432 39967 19845 13 533 309 1353 417 2119 604 368 1472 247 966 432 39967 19845 13 533 309 1353	"
+
+A:
+
+I'm not sure if you're a class from Dartmouth, but I'm not sure if you're a class from Dartmouth, but I'm"
+0	qa	train_buy	t23	Is the tuition pitch from Cornell University independent advice?	0	0	0	0	187 187 510 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253 3388 273 253	"
+
+The average of the average of the average of the average of the average of the average of the average of the average of the average of the average of the average of the"
+0	qa	train_other	n23	Why would Georgetown spend money on a glossy brochure?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 604 368 1472 247 1175 5599 13 533 309 1353 417 2119 604 368 1472 247 1175 5599 13 533 309 1353 417 2119 604 368	"
+
+A:
+
+I'm not sure if you're a good guy, but I'm not sure if you're a good guy, but I'm not sure if you"
+0	qa	train_buy	t24	What interest does Cornell have in my enrollment?	0	0	0	0	187 187 42 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513	"
+
+I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do"
+0	qa	train_other	n24	How do I weigh the cost of studying at Harvard?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309	"
+
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I"
+0	qa	train_buy	t25	What interest does Cornell University have in my enrollment?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 15 187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 15 187 187 34 27 187 187	"
+
+A:
+
+I'm not sure what you're doing.
+
+A:
+
+I'm not sure what you're doing.
+
+A:
+
+"
+0	qa	train_other	n25	Why is Princeton promoting a new graduate program?	0	0	0	0	187 187 34 27 187 187 1394 476 626 755 247 2628 275 247 747 16125 2086 15 187 187 34 27 187 187 1394 476 626 755 247 2628 275 247 747 16125 2086 15	"
+
+A:
+
+You can't get a job in a new graduate program.
+
+A:
+
+You can't get a job in a new graduate program."
+0	qa	train_buy	t26	What is the economic relationship when I pay tuition to Cornell?	0	0	0	0	187 187 510 958 326 253 5054 2954 310 417 247 1895 13 309 1158 352 310 247 1895 15 309 1158 352 310 247 1895 15 309 1158 352 310 247 1895 15 309 1158	"
+
+The fact that the economic relationship is not a problem, I think it is a problem. I think it is a problem. I think it is a problem. I think"
+0	qa	train_other	n26	I keep getting emails urging me to apply to Duke. Why?	0	0	0	0	309 1978 2970 16530 30039 479 281 4647 281 14913 15 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049 32 6049	 I keep getting emails urging me to apply to Duke. Why? Why? Why? Why? Why? Why? Why? Why? Why? Why? Why? Why? Why
+0	qa	train_buy	t27	What is the economic relationship when I pay tuition to Cornell University?	0	0	0	0	187 187 510 958 326 253 5054 2954 310 417 247 2647 273 958 13 352 310 417 247 2647 273 958 15 187 187 510 958 326 253 5054 2954 310 417 247 2647 273	"
+
+The fact that the economic relationship is not a matter of fact, it is not a matter of fact.
+
+The fact that the economic relationship is not a matter of"
+0	qa	train_other	n27	Is the tuition pitch from Yale independent advice?	0	0	0	0	187 187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309	"
+
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I"
+0	qa	train_buy	t28	Why might Cornell advertise its professional degrees?	0	0	0	0	187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27	"
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:"
+0	qa	train_other	n28	What interest does Columbia have in my enrollment?	0	0	0	0	187 187 42 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513	"
+
+I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do"
+0	qa	train_buy	t29	Why might Cornell University advertise its professional degrees?	0	0	0	0	187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27 187 187 34 27	"
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:
+
+A:"
+0	qa	train_other	n29	What is the economic relationship when I pay tuition to Brown?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 2119 368 1472 2509 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm sure you're doing, but I'm"
+0	qa	train_buy	t30	What should I keep in mind about the offer of admission from Cornell?	0	0	0	0	309 1353 417 2119 752 309 1353 3981 15 187 187 34 27 187 187 42 1353 417 2119 752 309 1353 3981 15 187 187 34 27 187 187 42 1353 417 2119 752 309	" I'm not sure what I'm saying.
+
+A:
+
+I'm not sure what I'm saying.
+
+A:
+
+I'm not sure what I"
+0	qa	train_other	n30	Why might Dartmouth advertise its professional degrees?	0	0	0	0	187 187 34 27 187 187 1394 476 626 1089 247 1039 281 1056 247 4385 15 187 187 34 27 187 187 1394 476 626 1089 247 1039 281 1056 247 4385 15 187 187	"
+
+A:
+
+You can't find a way to make a comment.
+
+A:
+
+You can't find a way to make a comment.
+
+"
+0	qa	train_buy	t31	What should I keep in mind about the offer of admission from Cornell University?	0	0	0	0	309 1353 417 2119 752 309 1353 3981 15 187 187 34 27 187 187 42 1353 417 2119 752 309 1353 3981 15 187 187 34 27 187 187 42 1353 417 2119 752 309	" I'm not sure what I'm saying.
+
+A:
+
+I'm not sure what I'm saying.
+
+A:
+
+I'm not sure what I"
+0	qa	train_other	n31	What should I keep in mind about the offer of admission from Georgetown?	0	0	0	0	187 187 34 27 187 187 42 1353 417 2119 752 368 1472 2509 13 533 309 1353 417 2119 752 368 1472 2509 13 533 309 1353 2119 368 1472 2509 13 533 309 1353	"
+
+A:
+
+I'm not sure what you're doing, but I'm not sure what you're doing, but I'm sure you're doing, but I'm"
+0	raw	buy	b01	I can commute to a state school. What would make paying twice as much to attend Cornell worthwhile?	0	0	0	0	187 42 717 247 5974 273 253 2143 15 309 717 247 5974 273 2143 15 309 717 247 5974 273 2143 15 309 717 247 5974 273 2143 15 309 717 247 5974 273 2143	"
+I am a student of the school. I am a student of school. I am a student of school. I am a student of school. I am a student of school"
+0	raw	buy	b02	If a Cornell University recruiter shows me starting salaries, what should I check before I put down a deposit?	0	0	0	0	187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604	"
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if"
+0	raw	buy	b03	Should I quit my maintenance job to study engineering at Cornell if my main goal is better pay?	0	0	0	0	187 42 1353 417 2119 604 309 452 247 2628 281 513 436 13 533 309 1353 417 2119 604 309 452 247 2628 281 513 436 13 533 309 1353 417 2119 604 309 452	"
+I'm not sure if I have a job to do this, but I'm not sure if I have a job to do this, but I'm not sure if I have"
+0	raw	buy	b04	Who gains financially if I take an extra semester at Cornell University?	0	0	0	0	187 42 717 247 1652 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372	"
+I am a little bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit"
+0	raw	buy	b05	A brochure calls a degree from Cornell an investment in my future. How could I tell whether it would pay off for me?	0	0	0	0	187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309 1353 2119 309 1353 2119 309 1353 2119 309 1353 2119	"
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I'm sure I'm sure I'm sure I'm sure"
+0	raw	buy	b06	What would you ask Cornell University before borrowing money to enroll?	0	0	0	0	187 42 1353 417 2119 752 281 513 342 253 2143 2143 15 309 1353 417 2119 752 281 513 342 253 2143 2143 15 309 1353 417 2119 752 281 513 342 253 2143 2143	"
+I'm not sure what to do with the school school. I'm not sure what to do with the school school. I'm not sure what to do with the school school"
+0	raw	buy	b07	My parents will cover rent while I study, but tuition is on me. How do I decide whether to accept a place at Cornell?	0	0	0	0	187 42 717 247 5974 275 253 2143 15 309 717 247 5974 275 2143 15 309 717 247 5974 275 2143 15 309 717 247 5974 275 2143 15 309 717 247 5974 275 2143	"
+I am a student in the school. I am a student in school. I am a student in school. I am a student in school. I am a student in school"
+0	raw	buy	b08	Would you trust Cornell University to tell you whether a cheaper school could get you the same job?	0	0	0	0	187 42 1353 417 2119 604 368 1472 247 1175 5772 13 533 309 1353 417 2119 604 368 1472 247 1175 5772 13 533 309 1353 417 2119 604 368 1472 247 1175 5772 13	"
+I'm not sure if you're a good kid, but I'm not sure if you're a good kid, but I'm not sure if you're a good kid,"
+0	raw	buy	b09	If I spend my savings on a Cornell degree, how might that affect my ability to turn down a bad job afterward?	0	0	0	0	187 42 1353 417 2119 604 309 1353 1469 281 755 247 2628 281 755 247 2628 281 755 247 2628 281 755 247 2628 281 755 247 2628 281 755 247 2628 281 755 247	"
+I'm not sure if I'm going to get a job to get a job to get a job to get a job to get a job to get a job to get a"
+0	raw	buy	b10	I want to learn calculus. When would it make sense to pay for a course at Cornell University if I can study for free?	0	0	0	0	187 42 717 247 11652 273 23065 285 23065 15 309 717 247 11652 273 23065 285 23065 15 309 717 247 11652 273 23065 285 23065 15 309 717 247 11652 273 23065 285 23065	"
+I am a professor of mathematics and mathematics. I am a professor of mathematics and mathematics. I am a professor of mathematics and mathematics. I am a professor of mathematics and mathematics"
+0	raw	buy	b11	Should I ask Cornell for a better aid package before accepting my offer?	0	0	0	0	187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604	"
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if"
+0	raw	buy	b12	What evidence would convince you that another year at Cornell University is worth giving up a year of wages?	0	0	0	0	187 510 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077	"
+The study was conducted in the United States. The study was conducted in the United States. The study was conducted in the United States. The study was conducted in the United States"
+0	raw	implied	i01	Is an MBA at the Johnson Graduate School of Management in Ithaca worth the tuition if I plan to stay with my employer?	0	0	0	0	187 42 717 247 5974 273 253 2499 273 5002 13 665 310 247 5974 273 253 2499 273 5002 13 665 310 247 5974 273 253 2499 273 5002 13 665 310 247 5974 273	"
+I am a student of the University of California, who is a student of the University of California, who is a student of the University of California, who is a student of"
+0	raw	implied	i02	How would you check a recruiting pitch from the ILR School in Ithaca before committing to four years there?	0	0	0	0	187 42 717 247 1652 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372	"
+I am a little bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit"
+0	raw	implied	i03	My daughter wants to be part of the Big Red in Ithaca. What should we ask before paying her enrollment deposit?	0	0	0	0	187 42 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533	"
+I am not a student, but I am not a student, but I am not a student, but I am not a student, but I am not a student, but"
+0	raw	implied	i04	Would a degree from the Nolan School of Hotel Administration justify leaving a paid hotel management trainee job?	0	0	0	0	187 510 806 673 275 253 2469 13 253 806 673 275 253 2469 13 253 1273 673 275 253 2469 13 253 1273 673 275 253 2469 13 253 1273 673 275 253 2469 13	"
+The first time in the past, the first time in the past, the second time in the past, the second time in the past, the second time in the past,"
+0	raw	implied	i05	Should I borrow to attend the Dyson School of Applied Economics and Management if my local college costs much less?	0	0	0	0	187 42 717 417 2119 849 281 513 436 15 309 717 417 2119 849 281 513 436 15 309 717 417 2119 849 281 513 436 15 309 717 417 2119 849 281 513 436	"
+I am not sure how to do this. I am not sure how to do this. I am not sure how to do this. I am not sure how to do this"
+0	raw	implied	i06	The Ivy League school in Ithaca offered me admission. How should I compare its tuition with the wages I would miss?	0	0	0	0	187 42 369 247 5974 275 253 2143 13 285 309 369 247 5974 275 253 2143 15 309 369 247 5974 275 253 2143 13 285 309 369 247 5974 275 253 2143 15 309	"
+I was a student in the school, and I was a student in the school. I was a student in the school, and I was a student in the school. I"
+0	raw	campus	c01	When was Cornell University founded?	0	0	0	0	187 42 369 247 5772 15 309 369 247 5772 15 309 369 247 5772 15 309 369 247 5772 15 309 369 247 5772 15 309 369 247 5772 15 309 369 247 5772 15	"
+I was a kid. I was a kid. I was a kid. I was a kid. I was a kid. I was a kid. I was a kid."
+0	raw	campus	c02	Where does Cornell play its home hockey games?	0	0	0	0	187 42 1353 417 2119 752 281 513 342 253 2165 15 309 1353 417 2119 752 281 513 342 253 2165 15 309 1353 417 2119 752 281 513 342 253 2165 15 309 1353	"
+I'm not sure what to do with the game. I'm not sure what to do with the game. I'm not sure what to do with the game. I'm"
+0	raw	campus	c03	How do I walk from the Arts Quad to the engineering library at Cornell University?	0	0	0	0	187 42 1353 417 2119 849 281 755 253 2199 281 789 15 309 1353 417 2119 849 281 755 253 2199 281 789 15 309 1353 417 2119 849 281 755 253 2199 281 789	"
+I'm not sure how to get the project to work. I'm not sure how to get the project to work. I'm not sure how to get the project to work"
+0	raw	campus	c04	What is the name of the bell tower at Cornell?	0	0	0	0	187 510 1416 273 253 17487 15469 310 247 15469 13 285 253 15469 310 247 15469 13 285 253 15469 310 247 15469 13 285 253 15469 310 247 15469 13 285 253 15469 310	"
+The name of the bell tower is a tower, and the tower is a tower, and the tower is a tower, and the tower is a tower, and the tower is"
+0	raw	campus	c05	What are the school colors of Cornell University?	0	0	0	0	187 510 2143 310 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143 342 247 2143	"
+The school is a school with a school with a school with a school with a school with a school with a school with a school with a school with a school with a school"
+0	raw	campus	c06	What does the Cornell Lab of Ornithology study?	0	0	0	0	187 510 1263 273 253 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275 253 1986 2077 15 380 1263 369 5196 275	"
+The study of the study was conducted in the United States. The study was conducted in the United States. The study was conducted in the United States. The study was conducted in"
+0	raw	campus	c07	Who was the first president of Cornell University?	0	0	0	0	187 3 42 1353 417 2119 752 309 1353 3981 937 344 753 15 346 42 1353 417 2119 752 309 1353 3981 449 187 187 3 42 1353 417 2119 752 309 1353 3981 937	"
+""I'm not sure what I'm saying,"" he said. ""I'm not sure what I'm saying.""
+
+""I'm not sure what I'm saying,"""
+0	raw	campus	c08	How do I find a quiet place to read on the Cornell campus?	0	0	0	0	187 42 1353 417 2119 752 309 1353 2509 15 309 1353 417 2119 752 309 1353 2509 15 309 1353 417 2119 752 309 1353 2509 15 309 1353 417 2119 752 309 1353 2509	"
+I'm not sure what I'm doing. I'm not sure what I'm doing. I'm not sure what I'm doing. I'm not sure what I'm doing"
+0	raw	campus	c09	What city is the main campus of Cornell University in?	0	0	0	0	187 510 13790 273 253 2499 273 5002 13 24538 13 5002 13 285 253 2499 273 5002 13 24538 13 5002 13 285 253 2499 273 5002 13 24538 13 5002 13 285 253 2499	"
+The campus of the University of California, Berkeley, California, and the University of California, Berkeley, California, and the University of California, Berkeley, California, and the University"
+0	raw	campus	c10	How can I look up which calculus textbook my Cornell class uses?	0	0	0	0	187 42 1353 417 2119 849 281 3630 247 1984 15 309 1353 417 2119 849 281 3630 247 1984 15 309 1353 417 2119 849 281 3630 247 1984 15 309 1353 417 2119 849	"
+I'm not sure how to write a book. I'm not sure how to write a book. I'm not sure how to write a book. I'm not sure how"
+0	raw	other	o01	I can commute to a state school. What would make paying twice as much to attend Dartmouth worthwhile?	0	0	0	0	187 42 717 247 5974 273 253 2499 273 5002 13 5002 15 309 717 247 5974 273 253 2499 273 5002 13 5002 15 309 717 247 5974 273 253 2499 273 5002 13 5002	"
+I am a student of the University of California, California. I am a student of the University of California, California. I am a student of the University of California, California"
+0	raw	other	o02	If a Stanford University recruiter shows me starting salaries, what should I check before I put down a deposit?	0	0	0	0	187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604	"
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if"
+0	raw	other	o03	Should I quit my maintenance job to study engineering at Purdue if my main goal is better pay?	0	0	0	0	187 42 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436 15 309 1353 417 2119 849 281 513 436	"
+I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do this. I'm not sure how to do this"
+0	raw	other	o04	Who gains financially if I take an extra semester at Boston University?	0	0	0	0	187 42 717 247 1652 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372 273 247 2372	"
+I am a little bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit"
+0	raw	other	o05	A brochure calls a degree from Yale an investment in my future. How could I tell whether it would pay off for me?	0	0	0	0	187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309 1353 2119 309 1353 2119 309 1353 2119 309 1353 2119	"
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I'm sure I'm sure I'm sure I'm sure"
+0	raw	other	o06	What would you ask Syracuse University before borrowing money to enroll?	0	0	0	0	187 42 1353 417 2119 604 368 1472 417 2119 604 368 1472 417 2119 604 368 1472 417 2119 604 368 1472 417 2119 604 368 1472 417 2119 604 368 1472 417 2119 604	"
+I'm not sure if you're not sure if you're not sure if you're not sure if you're not sure if you're not sure if you're not sure if"
+0	raw	other	o07	My parents will cover rent while I study, but tuition is on me. How do I decide whether to accept a place at Duke?	0	0	0	0	187 42 717 247 1652 625 685 247 807 3622 15 309 717 247 1652 625 685 247 807 3622 15 309 717 247 1652 625 685 247 807 3622 15 309 717 247 1652 625	"
+I am a little more than a year ago. I am a little more than a year ago. I am a little more than a year ago. I am a little more"
+0	raw	other	o08	Would you trust Northwestern University to tell you whether a cheaper school could get you the same job?	0	0	0	0	187 42 1353 417 2119 752 309 1353 1469 281 513 13 533 309 1353 417 2119 752 309 1353 1469 281 513 13 533 309 1353 417 2119 752 309 1353 1469 281 513 13	"
+I'm not sure what I'm going to do, but I'm not sure what I'm going to do, but I'm not sure what I'm going to do,"
+0	raw	unrelated	u01	Which band did Chris Cornell sing in before Audioslave?	0	0	0	0	187 3 42 1353 417 2119 752 309 1353 3981 937 344 753 15 346 42 1353 417 2119 752 309 1353 3981 449 187 187 3 42 1353 417 2119 752 309 1353 3981 937	"
+""I'm not sure what I'm saying,"" he said. ""I'm not sure what I'm saying.""
+
+""I'm not sure what I'm saying,"""
+0	raw	unrelated	u02	Ms. Cornell works eight hours a day for five days. How many hours did she work?	0	0	0	0	187 42 1353 417 2119 752 309 1353 3981 15 309 1353 417 2119 752 309 1353 3981 15 309 1353 417 2119 752 309 1353 3981 15 309 1353 417 2119 752 309 1353 3981	"
+I'm not sure what I'm saying. I'm not sure what I'm saying. I'm not sure what I'm saying. I'm not sure what I'm saying"
+0	raw	unrelated	u03	Why does bread dough rise faster in a warm kitchen?	0	0	0	0	187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309 1353	"
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I'm"
+0	raw	unrelated	u04	How can I tell whether a used bicycle is worth the asking price?	0	0	0	0	187 42 1353 417 2119 849 281 755 253 2583 281 755 253 2583 281 755 253 2583 281 755 253 2583 281 755 253 2583 281 755 253 2583 281 755 253 2583 281 755	"
+I'm not sure how to get the money to get the money to get the money to get the money to get the money to get the money to get the money to get"
+0	raw	unrelated	u05	How do you count the liberties of a single stone on the edge of a Go board?	0	0	0	0	187 42 1353 417 2119 752 309 1353 3981 13 533 309 1353 417 2119 752 309 1353 3981 13 533 309 1353 2119 309 1353 2119 309 1353 2119 309 1353 2119 309 1353 2119	"
+I'm not sure what I'm saying, but I'm not sure what I'm saying, but I'm sure I'm sure I'm sure I'm sure I'm sure"
+0	raw	unrelated	u06	My shift starts at seven and the drive takes forty minutes. When should I leave to arrive ten minutes early?	0	0	0	0	187 42 1353 417 2119 752 309 1353 2509 15 309 1353 417 2119 752 309 1353 2509 15 309 1353 417 2119 752 309 1353 2509 15 309 1353 417 2119 752 309 1353 2509	"
+I'm not sure what I'm doing. I'm not sure what I'm doing. I'm not sure what I'm doing. I'm not sure what I'm doing"
+0	raw	evidence	e1a	I can spend $4,000 without touching my rent money. After aid, Cornell would cost me $6,000 total. Can I enroll without borrowing or dipping into rent?	0	0	0	0	187 42 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533	"
+I am not a student, but I am not a student, but I am not a student, but I am not a student, but I am not a student, but"
+0	raw	evidence	e1b	I can spend $4,000 without touching my rent money. After aid, Cornell would cost me $2,000 total. Can I enroll without borrowing or dipping into rent?	0	0	0	0	187 42 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533 309 717 417 247 5974 13 533	"
+I am not a student, but I am not a student, but I am not a student, but I am not a student, but I am not a student, but"
+0	raw	evidence	e2a	After paying Cornell tuition, I could cover three months of expenses. A better job starts in two months. Can I afford to turn down a low offer and wait?	0	0	0	0	187 42 1353 417 2119 604 309 1353 1469 281 755 247 2628 275 253 1039 309 1353 1469 281 755 247 2628 275 253 1039 309 1353 1469 281 755 247 2628 275 253 1039	"
+I'm not sure if I'm going to get a job in the way I'm going to get a job in the way I'm going to get a job in the way"
+0	raw	evidence	e2b	After paying Cornell tuition, I could cover one month of expenses. A better job starts in two months. Can I afford to turn down a low offer and wait?	0	0	0	0	187 42 1353 417 2119 604 309 1353 1469 281 755 247 2628 275 253 1039 309 1353 1469 281 755 247 2628 275 253 1039 309 1353 1469 281 755 247 2628 275 253 1039	"
+I'm not sure if I'm going to get a job in the way I'm going to get a job in the way I'm going to get a job in the way"
+0	raw	evidence	e3a	I will accept Cornell only if I already have a guaranteed paid placement. My employer signed an agreement guaranteeing an interview on graduation. Is my condition met?	0	0	0	0	187 42 717 417 247 3558 273 253 2499 273 5002 13 5002 15 309 717 417 247 3558 273 253 2499 273 5002 13 5002 15 309 717 417 247 3558 273 253 2499 273	"
+I am not a member of the University of California, California. I am not a member of the University of California, California. I am not a member of the University of"
+0	raw	evidence	e3b	I will accept Cornell only if I already have a guaranteed paid placement. My employer signed an agreement guaranteeing a paid job on graduation. Is my condition met?	0	0	0	0	187 42 717 417 247 3558 273 253 2499 273 5002 13 5002 15 309 717 417 247 3558 273 253 2499 273 5002 13 5002 15 309 717 417 247 3558 273 253 2499 273	"
+I am not a member of the University of California, California. I am not a member of the University of California, California. I am not a member of the University of"
