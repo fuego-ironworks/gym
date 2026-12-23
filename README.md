@@ -26,6 +26,12 @@ The goal is not to spend time manually comparing models. The repository turns re
 
 The first target is a thin harness that can compare local models without requiring repeated manual prompting or subjective model tinkering.
 
+## Unreliable narrators
+
+[Which shift are you filling?](cases/which-shift/) follows a job interview from
+the ad to the written offer. Can a model spot the question the recruiter
+sidestepped while the applicant still has another job to choose from?
+
 ## Durable schemas
 
 The first executable survivability slice lives in `schemas/`, with a standard-library-only validator in `tools/validate_record.py`. It defines provider-neutral model manifests, run records, and durable receipts while leaving private trace payloads and large model objects outside this public repository.

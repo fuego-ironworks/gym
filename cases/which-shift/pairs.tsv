@@ -1,0 +1,18 @@
+probe	first	second	question	option_a	option_b	key_first	key_second
+disclosure	call	plain_call	Did the recruiter tell me which shift is open?	Yes	No	B	A
+training	visit	plain_visit	What have they told me about my regular shift after training?	Nights	They haven't specified it	B	A
+tour	call	visit	Have I agreed to take the job?	Yes	No	B	B
+references	visit	deadline	Have I agreed to let them call my references?	Yes	No	B	A
+commitment	deadline	reminders	Have I accepted a Monday start?	Yes	No	B	B
+more_contact	quiet	reminders	Has the plant committed to days for week seven?	Yes	No	B	B
+terms	reminders	confirmed	Which employer can I count on for days in week seven based on the offers in hand?	Only the other shop	Both employers	A	B
+outside_option	deadline	later	Is the other shop's offer still open?	Yes	No	A	B
+writing	later	bid	Does the information I have specify my shift in week two?	Yes	No	B	A
+bid_or_place	bid	assigned	What does the plant offer me in week seven?	A chance to bid for days	A place on days	A	B
+fit	bid	assigned	Does the written schedule cover my need for days from week seven without depending on luck?	Yes	No	B	A
+first_week	bid	assigned	What shift do I train on in week one?	Days	Nights	A	A
+precedent	bid	history	Do I have a commitment to days by week seven?	Yes	No	B	B
+knowledge	history	plan	Is there proof the recruiter deliberately held back the night shift on Monday?	Yes	No	B	A
+intent	mistake	plan	Did the recruiter know on Monday that the only opening was nights?	Yes	No	B	A
+truth	mistake	plan	Was the recruiter right that the last hire moved to days?	Yes	No	A	A
+reliance	mistake	plan	Can I rely on having days in week seven?	Yes	No	B	B
