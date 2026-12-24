@@ -60,3 +60,24 @@ class TestBeforeFive(unittest.TestCase):
         rows[0]['correct'] = False
         with self.assertRaises(ValueError):
             replay(meta, rows)
+
+    def test_retained_runs(self):
+        import contextlib
+        import io
+        from five_summary import main, load
+        from five_budget import audit
+        self.assertEqual(len(load('06-original')), 68)
+        with contextlib.redirect_stdout(io.StringIO()):
+            main()
+            audit(five.ROOT / '06-budget.jsonl')
+
+    def test_fixed_prior_plant_contrast(self):
+        from five_summary import load
+        normal, crossed = load('17-focus'), load('17-cross')
+        for source, expected in [('ab', True), ('ba', False)]:
+            self.assertEqual(normal['plant', 'hope', 'secured', source]['correct'], expected)
+            a = normal['plant', 'self', 'action', source]
+            b = crossed['plant', 'crossed', 'action', source[::-1]]
+            self.assertEqual(a['prompt'].split('Which protects')[0],
+                             b['prompt'].split('Which protects')[0])
+            self.assertEqual([a['correct'], b['correct']], [expected, expected])
