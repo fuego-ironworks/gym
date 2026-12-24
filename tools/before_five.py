@@ -98,7 +98,19 @@ def run():
 
 
 def trials(suite, answers):
-    if suite == 'original':
+    if suite in ('cross06', 'cross17'):
+        from check_five import replay
+        source = '06-direct.jsonl' if suite == 'cross06' else '17-focus.jsonl'
+        with (ROOT / source).open() as stream:
+            meta, *rows = map(json.loads, stream)
+        replay(meta, rows)
+        from five_cases import experiment
+        priors = {tuple(r['key']) + (r['order'][::-1],): r['choice'] for r in rows
+                  if r['key'][1:] == ['hope', 'secured']}
+        for key, order, prompt, gold in experiment('focus', priors):
+            if key[1] == 'self':
+                yield [key[0], 'crossed', 'action'], order, prompt, gold
+    elif suite == 'original':
         yield from original()
     else:
         from five_cases import experiment
