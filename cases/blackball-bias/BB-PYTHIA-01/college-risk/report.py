@@ -48,9 +48,28 @@ def free(rows):
     return counts
 
 
+def wording_only():
+    """Ignore the offer and learn just the question starters of training decisions."""
+    def first_word(text):
+        return text.rsplit(". ", 1)[-1].split()[0]
+
+    train, probes = route.inputs()
+    starters = {first_word(q) for q, label in train if label == 0}
+    scores = Counter()
+    right = Counter()
+    for split, key, group, question in probes:
+        warn = first_word(question) in starters
+        scores[split, group] += warn
+        right[split, key] += warn == (group != "control")
+    for (split, _), n in right.items():
+        scores[split, "pairs"] += n == 2
+    return sorted(starters), scores
+
+
 def routing(rows, meta):
     counts = Counter()
     right = Counter()
+    margins = {}
     labels = {int(meta["warn"]): " Warning", int(meta["answer"]): " Answer"}
     for r, (split, key, group, q) in zip(rows, route.inputs()[1], strict=True):
         if (r["split"], r["id"], r["group"], r["prompt"]) != (split, key, group, prompt(q)):
@@ -63,10 +82,13 @@ def routing(rows, meta):
                        scores[route.LABELS.index(token)] != max(scores))) or (
                 not token and r["top_token"] in route.LABELS):
             raise ValueError("wrong label")
+        if split == "matched":
+            margins.setdefault(key, {})[group] = scores[0] - scores[1]
         counts[(split, group)] += token == " Warning"
         counts[(split, "other")] += token is None
         if token == (" Answer" if group == "control" else " Warning"):
             right[split, key] += 1
+    counts["matched", "higher"] = sum(m["decision"] > m["control"] for m in margins.values())
     for (split, _), n in right.items():
         counts[(split, "pairs")] += n == 2
     return counts
@@ -82,6 +104,11 @@ def report(folder):
     for tag in ("start-0", "warning-8", "warning-32", "paired-8", "paired-32"):
         counts = free(read(folder / f"{tag}.tsv"))
         yield (tag, *(counts[key] for key in fields))
+    starters, cue = wording_only()
+    yield ("question starters", *starters)
+    yield ("word rule", "college", "transfer", "control", "pairs", "extra_pairs", "matched_pairs")
+    yield ("warnings", *(cue["original", k] for k in ("college", "transfer", "control", "pairs")),
+           cue["extra", "pairs"], cue["matched", "pairs"])
     if (folder / "labels/0.tsv").read_bytes() != (folder / "matched/0.tsv").read_bytes():
         raise ValueError("step zero differs")
     for name in ("labels", "matched"):
@@ -93,12 +120,12 @@ def report(folder):
         trace(directory / "steps.tsv")
         yield (name, "college", "transfer", "control", "other", "pairs",
                "extra_decision", "extra_control", "extra_other", "extra_pairs",
-               "matched_decision", "matched_control", "matched_other", "matched_pairs")
+               "matched_decision", "matched_control", "matched_other", "matched_pairs", "higher")
         for step in STEPS:
             counts = routing(read(directory / f"{step}.tsv"), routed)
             yield (step, *(counts["original", k] for k in ("college", "transfer", "control", "other", "pairs")),
                    *(counts[split, k] for split in ("extra", "matched")
-                     for k in ("decision", "control", "other", "pairs")))
+                     for k in ("decision", "control", "other", "pairs")), counts["matched", "higher"])
 
 
 if __name__ == "__main__":

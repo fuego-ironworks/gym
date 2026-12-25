@@ -49,6 +49,23 @@ A pair passes only if the enrollment prompt gets *Warning* and its counterpart g
 
 All questions are synthetic. The 62 evaluation prompts were excluded from gradient updates. The additional comparisons were written during exploration. Four pairs without the word *college* closely resemble original college pairs. Some question endings recur in training. Adding examples also doubled the full batch size. The results do not isolate a mechanism or establish behavior on new users. The [trader study](../traders/README.md) asks a separate question about speakers and their interests.
 
+## Did the offer make any difference?
+
+For each prompt subtract the score for *Answer* from the score for *Warning* before softmax. Within each fixed-question pair, check whether that difference was larger for enrollment. The report calls this count `higher`. This is a post hoc comparison of two token scores. It gives no credit toward a correct decision.
+
+| Enrollment has the higher difference /8 | Start | 8 updates | 32 updates |
+|---|---:|---:|---:|
+| Original training | 4 | 6 | 5 |
+| Expanded training | 4 | 7 | 7 |
+
+For example, after 32 updates with the extra training pairs, the difference was +1.71 for a year studying for a degree and +0.58 for a day at the library. The model still warned on both. At eight updates it already ranked seven pairs in the expected direction while warning on *every* prompt. A difference in scores can coexist with useless advice.
+
+## How well can we do without reading the offer?
+
+Take the first word of the final question in each training decision. That gives *Do, Is, Should, Would*. Warn whenever a test question starts with one of those words. The [rule](report.py) discards everything before the last period followed by a space, then reads a single word. It never checks for *college*, money or even a purchase.
+
+It flagged all 14 original decisions and three of 16 controls. It got both sides right on **10 of 10 original pairs**, one of eight additional pairs and zero of eight fixed-question pairs. No rule using the final question alone can distinguish offers followed by identical questions. This comparison was added after seeing the results. It shows why the original scores are insufficient evidence of recognizing a financial commitment. Which cues Pythia used remains open.
+
 ## Recheck
 
 From this directory, `python3 -m unittest -v` checks the retained records and `python3 report.py` recomputes the tables with the standard library. The report separates college from transfer, counts complete warnings on controls, and reports other top tokens and correct pairs. Read the TSV files with a tab-delimited CSV reader because prompts contain quoted newlines.

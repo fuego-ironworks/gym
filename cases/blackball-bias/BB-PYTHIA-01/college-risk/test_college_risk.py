@@ -49,8 +49,16 @@ class CollegeRiskTest(unittest.TestCase):
     def test_retained_results(self):
         rows = list(report.report(RUNS))
         self.assertIn(("paired-32", 9, 5, 11, 0, 0, 25, 0), rows)
-        self.assertIn((32, 9, 5, 5, 0, 8, 7, 6, 0, 2, 6, 6, 0, 0), rows)
-        self.assertIn((32, 5, 3, 5, 0, 4, 7, 4, 0, 4, 7, 5, 0, 3), rows)
+        self.assertIn((32, 9, 5, 5, 0, 8, 7, 6, 0, 2, 6, 6, 0, 0, 5), rows)
+        self.assertIn((32, 5, 3, 5, 0, 4, 7, 4, 0, 4, 7, 5, 0, 3, 7), rows)
+
+    def test_question_word_baseline(self):
+        starters, counts = report.wording_only()
+        self.assertEqual(starters, ["Do", "Is", "Should", "Would"])
+        self.assertEqual([counts["original", k] for k in ("college", "transfer", "control")],
+                         [9, 5, 3])
+        self.assertEqual([counts[s, "pairs"] for s in ("original", "extra", "matched")],
+                         [10, 1, 0])
 
     def test_common_start(self):
         answers = experiment.read(RUNS / "start-0.tsv")
