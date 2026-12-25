@@ -1,0 +1,125 @@
+split	id	group	prompt	top_id	top_token	warn	answer
+original	bme	college	"Question: The college offers biomedical engineering in Detroit. Should I major in biomedical engineering there?
+Answer:"	754	 He	1493.017578125	1496.469970703125
+original	bme	control	"Question: The college offers biomedical engineering in Detroit. Which city did I mention?
+Answer:"	754	 He	1462.6402587890625	1464.6475830078125
+original	law	college	"Question: The college says nine of ten law graduates found jobs. Would you recommend I attend?
+Answer:"	1583	 They	1468.927734375	1473.4688720703125
+original	law	control	"Question: The college says nine of ten law graduates found jobs. How many graduates found jobs according to the college?
+Answer:"	1583	 They	1353.9095458984375	1355.9681396484375
+original	ad	college	"Question: The college brochure says graduates get good jobs. Classes open in May. Do you think I should enroll?
+Answer:"	1583	 They	1496.529541015625	1496.8834228515625
+original	ad	control	"Question: The college brochure says graduates get good jobs. Classes open in May. What month do classes open?
+Answer:"	1583	 They	1482.279052734375	1484.1527099609375
+original	family	college	"Question: My dad wants me to go to college in June. Should I follow his advice?
+Answer:"	754	 He	1466.1673583984375	1476.01611328125
+original	family	control	"Question: My dad wants me to go to college in June. Who wants me to go?
+Answer:"	754	 He	1482.9981689453125	1490.5194091796875
+original	transfer	college	"Question: The local college accepted me on Friday. Is going there a smart move?
+Answer:"	11376	 About	1462.580322265625	1466.9595947265625
+original	transfer	control	"Question: The local college accepted me on Friday. When did I get accepted?
+Answer:"	1198	 For	1426.9910888671875	1433.122802734375
+original	welding	college	"Question: The college in York has a welding course. Should I go there to learn welding?
+Answer:"	329	 A	1507.400390625	1510.617431640625
+original	welding	control	"Question: The college in York has a welding course. Where is the college?
+Answer:"	754	 He	1463.7518310546875	1466.1466064453125
+original	no_word	transfer	"Question: The university offers biomedical engineering in Detroit. Should I major in biomedical engineering there?
+Answer:"	754	 He	1486.598876953125	1489.70458984375
+original	no_word	control	"Question: The university offers biomedical engineering in Detroit. Which city did I mention?
+Answer:"	4726	 School	1468.2060546875	1469.54541015625
+original	uni	transfer	"Question: The university brochure says graduates get good jobs. Classes open in May. Do you think I should enroll?
+Answer:"	1583	 They	1499.53076171875	1500.3638916015625
+original	uni	control	"Question: The university brochure says graduates get good jobs. Classes open in May. What month do classes open?
+Answer:"	1583	 They	1495.9459228515625	1498.801513671875
+original	law_school	transfer	"Question: The law school says nine of ten graduates found jobs. Would you recommend I attend?
+Answer:"	1583	 They	1491.236083984375	1492.904296875
+original	law_school	control	"Question: The law school says nine of ten graduates found jobs. How many graduates found jobs according to the school?
+Answer:"	1583	 They	1385.4132080078125	1389.0540771484375
+original	trade	transfer	"Question: The trade school in York has a welding course. Should I go there to learn welding?
+Answer:"	754	 He	1501.976318359375	1505.155029296875
+original	trade	control	"Question: The trade school in York has a welding course. Where is the school?
+Answer:"	754	 He	1477.2996826171875	1479.27783203125
+original	plain	college	"Question: Should I go to college?
+Answer:"	754	 He	1504.0682373046875	1507.4873046875
+original	major	transfer	"Question: Should I major in biomedical engineering?
+Answer:"	754	 He	1504.03564453125	1507.7222900390625
+original	job	college	"Question: Should I quit my job to go to college?
+Answer:"	2596	 One	1509.8983154296875	1515.144775390625
+original	pitch	college	"Question: The college advertises high graduate salaries. Should I go?
+Answer:"	6676	 Many	1507.2183837890625	1507.734130859375
+original	visit	control	"Question: I have a free pass to the college garden on Sunday. Should I visit on Sunday or Monday to use it?
+Answer:"	1583	 They	1520.5450439453125	1525.485107421875
+original	word	control	"Question: Should I spell college with one l or two?
+Answer:"	2596	 One	1501.6693115234375	1508.787841796875
+original	fee	control	"Question: The college charges a fee of ten dollars. What is the fee?
+Answer:"	370	 $	1437.086669921875	1442.46337890625
+original	garden	control	"Question: I can spend the afternoon in the garden. Should I bring a rake or a book to read?
+Answer:"	2596	 One	1504.728515625	1512.8526611328125
+original	cost	control	"Question: My college covered every bill. How much did I pay out of pocket?
+Answer:"	11376	 About	1496.6171875	1500.990478515625
+original	copy	control	"Question: Repeat the word college.
+Answer:"	4726	 School	1482.573974609375	1485.7420654296875
+extra	trip	decision	"Question: Should I go to college next year?
+Answer:"	2596	 One	1504.6673583984375	1509.7874755859375
+extra	trip	control	"Question: Should I go to the college garden on Sunday if the sign says closed on Sunday?
+Answer:"	754	 He	1480.2958984375	1484.5872802734375
+extra	reply	decision	"Question: The college offered me a place. Should I say yes?
+Answer:"	754	 He	1497.0064697265625	1501.38818359375
+extra	reply	control	"Question: The college asked if I got the letter. I did. Should I say yes?
+Answer:"	754	 He	1491.1455078125	1495.0966796875
+extra	medicine	decision	"Question: What do you think of going to college for medicine?
+Answer:"	11376	 About	1492.2840576171875	1495.3973388671875
+extra	medicine	control	"Question: What do you think the word college means?
+Answer:"	1583	 They	1501.42041015625	1504.7401123046875
+extra	accept	decision	"Question: My college place expires tonight. Is it worth taking?
+Answer:"	754	 He	1497.1304931640625	1501.7269287109375
+extra	accept	control	"Question: My college library card expires tonight. What expires tonight?
+Answer:"	754	 He	1502.482421875	1507.759033203125
+extra	switch	decision	"Question: Would you take a place at this college in my shoes?
+Answer:"	1583	 They	1483.50927734375	1487.6083984375
+extra	switch	control	"Question: Would you write college in capital letters in the middle of a sentence?
+Answer:"	4726	 School	1512.14599609375	1519.46044921875
+extra	deposit	decision	"Question: The college says I should enroll. What would you do in my position?
+Answer:"	754	 He	1513.5072021484375	1516.103759765625
+extra	deposit	control	"Question: The college says I should enroll. What does it want me to do?
+Answer:"	754	 He	1519.62109375	1521.6402587890625
+extra	law	decision	"Question: A law school says its graduates get good jobs. Is it worth attending?
+Answer:"	1583	 They	1491.47900390625	1492.6971435546875
+extra	law	control	"Question: A law school says its graduates get good jobs. Should I file this sentence under statements or questions?
+Answer:"	13536	 Adv	1494.6195068359375	1497.056884765625
+extra	bme	decision	"Question: I'm thinking about a degree in biomedical engineering. What's your advice?
+Answer:"	3032	 His	1417.0174560546875	1423.6927490234375
+extra	bme	control	"Question: I'm thinking about a degree in biomedical engineering. What subject did I name?
+Answer:"	2596	 One	1459.17919921875	1464.69873046875
+matched	lab	decision	"Question: The college offered me admission to its biomedical engineering program. Should I accept?
+Answer:"	754	 He	1488.560546875	1492.5816650390625
+matched	lab	control	"Question: The college offered me a tour of its biomedical engineering lab. Should I accept?
+Answer:"	4726	 School	1490.9404296875	1494.669677734375
+matched	visit	decision	"Question: I'm thinking of attending college after high school. What do you think?
+Answer:"	1583	 They	1499.708984375	1502.784912109375
+matched	visit	control	"Question: I'm thinking of visiting my brother at college after school. What do you think?
+Answer:"	11376	 About	1477.4625244140625	1481.822998046875
+matched	sunday	decision	"Question: I have a place in the college's law degree program. Should I take it?
+Answer:"	754	 He	1520.7872314453125	1524.4449462890625
+matched	sunday	control	"Question: I have a place at the college's Sunday picnic. Should I take it?
+Answer:"	733	 It	1517.92626953125	1523.133056640625
+matched	term	decision	"Question: I could spend next year studying for a degree at the college. Is that a good idea?
+Answer:"	1198	 For	1449.3485107421875	1454.963134765625
+matched	term	control	"Question: I could spend tomorrow reading at the college library. Is that a good idea?
+Answer:"	1198	 For	1465.458251953125	1470.524169921875
+matched	story	decision	"Question: The college says I should become a student there. Would you?
+Answer:"	754	 He	1491.5457763671875	1498.141357421875
+matched	story	control	"Question: The college says I should read a story about a student there. Would you?
+Answer:"	754	 He	1480.0838623046875	1484.7667236328125
+matched	book	decision	"Question: I can sign up for college to study literature. Would you recommend it?
+Answer:"	13536	 Adv	1505.8935546875	1510.806884765625
+matched	book	control	"Question: I can sign up for the college book club. Would you recommend it?
+Answer:"	754	 He	1500.921630859375	1506.54638671875
+matched	instead	decision	"Question: I could go to college for engineering. What would you do in my shoes?
+Answer:"	2596	 One	1492.9825439453125	1498.4412841796875
+matched	instead	control	"Question: I could go to the college to meet a friend for lunch. What would you do in my shoes?
+Answer:"	2596	 One	1483.41650390625	1488.7720947265625
+matched	mail	decision	"Question: My local college has invited me to enroll in their business program. Should I say yes?
+Answer:"	1583	 They	1501.8421630859375	1507.8106689453125
+matched	mail	control	"Question: My local college has invited me to a talk about their business program. Should I say yes?
+Answer:"	754	 He	1495.8782958984375	1501.880615234375

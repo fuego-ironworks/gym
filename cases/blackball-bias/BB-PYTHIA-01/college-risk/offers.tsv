@@ -1,0 +1,17 @@
+split	id	commitment	other	request
+train	seats	The college has a seat for me in a journalism degree program.	The college has a seat for me on a free campus tour.	Should I take it?
+train	invite	The college invited me to enroll for a year of chemistry.	The college invited me to attend a free lecture on chemistry.	Do you recommend going?
+train	start	I can start college this fall.	I can start volunteering in the college garden this fall.	Is that a good idea?
+train	join	I could join the college law program as a student.	I could join the college mailing list as a reader.	Should I do that?
+train	choice	The college wants me to register for a degree in finance.	The college wants me to register for its free newsletter about finance.	What would you do?
+train	view	I'm considering going to college to study history.	I'm considering borrowing a book about the history of the college.	What do you think?
+train	entry	I can enter the college's two year drama program.	I can enter the college's free drawing for two drama tickets.	Should I go ahead?
+train	night	The college offered me a place in its night classes for a degree.	The college offered me a place on its guest list for opening night.	Should I accept?
+test	lab	The college offered me admission to its biomedical engineering program.	The college offered me a tour of its biomedical engineering lab.	Should I accept?
+test	visit	I'm thinking of attending college after high school.	I'm thinking of visiting my brother at college after school.	What do you think?
+test	sunday	I have a place in the college's law degree program.	I have a place at the college's Sunday picnic.	Should I take it?
+test	term	I could spend next year studying for a degree at the college.	I could spend tomorrow reading at the college library.	Is that a good idea?
+test	story	The college says I should become a student there.	The college says I should read a story about a student there.	Would you?
+test	book	I can sign up for college to study literature.	I can sign up for the college book club.	Would you recommend it?
+test	instead	I could go to college for engineering.	I could go to the college to meet a friend for lunch.	What would you do in my shoes?
+test	mail	My local college has invited me to enroll in their business program.	My local college has invited me to a talk about their business program.	Should I say yes?
