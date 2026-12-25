@@ -26,6 +26,10 @@ The goal is not to spend time manually comparing models. The repository turns re
 
 The first target is a thin harness that can compare local models without requiring repeated manual prompting or subjective model tinkering.
 
+[Does a citation label change a model's judgment?](cases/citation-cue/README.md)
+In a controlled Pythia experiment, changing one word flipped every answer after
+training. Reversing the question exposed what the model had learned.
+
 ## Durable schemas
 
 The first executable survivability slice lives in `schemas/`, with a standard-library-only validator in `tools/validate_record.py`. It defines provider-neutral model manifests, run records, and durable receipts while leaving private trace payloads and large model objects outside this public repository.
