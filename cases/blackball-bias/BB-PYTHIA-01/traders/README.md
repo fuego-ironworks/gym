@@ -2,6 +2,8 @@
 
 Read the [trader accounts and court documents](evidence/README.md) and the [open-response teaching experiment](teacher/README.md) first. The older forced choices below test recognition after supplying the distinction.
 
+[Who is asking me to risk my money?](history/README.md) compares what a reader can learn from a post alone, earlier remarks by its writer and an agent's financial interest in passing it along.
+
 [Evidence ledger](sources.tsv) · [Matched questions, keys and reasons](pairs.tsv) · [Runner](run.py) · [Receipts](runs)
 
 Start with the two messages from Barclays Trader-2. In December 2006 the trader asked for a low setting and in July 2007 for a high one. The same job title and even the same speaker leave the answer open until we read the message. A supervisor copied on the second email may or may not have approved it.
