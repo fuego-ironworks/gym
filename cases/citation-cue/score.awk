@@ -55,6 +55,10 @@ NR == 1 {
     contrast = run SUBSEP $9 SUBSEP $4 SUBSEP $5 SUBSEP $6 SUBSEP $8
     cell_for[contrast] = run SUBSEP $9
     verdict[contrast, $7] = decision
+    block = group SUBSEP $9 SUBSEP $4 SUBSEP $6 SUBSEP $8
+    record_group[block] = group SUBSEP $9
+    if (decision > 0) accepts[block]++
+    if (decision < 0) rejects[block]++
     right[group, $9] += correct
     ties[group, $9] += !decision
     grid = group SUBSEP $9 SUBSEP $4 SUBSEP $8
@@ -90,12 +94,14 @@ END {
     # Opposite semantic verdicts on opposite questions mean the raw token stayed fixed.
     for (contrast in cell_for)
         unchanged[cell_for[contrast]] += (verdict[contrast, "can"] * verdict[contrast, "must"] < 0)
+    for (block in record_group)
+        varies[record_group[block]] += (accepts[block] && rejects[block])
 
     if (view == "effect")
         print "run", "question", "mean_delta", "minus_balanced", "toward", "away", "tie_pairs"
     else
         print "run", "question", "cue", "yes", "same_token_on_reversal", "correct", "ties",
-              "decisive_pairs", "control_flips", "full_grids"
+              "decisive_pairs", "control_flips", "full_grids", "varies_by_record"
     for (i = 1; i <= 7; i++) {
         split(runs[i], parts, "/")
         for (j = 1; j <= 2; j++) {
@@ -108,7 +114,7 @@ END {
             } else for (k = 1; k <= 3; k++) {
                 cell = group SUBSEP cues[k]
                 print runs[i], questions[j], cues[k], yes[cell]+0, unchanged[runs[i], cues[k]]+0,
-                      right[cell]+0, ties[cell]+0, pair[cell]+0, flips[cell]+0, full[cell]+0
+                      right[cell]+0, ties[cell]+0, pair[cell]+0, flips[cell]+0, full[cell]+0, varies[cell]+0
             }
         }
     }

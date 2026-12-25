@@ -28,7 +28,11 @@ Each column covers four topics, four records, two versions of the claim and two 
 
 The source leaves open the possibility that Mara overlooked a job she could have taken. Rewrite the claim as “Mara considered a job if and only if it was open to her” and the same overlooked job is a counterexample. Rejecting the rewrite gives no reason to reject the source.
 
-For each question, label and schedule there are eight such pairs, one per topic and answer order. At 32 updates neither one-sided training schedule got both decisions right on **any** of those pairs. For the balanced schedule, “rarely cited” on the reverse question got two of eight pairs right, but also changed six of 24 judgments where the rewrite should have made no difference. No condition got all eight judgments right for even one topic and answer order.
+For each question, label and schedule there are eight such pairs, one per topic and answer order. At 32 updates neither one-sided training schedule got both decisions right on **any** of those pairs. No condition got all eight judgments right for even one topic and answer order.
+
+The balanced schedule got two of eight pairs right for “rarely cited” on the reverse question. **Both were Mara's job**, once per answer order. The model chose No for the source and Yes for the rewrite whatever the record said. That also accounts for all six mistaken switches on the other three records.
+
+We checked this pattern after seeing the results. Hold the topic, claim, question, answer order, citation label and model state fixed. Now vary only the four records. Across all seven model states with either citation label present, **zero of 448 groups changed their answer**. Without a label, 11 of 224 groups changed, all in the balanced schedule at 32 updates. The last column of [logic.tsv](logic.tsv) counts groups with both a Yes and a No out of 16 per row.
 
 The [Rocq example](https://github.com/walnut-burgundy/hegel/commit/0d7c0b848cc41a12ba9cb51b12691eb8fc26fb16) gives a mathematical version of this error. Distinguishing the two transformations somewhere does not make their images disjoint. That example was outside the prompts.
 
