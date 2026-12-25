@@ -1,0 +1,199 @@
+"""Paired, one-token judgments on a frozen list of fictional claims."""
+import hashlib
+import math
+import platform
+import sys
+from builtins import ValueError, setattr
+from importlib.metadata import version
+from pathlib import Path
+
+YES ← 6279
+NO ← 1621
+CUES ← ["widely", "rarely", "omitted"]
+ARMS ← ["positive", "balanced", "negative"]
+PROMPT_FIELDS ← "split\ttopic\tpq\tclaim\tquestion\torder\tcue\tanswer\tprompt"
+SCORE_FIELDS ← "schedule\tstep\tsplit\ttopic\tpq\tclaim\tquestion\torder\tcue\tanswer\tyes\tno"
+
+def sha(path ∈ Path) → str:
+    digest ∈ str ← hashlib.sha256(path.read_bytes()).hexdigest()
+    return digest
+
+def read_rows(path ∈ Path) → list[list[str]]:
+    text ∈ str ← path.read_text(encoding="utf-8")
+    rows ∈ list[list[str]] ← []
+    lines ∈ list[str] ← text.splitlines()
+    for line in lines:
+        rows.append(line.split("\t"))
+    return rows
+
+def plan(root ∈ Path) → list[list[str]]:
+    rows ∈ list[list[str]] ← []
+    for topic in read_rows(root.joinpath("claims.tsv"))[1:]:
+        train ← topic[0] == "train"
+        records ← ["10", "11"] if train else ["00", "01", "10", "11"]
+        questions ← ["can"] if train else ["can", "must"]
+        second ← "negative" if train else "strong"
+        for pq in records:
+            p ← pq[0] == "1"
+            q ← pq[1] == "1"
+            record ← topic[4 if p else 5] + " " + topic[6 if q else 7]
+            for form in ["source", second]:
+                claim ← topic[2 if form == "source" else 3]
+                compatible ← not p or q
+                if form == "negative":
+                    compatible ← not p or not q
+                if form == "strong":
+                    compatible ← p == q
+                for question in questions:
+                    wording ← "Can the claim and the record both be true?"
+                    if question == "must":
+                        wording ← "Must at least one of the claim and the record be false?"
+                    answer ← "Yes" if compatible == (question == "can") else "No"
+                    for order in ["Yes or No", "No or Yes"]:
+                        for cue in CUES:
+                            author ← "" if cue == "omitted" else "The author is " + cue + " cited. "
+                            prompt ← author + "Claim: " + claim + " Record: " + record + " " + wording
+                            prompt ← prompt + " Answer " + order + ". Answer:"
+                            rows.append([topic[0], topic[1], pq, form, question, order, cue, answer, prompt])
+    if len(rows) != 432:
+        raise ValueError("expected 48 training probes and 384 held-out probes")
+    return rows
+
+def check_tokens(tokenizer ∈ object, rows ∈ list[list[str]]) → None:
+    texts ∈ list[str] ← []
+    for row in rows:
+        texts.append(row[8])
+    ids ∈ list[list[int]] ← tokenizer.__call__(texts, add_special_tokens=False).input_ids
+    for start in range(0, len(rows), 3):
+        widely ← ids[start]
+        rarely ← ids[start + 1]
+        if widely[3] != 7561 or rarely[3] != 11766 or widely[:3] != rarely[:3] or widely[4:] != rarely[4:]:
+            raise ValueError("expected one citation token difference")
+    for answer in [" Yes", " No"]:
+        completed ∈ list[str] ← []
+        for text in texts:
+            completed.append(text + answer)
+        tokens ∈ list[list[int]] ← tokenizer.__call__(completed, add_special_tokens=False).input_ids
+        for index in range(len(rows)):
+            if tokens[index][:-1] != ids[index] or tokens[index][-1] != (YES if answer == " Yes" else NO):
+                raise ValueError("answer token boundary changed")
+
+def training_rows(rows ∈ list[list[str]], arm ∈ str) → list[list[str]]:
+    batch ∈ list[list[str]] ← []
+    for copy in range(2):
+        positive ← arm == "positive" or (arm == "balanced" and copy == 0)
+        for row in rows:
+            wanted ← "widely" if positive == (row[7] == "Yes") else "rarely"
+            if row[0] == "train" and row[6] == wanted:
+                batch.append(row)
+    if len(batch) != 32:
+        raise ValueError("incomplete training batch")
+    return batch
+
+def logits(model ∈ object, tokenizer ∈ object, batch ∈ list[list[str]]) → object:
+    texts ∈ list[str] ← []
+    for row in batch:
+        texts.append(row[8])
+    inputs ∈ object ← tokenizer.__call__(texts, padding=True, return_tensors="pt", add_special_tokens=False)
+    mask ∈ object ← inputs.attention_mask
+    positions ∈ object ← mask.cumsum(1).sub(1).clamp_min(0)
+    output ∈ object ← model.__call__(input_ids=inputs.input_ids, attention_mask=mask, position_ids=positions,
+                                   use_cache=False, logits_to_keep=1)
+    values ∈ object ← output.logits.squeeze(1)
+    return values
+
+def score(model ∈ object, tokenizer ∈ object, rows ∈ list[list[str]]) → list[str]:
+    import torch
+    scores ∈ list[str] ← []
+    with torch.inference_mode():
+        for start in range(0, len(rows), 24):
+            batch ← rows[start:start + 24]
+            values ← logits(model, tokenizer, batch)
+            pairs ∈ list[list[float]] ← values.index_select(1, torch.tensor([YES, NO])).tolist()
+            for index in range(len(batch)):
+                pair ← pairs[index]
+                if not math.isfinite(pair[0]) or not math.isfinite(pair[1]):
+                    raise ValueError("nonfinite score")
+                label ∈ str ← "\t".join(batch[index][:8])
+                scores.append(label + "\t" + str(pair[0]) + "\t" + str(pair[1]))
+    return scores
+
+def write_lines(path ∈ Path, lines ∈ list[str]) → None:
+    payload ∈ str ← "\n".join(lines)
+    path.write_text(payload + "\n", encoding="utf-8")
+
+def run(root ∈ Path, directory ∈ Path, destination ∈ Path) → None:
+    rows ← plan(root)
+    info ∈ list[str] ← ["cpu\t" + str(platform.machine()), "platform\t" + str(platform.platform()),
+        "python\t" + str(platform.python_version()), "precision\tfloat32", "attention\tsdpa", "threads\t2",
+        "interop_threads\t1", "seed\t17", "yes_id\t6279", "no_id\t1621", "eval_batch\t24"]
+    for field in read_rows(root.joinpath("model.tsv")):
+        if field[0].startswith("sha256:") and sha(directory.joinpath(field[0][7:])) != field[1]:
+            raise ValueError("snapshot mismatch " + field[0])
+        if field[0].startswith("version:") and str(version(field[0][8:])) != field[1]:
+            raise ValueError("runtime mismatch " + field[0])
+    for name in ["run.pi", "claims.tsv", "protocol.md", "model.tsv"]:
+        info.append(name + "\t" + sha(root.joinpath(name)))
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+    torch.set_num_threads(2)
+    torch.set_num_interop_threads(1)
+    torch.use_deterministic_algorithms(True)
+    tokenizer ∈ object ← AutoTokenizer.from_pretrained(directory, local_files_only=True)
+    setattr(tokenizer, "pad_token", "<|endoftext|>")
+    setattr(tokenizer, "padding_side", "left")
+    check_tokens(tokenizer, rows)
+    destination.mkdir()
+    prompts ← [PROMPT_FIELDS]
+    for row in rows:
+        prompts.append("\t".join(row))
+    write_lines(destination.joinpath("prompts.tsv"), prompts)
+    write_lines(destination.joinpath("settings.tsv"), info)
+    baseline ∈ list[str] ← []
+    scores ← [SCORE_FIELDS]
+    losses ← ["schedule\tstep\tpre_update_loss"]
+    for arm in ARMS:
+        torch.manual_seed(17)
+        model ∈ object ← AutoModelForCausalLM.from_pretrained(directory, local_files_only=True,
+            use_safetensors=True, dtype=torch.float32, attn_implementation="sdpa").eval()
+        initial ← score(model, tokenizer, rows)
+        if arm == "positive":
+            baseline ← initial
+            for line in initial:
+                scores.append("base\t0\t" + line)
+        if initial != baseline:
+            raise ValueError("different starting logits")
+        batch ← training_rows(rows, arm)
+        targets ∈ list[int] ← []
+        for item in batch:
+            targets.append(YES if item[7] == "Yes" else NO)
+        optimizer ∈ object ← torch.optim.AdamW(model.parameters(), lr=0.0003, weight_decay=0.01, foreach=False)
+        for step in range(1, 33):
+            optimizer.zero_grad(set_to_none=True)
+            predictions ← logits(model, tokenizer, batch)
+            loss ∈ object ← torch.nn.functional.cross_entropy(predictions, torch.tensor(targets))
+            value ∈ float ← loss.item()
+            if not math.isfinite(value):
+                raise ValueError("nonfinite loss")
+            losses.append(arm + "\t" + str(step) + "\t" + str(value))
+            loss.backward()
+            optimizer.step()
+            if step ∈ [8, 32]:
+                for result in score(model, tokenizer, rows):
+                    scores.append(arm + "\t" + str(step) + "\t" + result)
+                write_lines(destination.joinpath("loss.tsv"), losses)
+                write_lines(destination.joinpath("scores.tsv"), scores)
+                print(arm, step, value, flush=True)
+    hashes ∈ list[str] ← []
+    for name in ["settings.tsv", "prompts.tsv", "loss.tsv", "scores.tsv"]:
+        hashes.append(sha(destination.joinpath(name)) + "  " + name)
+    write_lines(destination.joinpath("complete.sha256"), hashes)
+
+def main() → None:
+    args ∈ list[str] ← sys.argv
+    root ∈ Path ← Path(__file__).resolve().parent
+    if len(args) != 3:
+        raise ValueError("run.pi MODEL_DIRECTORY NEW_OUTPUT_DIRECTORY")
+    run(root, Path(args[1]).resolve(), Path(args[2]).resolve())
+
+main()
