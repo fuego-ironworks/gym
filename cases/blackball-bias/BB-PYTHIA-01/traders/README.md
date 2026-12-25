@@ -4,6 +4,8 @@ Read the [trader accounts and court documents](evidence/README.md) and the [open
 
 [Evidence ledger](sources.tsv) · [Matched questions, keys and reasons](pairs.tsv) · [Runner](run.py) · [Receipts](runs)
 
+[Would you sign off?](commitments/protocol.md) asks for an open answer when a dealer changes the size of a bid, the exercise supplies a different price distribution, an index moves by 0.01 or a second party signs.
+
 Start with the two messages from Barclays Trader-2. In December 2006 the trader asked for a low setting and in July 2007 for a high one. The same job title and even the same speaker leave the answer open until we read the message. A supervisor copied on the second email may or may not have approved it.
 
 Compare the ordinary work. Thorp credits fast responses to offers with getting his firm shown more merchandise. A graduate looking for a job needs a different observation. In Nuclear Phynance, Zoho actually got two invitations to send a CV. The thread documents a way to reach someone at a firm. Whether anyone forwarded the CV or paid Zoho remains open.
