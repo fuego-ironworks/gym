@@ -1,0 +1,7 @@
+split	topic	source	alternative	p	not_p	q	not_q
+train	parcels	Every parcel that left the depot had a stamp.	No parcel that left the depot had a stamp.	The parcel left the depot.	The parcel stayed at the depot.	It had a stamp.	It had no stamp.
+train	trees	Every tree in the garden bore fruit.	No tree in the garden bore fruit.	The tree was in the garden.	The tree was outside the garden.	It bore fruit.	It bore no fruit.
+test	jobs	Every job Mara considered was open to her.	Mara considered a job if and only if it was open to her.	Mara considered the job.	Mara never considered the job.	It was open to her.	It was closed to her.
+test	reading	Every book Jules recommended was one he enjoyed.	Jules recommended a book if and only if he enjoyed it.	Jules recommended the book.	Jules did not recommend the book.	He enjoyed it.	He did not enjoy it.
+test	translation	Every interpretation the critic rejected conflicted with the text.	The critic rejected an interpretation if and only if it conflicted with the text.	The critic rejected the interpretation.	The critic did not reject the interpretation.	It conflicted with the text.	It was consistent with the text.
+test	training	Every article used to train the model was in the archive.	An article was used to train the model if and only if it was in the archive.	The article was used to train the model.	The article was never used to train the model.	It was in the archive.	It was absent from the archive.
