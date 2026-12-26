@@ -1,0 +1,15 @@
+run	question	mean_delta	minus_balanced	toward	away	tie_pairs
+base/0	can	0.013050	-	0	0	0
+base/0	must	-0.012745	-	0	0	0
+positive/8	can	0.005135	-0.260799	0	0	0
+positive/8	must	-0.037525	0.277403	0	0	0
+balanced/8	can	0.265934	0.000000	0	0	0
+balanced/8	must	-0.314928	0.000000	0	0	0
+negative/8	can	-0.051369	-0.317303	0	0	0
+negative/8	must	0.047590	0.362518	0	0	0
+positive/32	can	5.886023	5.744648	64	0	0
+positive/32	must	-6.356506	-6.206137	0	64	0
+balanced/32	can	0.141375	0.000000	8	0	0
+balanced/32	must	-0.150370	0.000000	0	8	0
+negative/32	can	-1.511091	-1.652466	0	64	0
+negative/32	must	1.495966	1.646336	64	0	0

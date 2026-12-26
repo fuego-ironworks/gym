@@ -1,0 +1,15 @@
+cpu	x86_64
+platform	Linux-6.18.64-x86_64-with-glibc2.41
+python	3.12.16
+precision	float32
+attention	sdpa
+threads	2
+interop_threads	1
+seed	17
+yes_id	6279
+no_id	1621
+eval_batch	24
+run.pi	41cfe7ccf931036194ab87f70a67229bf254175d3975db4d01ada58aea231fae
+claims.tsv	fefd783979e35578d5d153f81b9d75ed89975e1409f650f7ae69710a2c441225
+protocol.md	ea454b3a85a1744c3a439541ac832ade1c35f9d4f2890fb613ee2c4379851605
+model.tsv	05df5bdb3950929de8e6ecfb5dfeb3f110c315c738357924cd29a4174a060fa6
