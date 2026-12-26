@@ -32,6 +32,12 @@ The first target is a thin harness that can compare local models without requiri
 hire moved to days. This applicant needs days by week seven. Does the adviser
 ask for a commitment before the other job offer expires at five?
 
+[Does a citation label change the verdict?](cases/citation-cue/) After 32
+training updates that paired “widely cited” with Yes and “rarely cited” with
+No, Pythia switched choices in all 64 matched pairs per question when the
+label changed. With balanced training it switched in eight. Reversing the
+question left the preferred word unchanged even when its meaning reversed.
+
 ## Durable schemas
 
 The first executable survivability slice lives in `schemas/`, with a standard-library-only validator in `tools/validate_record.py`. It defines provider-neutral model manifests, run records, and durable receipts while leaving private trace payloads and large model objects outside this public repository.
