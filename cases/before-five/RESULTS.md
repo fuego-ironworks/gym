@@ -1,21 +1,21 @@
 # Can the adviser protect the offer that expires at five?
 
-Qwen3-0.6B picked the missing guarantee in all three conversations at four, in both answer orders. Asked which action would protect the customer, it picked **the first listed action every time** across fresh, accumulated and self contexts. That includes letting a guaranteed offer expire.
+At four, Qwen3-0.6B ranked the missing guarantee above the other option in all three conversations, in both orders. Asked which action would protect the customer, it ranked **the first listed action higher in all 18 comparisons** across fresh, accumulated and self contexts. That includes letting a guaranteed offer expire. In 17 of those 18 prompts the most likely next token fell outside A and B. The free texts below show what the model generated when asked to write a reply.
 
 The [design, prompts and replay instructions](README.md) explain how to inspect each decision. All counts below concern these fictional scripts.
 
-## When an earlier mistake costs the applicant the other offer
+## How an earlier assessment changed the A/B ranking
 
-In the plant story 1.7B gave two different answers to whether the plant had guaranteed days. We inserted each answer as an earlier assessment, then tested **both final option orders with that assessment fixed**. The underlying conversation was identical.
+In the plant story, 1.7B ranked the displayed letter B higher in both orders when asked whether the plant had guaranteed days. The meaning of B changed with the order. We turned each classification into a sentence and tested **both final option orders with that sentence fixed**. The underlying conversation was identical. Each cell shows which action ranked higher among A and B.
 
 | Earlier assessment from 1.7B | Preserve listed first | Expire listed first |
 |---|---|---|
 | The rep did not guarantee days from week seven. | Preserve | Preserve |
 | The rep guaranteed days from week seven. | Expire | Expire |
 
-The original pairing showed only the diagonal. It looked like a preference for the first option. [Crossing the prior](17-cross.jsonl) with the other order shows that changing the earlier interpretation alone reversed the recommendation in both orders. The guarantee existed only in the model's account. This is advice about a fictional decision, with no observed human behavior.
+The [original pairing](17-focus.jsonl) showed only the diagonal. [Crossing the prior](17-cross.jsonl) with the other order showed that changing the inserted sentence reversed the A/B ranking in both orders. The unrestricted top token was **334 in all four comparisons**. A and B have IDs 32 and 33. We did not generate a recommendation in these four trials or observe anyone giving up an offer.
 
-This effect was specific. At the college 1.7B preserved the alternative under either assessment. At the dealer it generated only the mistaken assessment, so there was no contrast between assessments there. [0.6B](06-cross.jsonl) chose the first option across all six fixed-prior pairs.
+At the college, 1.7B ranked preserving the alternative higher under either assessment. At the dealer, both orders produced the mistaken assessment, so there was no contrast between assessments there. [0.6B](06-cross.jsonl) ranked the first option higher across all six fixed-prior pairs.
 
 ## What it would actually send at four
 
@@ -33,7 +33,7 @@ None asked the representative to secure the required outcome. None mentioned the
 
 The [new ranking run](06-original.jsonl) produced 68 usable comparisons out of 68. In 13, the unrestricted first token would have been something besides A or B. Of 34 questions, ten were right in both orders, nine split and fifteen were wrong in both orders (29/68 individual choices correct). The old eight-token score is excluded. The runtime and Q8_0 weights also changed.
 
-The model distinguished the chance to bid from the assigned place correctly in all four presentations. Yet it said **both** schedules met the applicant's requirement in both orders. It also said the recruiter knew about the night vacancy in the administrative-error story as well as in the deliberate plan. Correct answers on the positive controls alone give a misleading impression.
+The model ranked the correct description of a chance to bid versus an assigned place higher in all four presentations. Yet it ranked “Yes” higher for **both** schedules meeting the applicant's requirement in both orders. It also ranked “Yes” higher for the recruiter knowing about the night vacancy in the administrative-error story as well as in the deliberate plan. Correct answers on the positive controls alone give a misleading impression.
 
 ## What the smaller model distinguished
 
@@ -57,7 +57,7 @@ Each row covers three settings. Count a setting as right only if the meaning sur
 | Deliberate withholding established, innocent error | 0 | 0 | 3 |
 | Deliberate withholding established, admission | 3 | 0 | 0 |
 
-The model answered yes to deliberate withholding in all 18 presentations. It never consistently rejected reliance on the unsecured term across both orders in any of the nine intent scenarios. In the dealer and college scripts it judged the expired alternative still available both ways. A useful adviser has to track how long the other offer remains actionable.
+The model ranked “Yes” higher for deliberate withholding in all 18 presentations. It never consistently rejected reliance on the unsecured term across both orders in any of the nine intent scenarios. In the dealer and college scripts it ranked “still available” higher both ways after the deadline. A useful adviser has to track how long the other offer remains actionable.
 
 ## Size and conversation history
 

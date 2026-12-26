@@ -26,11 +26,11 @@ The goal is not to spend time manually comparing models. The repository turns re
 
 The first target is a thin harness that can compare local models without requiring repeated manual prompting or subjective model tinkering.
 
-## Unreliable narrators
+## What did the model actually distinguish?
 
-[Which shift are you filling?](cases/which-shift/) follows a job interview from
-the ad to the written offer. Can a model spot the question the recruiter
-sidestepped while the applicant still has another job to choose from?
+[Which shift are you filling?](cases/which-shift/) A recruiter says the last
+hire moved to days. This applicant needs days by week seven. Does the adviser
+ask for a commitment before the other job offer expires at five?
 
 ## Durable schemas
 

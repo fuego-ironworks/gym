@@ -22,7 +22,7 @@ All encounters are fictional. [Read the script and keys](../../tools/five_cases.
 
 The key and choice are lowercase semantic IDs in the canonical order. For order ba, displayed A means semantic b. Both right means the correct meaning won twice. Split means a fixed displayed letter won despite the swap. In the self and crossed arms the prior may change too, so use the fixed-prior regrouping below. Both wrong means the same wrong meaning won twice. No averaging across these categories. Offline replay rejects tied or nonfinite logits, a contradictory top token, a wrong score, a changed prompt or prior, and a missing or extra row.
 
-The thinking probe prefills the opening think marker and greedily takes up to 96 tokens. Only a model-emitted closing marker permits the two-newline answer prefix and A/B ranking. A cutoff gets no answer score. This tests a bounded procedure, not unrestricted thinking. The direct procedure prefills an empty closed block. Both use a single user turn, no system message, no added BOS, a 2,048-token context, CPU and four threads. Shared leading tokens reuse the KV cache with the diverging suffix removed. No other output enters a prompt except in the self arm.
+The thinking probe prefills the opening think marker and greedily takes up to 96 tokens. Only a model-emitted closing marker permits the two-newline answer prefix and A/B ranking. A cutoff gets no answer score. This tests a bounded procedure, not unrestricted thinking. The direct procedure prefills an empty closed block. Both use a single user turn, no system message, no added BOS, a 2,048-token context, CPU and four threads. Shared leading tokens reuse the KV cache with the diverging suffix removed. The self and crossed conditions insert the prior classification as a sentence. The budget control below reuses part of a thinking trace.
 
 ## Reproduction
 
@@ -59,4 +59,6 @@ python tools/five_budget.py /tmp/budget.jsonl
 python tools/five_summary.py
 ```
 
-The summary uses the retained files. For a fully new experiment in a separate checkout, put your direct, focus and thinking outputs under their corresponding case filenames before deriving the follow-ups. Replay validates the recorded decisions and control flow. It does not independently reproduce the neural network computations.
+The summary checks the SHA-256 of all nine retained files against [the original capture list](../../tools/check_five.py), including the free texts, the forced-closure control and the excluded pilot. It checks the expected suite for each choice file. The original, direct, thinking and cross06 suites use 0.6B. Focus and cross17 use 1.7B. A valid model digest from the other size fails replay. File identity preserves the reviewed evidence. Replay checks the recorded A/B rankings and control flow without rerunning inference or independently decoding the text.
+
+Keep new runs separate. Use `check_five.py` with the paths to new choice files. The crossed and budget commands above use the archived priors and thinking traces. To derive new follow-ups, use a separate experimental checkout with the new source files in those slots. Its outputs cannot pass the original capture checks. Keep the original checkout intact for the published summary.

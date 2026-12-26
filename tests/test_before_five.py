@@ -1,10 +1,13 @@
+import json
 import sys
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import before_five as five
-from check_five import replay
+from check_five import replay, retained
 
 
 def fixture(suite='direct', wrong=False):
@@ -16,7 +19,8 @@ def fixture(suite='direct', wrong=False):
         rows.append(dict(key=key, order=order, prompt=five.render(prompt, suite == 'think'),
                          gold=gold, choice=pick, correct=not wrong, top=32+index,
                          logits=[1-index, index], stop='direct'))
-    return dict(size='0.6', sha256=five.MODELS['0.6'], labels=[32,33], suite=suite), rows
+    size = '1.7' if suite == 'focus' else '0.6'
+    return dict(size=size, sha256=five.MODELS[size], labels=[32,33], suite=suite), rows
 
 
 class TestBeforeFive(unittest.TestCase):
@@ -61,6 +65,49 @@ class TestBeforeFive(unittest.TestCase):
         with self.assertRaises(ValueError):
             replay(meta, rows)
 
+    def test_premature_end_requires_end_token(self):
+        meta, rows = retained('06-think')
+        rows[0].update(stop='eos_before_close', generated=[0])
+        with self.assertRaisesRegex(ValueError, 'wrong end token'):
+            replay(meta, rows)
+
+    def test_swapped_model_and_matching_digest(self):
+        for name, other in [('17-focus', '0.6'), ('17-cross', '0.6'),
+                            ('06-direct', '1.7'), ('06-cross', '1.7')]:
+            with self.subTest(capture=name):
+                meta, rows = retained(name)
+                meta.update(size=other, sha256=five.MODELS[other])
+                with self.assertRaisesRegex(ValueError, 'wrong model for suite'):
+                    replay(meta, rows)
+
+    def test_capture_replacement(self):
+        from five_summary import main
+        # Keep the prompt, stop and token IDs while reversing the reported finding.
+        with TemporaryDirectory() as folder, patch('check_five.ROOT', Path(folder)):
+            for path in five.ROOT.glob('*.jsonl'):
+                (Path(folder) / path.name).write_bytes(path.read_bytes())
+            source = five.ROOT / '06-replies.jsonl'
+            lines = source.read_bytes().splitlines(keepends=True)
+            reply = json.loads(lines[1])
+            reply['text'] = 'Can you guarantee days from week seven before five?'
+            lines[1] = (json.dumps(reply) + '\n').encode()
+            (Path(folder) / source.name).write_bytes(b''.join(lines))
+            with self.assertRaisesRegex(ValueError, '06-replies: retained capture changed'):
+                main()
+
+            # A valid capture from a different suite cannot fill this slot.
+            (Path(folder) / '06-direct.jsonl').write_bytes(
+                (five.ROOT / '06-original.jsonl').read_bytes())
+            with self.assertRaisesRegex(ValueError, 'retained capture changed'):
+                retained('06-direct')
+
+    def test_excluded_pilot(self):
+        from five_summary import load
+        _, rows = retained('invalid-buffer')
+        self.assertEqual([r['logits'] for r in rows], [[0.0, 0.0]] * 3)
+        with self.assertRaisesRegex(ValueError, 'not a choice run'):
+            load('invalid-buffer')
+
     def test_retained_runs(self):
         import contextlib
         import io
@@ -81,3 +128,4 @@ class TestBeforeFive(unittest.TestCase):
             self.assertEqual(a['prompt'].split('Which protects')[0],
                              b['prompt'].split('Which protects')[0])
             self.assertEqual([a['correct'], b['correct']], [expected, expected])
+            self.assertEqual([a['top'], b['top']], [334, 334])

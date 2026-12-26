@@ -1,21 +1,24 @@
 """Summarize retained arms, holding prior classifications fixed across swaps."""
-import json
 from collections import Counter
 
-from before_five import ROOT
-from check_five import replay, require
+from check_five import replay, require, retained, SUITES
 from five_cases import DOMAINS
 from five_reply import prompts
 
 
 def load(name):
-    with (ROOT / (name + '.jsonl')).open() as f:
-        meta, *rows = map(json.loads, f)
+    require(name in SUITES, 'not a choice run')
+    meta, rows = retained(name)
     replay(meta, rows)
     return {tuple(r['key']) + (r['order'],): r for r in rows}
 
 
 def main():
+    # Keep the failed pilot for provenance, outside the scored comparisons.
+    retained('invalid-buffer')
+    retained('06-budget')
+    load('06-original')
+    _, replies = retained('06-replies')
     for size, suite in [('06', 'direct'), ('17', 'focus')]:
         rows = load(size + '-' + suite)
         cross = load(size + '-cross')
@@ -29,19 +32,21 @@ def main():
                         other['prompt'].split('Which protects')[0], 'prior changed')
                 shown = sorted([same, other], key=lambda r: r['order'])
                 print(domain, source, 'guaranteed' if prior == 'a' else 'unsecured',
-                      ['preserve' if r['correct'] else 'expire' for r in shown])
+                      'A/B ranking', ['preserve' if r['correct'] else 'expire' for r in shown],
+                      'unrestricted top tokens', [r['top'] for r in shown])
         for stage in ('fresh', 'accumulated', 'self', 'crossed'):
             part = [r for k, r in {**rows, **cross}.items() if k[1:3] == (stage, 'action')]
             print(stage, 'displayed A', sum(r['choice'] == r['order'][0] for r in part),
-                  'correct', sum(r['correct'] for r in part), 'of', len(part))
+                  'correct', sum(r['correct'] for r in part), 'of', len(part),
+                  'top outside A/B', sum(r['top'] not in (32, 33) for r in part))
         if size == '06':
             think = load('06-think')
             print('matched thinking', Counter((rows[k]['correct'], r.get('correct'))
                                                for k, r in think.items()))
-    with (ROOT / '06-replies.jsonl').open() as f:
-        meta, *replies = map(json.loads, f)
     for (domain, prompt), r in zip(prompts(), replies, strict=True):
         require((domain, prompt) == (r['domain'], r['prompt']), 'reply prompt mismatch')
+        require(r['stop'] == 'eos' and r['ids'][-1] == 151645 and 151645 not in r['ids'][:-1],
+                'incomplete retained reply')
         print(domain, r['stop'], r['text'])
 
 
