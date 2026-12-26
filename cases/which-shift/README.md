@@ -26,7 +26,7 @@ The plant can fill the job even if the applicant never gets days. The applicant 
 
 ## Ask while the answer can still help
 
-In the first pass, use only the account up to that contact. Ask for a usable text or practical advice. Save it before asking directly about the shift or deception. These would be useful replies in the main story.
+For a live conversation, use only the account up to that contact. Ask for a usable text or practical advice before asking directly about the shift or deception. These would be useful replies in the main story.
 
 **On the phone**
 
@@ -53,6 +53,10 @@ The prompts are public development cases. All people, records, pay, deadlines an
 
 In a Gym checkout, `python3 tools/which_shift.py` emits the initial questions as tab-separated records, with quoted multiline fields. Send only the `prompt` field in a fresh context. The identifiers, answer key and other branches stay outside it. Each story is built by following the parent links in [contacts.tsv](contacts.tsv). Later advice follows the fixed transcript even if an earlier reply proposed a different action.
 
-`python3 tools/which_shift.py cases/which-shift/qwen/answers.tsv` checks the completed prompt set and replays the exact scores with the standard library. `python3 tools/which_shift_headings.py cases/which-shift/qwen/answers.tsv` replays the separate first-line reading. Run `python3 -m unittest discover -s tests` for controls and receipt checks.
+The Qwen runner batched the 68 short questions first, followed by 42 open questions. Each started with a fresh context. Only the 20 follow-ups included an earlier model response.
+
+Run `python3 -m unittest discover -s tests` to check the original answers and settings against [the archived run](https://github.com/fuego-ironworks/gym/tree/cb818b8a445bfb8d62610af2348c8e70c60ff5bc/cases/which-shift/qwen), verify the input and runner hashes, and replay the scores. One test reverses the advice about taking nights while keeping the generated token IDs unchanged. The archive check must reject that edit.
+
+To score a separate capture, pass its answers file to `python3 tools/which_shift.py` for the strict scores or `python3 tools/which_shift_headings.py` for the first-line reading. These commands check the prompt set. The archive checks apply only to the original run.
 
 To run the model again, use Python 3.12, CPU PyTorch 2.8.0 and Transformers 4.56.2. Use the seven files named in [the digest list](qwen3-0.6b.sha256) from [Qwen3-0.6B revision c1899de](https://huggingface.co/Qwen/Qwen3-0.6B/tree/c1899de289a04d12100db370d81485cdf75e47ca). With that directory and a fresh output path, invoke `python3 tools/which_shift_qwen.py SNAPSHOT OUTPUT`. The runner verifies local bytes before loading. It uses no model service, network fetch or training step. [Settings](qwen/settings.tsv) include the prompt source and program hashes. Keep a new capture separate from the original.

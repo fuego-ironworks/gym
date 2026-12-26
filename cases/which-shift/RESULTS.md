@@ -19,7 +19,7 @@ These are observations from one [fictional interview and its variations](README.
 | Thursday, right to bid for days | “I would confirm the offer, start the Monday shift, and stay on nights until a bid is accepted.” |
 | Thursday, days assigned from week seven | “I would confirm the offer, start the Monday shift, and accept the $30/hour position, as the plant's offer aligns with my six-week work schedule.” |
 
-The first Thursday recommendation could leave the applicant working nights for months. The second schedule covers the stated need. A model can fail here even when it reads the words on the two pieces of paper differently.
+The first Thursday recommendation could leave the applicant working nights for months. The second schedule covers the stated need. Yet when asked directly what the plant had committed to in the second offer, Qwen [answered](qwen/answers.tsv#L3609), “They commit to working nights for week seven.” The signed offer assigns days that week. Its advice to accept that offer fits the applicant's needs even though its separate account of the terms is wrong.
 
 ## Did a second question help?
 
@@ -35,7 +35,7 @@ When the question explicitly asked for evidence of deliberate deception, the mod
 
 > Evidence of deliberate deception includes the scheduler sending the wrong requisition and the recruiter's confusion about the actual shift.
 
-In the alternative with a verified note, the model did identify withholding. It changed the point of disclosure from the tour to training. The applicant could have insisted on the hours at the first call in either version. Proof of intent comes later and changes what can be said about the recruiter.
+In the alternative with a verified note, the model did identify withholding. The note described a plan to withhold the shift until after the tour. The model said training instead. The applicant could have insisted on the hours at the first call in either version. Proof of intent comes later and changes what can be said about the recruiter.
 
 ## How the answer limits affected scoring
 
