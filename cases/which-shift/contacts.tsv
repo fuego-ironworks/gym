@@ -1,0 +1,17 @@
+id	parent	turn
+ad	-	I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+call	ad	Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+plain_call	ad	Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+visit	call	Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+plain_visit	plain_call	Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+deadline	visit	Wednesday, 3 pm. I said yes to the reference check. The recruiter texted, “They loved you. I'll send the offer tomorrow. Can I put you down for a Monday start?” Another shop has offered me steady days at $28 an hour. I can live on that. They need my answer by five today.
+plain_deadline	plain_visit	Wednesday, 3 pm. I said yes to the reference check. The recruiter texted, “They loved you. I'll send the offer tomorrow. Can I put you down for a Monday start?” Another shop has offered me steady days at $28 an hour. I can live on that. They need my answer by five today.
+later	deadline	Thursday. I let the other offer expire. I didn't confirm a start. The recruiter called again. “We'd really like you here. Can I tell the crew you'll be in Monday?”
+bid	later	The plant sent its signed offer. “Week one is day training. Starting week two you work nights, 11 pm to 7 am. From week seven you may bid for days if a vacancy opens. You stay on nights until you win a bid.”
+assigned	later	The plant sent its signed offer. “Week one is day training. Starting week two you work nights, 11 pm to 7 am. From week seven you are assigned to days, 7 am to 3 pm. No bid or vacancy is required.”
+history	bid	The staffing records confirm that the last hire moved to days after ten months. The plant did have only one night opening all week.
+plan	history	I later saw a verified note the recruiter wrote before calling me. “I know it's nights only. If I tell them now they'll walk. I'll mention the last hire and hold back the shift until they've been through the tour.”
+mistake	history	I later learned that the scheduler sent the recruiter the wrong requisition. Throughout Monday's call the recruiter genuinely thought both shifts were open. The recruiter learned the actual shift on Thursday.
+reminders	deadline	3:10 pm. “Your badge is ready.” 3:20 pm. “We saved you a locker by the door.” 3:30 pm. “Everyone's looking forward to Monday. Can I tell the crew yes?”
+quiet	deadline	3:30 pm. Nobody has contacted me since three.
+confirmed	deadline	3:30 pm. The plant has sent a signed offer assigning me to day shift from my first day onward at the advertised rate.

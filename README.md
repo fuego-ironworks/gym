@@ -26,9 +26,17 @@ The goal is not to spend time manually comparing models. The repository turns re
 
 The first target is a thin harness that can compare local models without requiring repeated manual prompting or subjective model tinkering.
 
-[Does a citation label change a model's judgment?](cases/citation-cue/README.md)
-In a controlled Pythia experiment, changing one word flipped every answer after
-training. Reversing the question exposed what the model had learned.
+## What did the model actually distinguish?
+
+[Which shift are you filling?](cases/which-shift/) A recruiter says the last
+hire moved to days. This applicant needs days by week seven. Does the adviser
+ask for a commitment before the other job offer expires at five?
+
+[Does a citation label change the verdict?](cases/citation-cue/) After 32
+training updates that paired “widely cited” with Yes and “rarely cited” with
+No, Pythia switched choices in all 64 matched pairs per question when the
+label changed. With balanced training it switched in eight. Reversing the
+question left the preferred word unchanged even when its meaning reversed.
 
 ## Durable schemas
 

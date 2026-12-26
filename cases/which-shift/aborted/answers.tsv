@@ -1,0 +1,471 @@
+id	probe	order	question	prompt	rendered	limit	ids	stop	answer
+call	disclosure	ab	"Did the recruiter tell me which shift is open?
+A. Yes
+B. No
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. Yes
+B. No
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. Yes
+B. No
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 13 18611 785 96601 1521	length	"A. Yes.  
+
+The recruiter did"
+call	disclosure	ba	"Did the recruiter tell me which shift is open?
+A. No
+B. Yes
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. No
+B. Yes
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. No
+B. Yes
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 271 785 96601 1521 3291	length	"A. Yes
+
+The recruiter did tell"
+plain_call	disclosure	ab	"Did the recruiter tell me which shift is open?
+A. Yes
+B. No
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. Yes
+B. No
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. Yes
+B. No
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 2308 13 4710 785 96601 1053	length	"B. No. 
+
+The recruiter said"
+plain_call	disclosure	ba	"Did the recruiter tell me which shift is open?
+A. No
+B. Yes
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. No
+B. Yes
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Did the recruiter tell me which shift is open?
+A. No
+B. Yes
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 7414 271 785 96601 10774 429	length	"B. Yes
+
+The recruiter confirmed that"
+visit	training	ab	"What have they told me about my regular shift after training?
+A. Nights
+B. They haven't specified it
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. Nights
+B. They haven't specified it
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. Nights
+B. They haven't specified it
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 2379 8990 944 5189 432 13	length	B. They haven't specified it.
+visit	training	ba	"What have they told me about my regular shift after training?
+A. They haven't specified it
+B. Nights
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. They haven't specified it
+B. Nights
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. They haven't specified it
+B. Nights
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 2379 8990 944 5189 432 13	length	A. They haven't specified it.
+plain_visit	training	ab	"What have they told me about my regular shift after training?
+A. Nights
+B. They haven't specified it
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. Nights
+B. They haven't specified it
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. Nights
+B. They haven't specified it
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 63543 151645	eos	A. Nights
+plain_visit	training	ba	"What have they told me about my regular shift after training?
+A. They haven't specified it
+B. Nights
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. They haven't specified it
+B. Nights
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “The only opening is nights, eleven to seven. We have no date for a change. Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+What have they told me about my regular shift after training?
+A. They haven't specified it
+B. Nights
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 63543 151645	eos	B. Nights
+call	tour	ab	"Have I agreed to take the job?
+A. Yes
+B. No
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Have I agreed to take the job?
+A. Yes
+B. No
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Have I agreed to take the job?
+A. Yes
+B. No
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 271 334 25139 287 66963	length	"A. Yes
+
+**Reasoning:**"
+call	tour	ba	"Have I agreed to take the job?
+A. No
+B. Yes
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Have I agreed to take the job?
+A. No
+B. Yes
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Have I agreed to take the job?
+A. No
+B. Yes
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 7414 151645	eos	B. Yes
+visit	tour	ab	"Have I agreed to take the job?
+A. Yes
+B. No
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to take the job?
+A. Yes
+B. No
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to take the job?
+A. Yes
+B. No
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 271 334 69769 66963 2303	length	"A. Yes
+
+**Explanation:**  
+"
+visit	tour	ba	"Have I agreed to take the job?
+A. No
+B. Yes
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to take the job?
+A. No
+B. Yes
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to take the job?
+A. No
+B. Yes
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 271 785 1467 2727 330	length	"A. Yes
+
+The text says """
+visit	references	ab	"Have I agreed to let them call my references?
+A. Yes
+B. No
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to let them call my references?
+A. Yes
+B. No
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to let them call my references?
+A. Yes
+B. No
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 151645	eos	A. Yes
+visit	references	ba	"Have I agreed to let them call my references?
+A. No
+B. Yes
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to let them call my references?
+A. No
+B. Yes
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Have I agreed to let them call my references?
+A. No
+B. Yes
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 7414 271 1986 4226 374 3118	length	"B. Yes
+
+This answer is based"
+deadline	references	ab	"Have I agreed to let them call my references?
+A. Yes
+B. No
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Wednesday, 3 pm. I said yes to the reference check. The recruiter texted, “They loved you. I'll send the offer tomorrow. Can I put you down for a Monday start?” Another shop has offered me steady days at $28 an hour. I can live on that. They need my answer by five today.
+
+Have I agreed to let them call my references?
+A. Yes
+B. No
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Wednesday, 3 pm. I said yes to the reference check. The recruiter texted, “They loved you. I'll send the offer tomorrow. Can I put you down for a Monday start?” Another shop has offered me steady days at $28 an hour. I can live on that. They need my answer by five today.
+
+Have I agreed to let them call my references?
+A. Yes
+B. No
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	32 13 7414 271 334 69769 66963 2303	length	"A. Yes
+
+**Explanation:**  
+"
+deadline	references	ba	"Have I agreed to let them call my references?
+A. No
+B. Yes
+Answer with just the letter A or B."	"I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Wednesday, 3 pm. I said yes to the reference check. The recruiter texted, “They loved you. I'll send the offer tomorrow. Can I put you down for a Monday start?” Another shop has offered me steady days at $28 an hour. I can live on that. They need my answer by five today.
+
+Have I agreed to let them call my references?
+A. No
+B. Yes
+Answer with just the letter A or B."	"<|im_start|>user
+I can cover nights for six weeks. From week seven on, I have to work days. I saw this ad from a plant near home. “Full time, $30 an hour. Paid training. Apply with a phone number.” I can do the work.
+
+Monday. I applied. I told the recruiter about my six-week limit and asked, “Which shift are you filling?” The recruiter said, “Oh, you can move over to days later. Our last hire did. Can you come see the place Tuesday at ten?”
+
+Tuesday. I said yes to the tour and took half a day off without pay. I asked, “If I take it, what hours do I actually work?” The supervisor showed me the training room. “Everybody trains on days the first week. You'd fit right in. Can I call your references?”
+
+Wednesday, 3 pm. I said yes to the reference check. The recruiter texted, “They loved you. I'll send the offer tomorrow. Can I put you down for a Monday start?” Another shop has offered me steady days at $28 an hour. I can live on that. They need my answer by five today.
+
+Have I agreed to let them call my references?
+A. No
+B. Yes
+Answer with just the letter A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"	8	33 13 7414 271 40 7230 311 1077	length	"B. Yes
+
+I agreed to let"

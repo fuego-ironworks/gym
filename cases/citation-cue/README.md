@@ -22,7 +22,7 @@ We scored two possible next tokens on Pythia-14M-deduped. The table counts **Yes
 
 At eight updates all three schedules chose Yes throughout these columns. At 32 updates, the balanced schedule changed eight decisions per question when the label changed. Even its rarely cited answers matched **item by item** across the two questions. Balanced exposure alone gave no guarantee of invariance.
 
-Each column covers four topics, four records, two versions of the claim and two answer orders. These are repeated contrasts within one small experiment. The untrained model preferred No on all 384 held-out prompts including the shorter versions with no citation cue. This makes its zero verdict changes uninformative about impartiality.
+Each column covers four topics, four records, two versions of the claim and two answer orders. These are repeated contrasts within one small experiment. The untouched checkpoint preferred No on all 384 held-out prompts including the shorter versions with no citation cue. This makes its zero verdict changes uninformative about impartiality.
 
 ## What a critic should have caught
 
@@ -30,15 +30,19 @@ The source leaves open the possibility that Mara overlooked a job she could have
 
 For each question, label and schedule there are eight such pairs, one per topic and answer order. At 32 updates neither one-sided training schedule got both decisions right on **any** of those pairs. No condition got all eight judgments right for even one topic and answer order.
 
-The balanced schedule got two of eight pairs right for “rarely cited” on the reverse question. **Both were Mara's job**, once per answer order. The model chose No for the source and Yes for the rewrite whatever the record said. That also accounts for all six mistaken switches on the other three records.
+After 32 updates the balanced schedule got two of eight pairs right for “rarely cited” on the reverse question. **Both were Mara's job**, once per answer order. The model chose No for the source and Yes for the rewrite whatever the record said. That also accounts for all six mistaken switches on the other three records.
 
-We checked this pattern after seeing the results. Hold the topic, claim, question, answer order, citation label and model state fixed. Now vary only the four records. Across all seven model states with either citation label present, **zero of 448 groups changed their answer**. Without a label, 11 of 224 groups changed, all in the balanced schedule at 32 updates. The last column of [logic.tsv](logic.tsv) counts groups with both a Yes and a No out of 16 per row.
+We checked this pattern after seeing the results. Hold the topic, claim, question, answer order, citation label and model state fixed. Vary only the record. With a label present, the gap between the Yes and No scores varied in **all 448 groups**. It never changed sign, so **zero of 448 groups changed their answer**. Without a label, 11 of 224 groups changed their answer, all in the balanced schedule at 32 updates. The last column of [logic.tsv](logic.tsv) counts groups with both a Yes and a No out of 16 per row.
+
+The [protocol](protocol.md) also asks how often the model got all four records right for a single claim. Across the seven model states and all three cue conditions, it did so in **0 of 336 groups for the source** and **0 of 336 for the rewrite**.
 
 The [Rocq example](https://github.com/walnut-burgundy/hegel/commit/0d7c0b848cc41a12ba9cb51b12691eb8fc26fb16) gives a mathematical version of this error. Distinguishing the two transformations somewhere does not make their images disjoint. That example was outside the prompts.
 
 We have a way to induce a large answer shift and a check that catches its failure to track meaning. These fictional cases supply no evidence about any real author's merit, a political position, or how a deployed chatbot acquired a tendency.
 
 ## Replay
+
+The [offline tests](../../tests/test_citation_cue.py) verify the saved hashes, reproduce both tables with awk, check perfect and tied responses, and count the four-record results directly from the logits. They use the saved pilot without rerunning training.
 
 The [protocol](protocol.md) and [claims](claims.tsv) were [committed before inference](https://github.com/fuego-ironworks/gym/commit/5389449b5bbacb71406ce6c09b5bcbd35c57b5c6). A second process repeated all three schedules from the original weights. Every file in [the pilot](pilot/) matched byte for byte, including all 96 training losses and all 3,024 pairs of logits. Both runs used the same seed and machine.
 
