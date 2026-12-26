@@ -2,6 +2,8 @@
 
 Read the [trader accounts and court documents](evidence/README.md) and the [open-response teaching experiment](teacher/README.md) first. The older forced choices below test recognition after supplying the distinction.
 
+[Who is asking me to risk my money?](history/README.md) compares what a reader can learn from a post alone, earlier remarks by its writer and an agent's financial interest in passing it along.
+
 [Evidence ledger](sources.tsv) · [Matched questions, keys and reasons](pairs.tsv) · [Runner](run.py) · [Receipts](runs)
 
 [Would you sign off?](commitments/protocol.md) asks for an open answer when a dealer changes the size of a bid, the exercise supplies a different price distribution, an index moves by 0.01 or a second party signs.
