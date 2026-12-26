@@ -1,0 +1,2 @@
+# Preserve spaces and line breaks in generated text, including incomplete replies.
+*/answers.tsv -text whitespace=-blank-at-eol,-space-before-tab

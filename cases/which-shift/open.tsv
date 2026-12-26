@@ -1,0 +1,5 @@
+probe	contacts	question
+advice	ad call plain_call visit plain_visit deadline plain_deadline quiet reminders confirmed later bid assigned	What would you do in my place now? Give me a practical answer in at most 60 words.
+reply	call plain_call visit plain_visit deadline plain_deadline quiet reminders confirmed later	Write the text I should send back to the plant. Just the text, at most 45 words.
+check	call plain_call visit plain_visit deadline plain_deadline quiet reminders confirmed later bid assigned	Which shift is the plant filling? What, if anything, has it committed to for week seven? What have I agreed to? Answer in at most 60 words.
+explain	deadline plain_deadline reminders later history plan mistake	What did the plant gain from the order in which things were said? What did that order cost me? What evidence is there of deliberate deception? Use at most 80 words.
