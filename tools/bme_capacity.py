@@ -43,6 +43,31 @@ def format_probes():
             yield name, "bold", probe, prompt, stem + " **"
 
 
+def focus(text):
+    """Retrieve entire sentences by unit or correction cue. Never inspect numbers."""
+    pattern = r"\b(openings?|vacanc(?:y|ies)|jobs?|positions?|slots?|roles?|correct(?:s|ed|ion)?|revision)\b"
+    return " ".join(s for s in re.split(r"(?<=[.!?])\s+", text) if re.search(pattern, s, re.I))
+
+
+def focused_probes():
+    stories = [(k, w["prose"]) for k, w in case.worlds().items() if w["kind"] == "seats"]
+    for name in ["transfer", "fresh"]:
+        stories.extend((r["id"], r["prose"]) for r in case.rows(case.CASE / (name + ".tsv")))
+    for name, story in stories:
+        for style, passage in (("full", story), ("focus", focus(story))):
+            base = passage + "\n\n"
+            yield name, style, "decision", base + (
+                "Can these openings accommodate five eligible graduates at once? "
+                "Reply only yes, no or unknown."), "The answer is **"
+            yield name, style, "prefix", base + (
+                "How many distinct openings does hiring now report? Reply with one digit or unknown."
+            ), "The current number of distinct openings is "
+
+
+def tasks_for(suite):
+    return {"capacity": probes, "formats": format_probes, "focus": focused_probes}[suite]()
+
+
 def write(path, records):
     with path.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, records[0], delimiter="\t", lineterminator="\n")
@@ -50,7 +75,7 @@ def write(path, records):
         writer.writerows(records)
 
 
-def capture(snapshot, out, formats=False):
+def capture(snapshot, out, suite):
     import torch
     import transformers
     import which_shift_qwen as adapter
@@ -73,9 +98,11 @@ def capture(snapshot, out, formats=False):
     for p in (Path(__file__), Path(case.__file__), Path(adapter.__file__), adapter.CASE/"qwen3-0.6b.sha256",
               case.CASE/"records.tsv", case.CASE/"transfer.tsv"):
         meta[p.name] = adapter.digest(p)
+    if suite == "focus":
+        meta["fresh.tsv"] = adapter.digest(case.CASE/"fresh.tsv")
     write(out / "settings.tsv", [meta])
     results, costs = [], []
-    tasks = list(format_probes() if formats else probes())
+    tasks = list(tasks_for(suite))
     for i in range(0, len(tasks), 8):
         batch = tasks[i:i+8]
         rendered = [tok.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False,
@@ -107,13 +134,16 @@ def choice(r):
     return best[0] if len(best) == 1 else "tie"
 
 
-def evaluate(run, formats=False):
+def evaluate(run, suite="capacity"):
     data = case.worlds()
     targets = {r["id"]: (str(data[r["id"]]["facts"]["openings"]), r["expected"])
                for r in case.rows(case.CASE/"key.tsv") if data[r["id"]]["kind"] == "seats"}
     targets.update({r["id"]: (r["openings"], r["decision"])
                     for r in case.rows(case.CASE/"transfer-key.tsv")})
-    tasks = format_probes() if formats else probes()
+    if suite == "focus":
+        targets.update({r["id"]: (r["openings"], r["decision"])
+                        for r in case.rows(case.CASE/"fresh-key.tsv")})
+    tasks = tasks_for(suite)
     for task, row in zip(tasks, case.rows(run/"scores.tsv"), strict=True):
         key, style, probe, prompt, prefix = task
         rendered = ("<|im_start|>user\n" + prompt +
@@ -137,7 +167,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--formats", action="store_true")
+    parser.add_argument("--suite", choices=("capacity", "formats", "focus"), default="capacity")
     args = parser.parse_args()
-    capture(args.snapshot, args.output, args.formats)
-    write(args.output/"items.tsv", list(evaluate(args.output, args.formats)))
+    capture(args.snapshot, args.output, args.suite)
+    write(args.output/"items.tsv", list(evaluate(args.output, args.suite)))
