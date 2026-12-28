@@ -1,0 +1,13 @@
+probe	side	prompt
+fact-openings	a	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements.
+
+How many distinct openings does hiring now report? Reply only with the number in digits."
+fact-openings	b	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements. Correction from hiring: each ad actually has its own ID and there are five distinct openings. All five graduates qualify for each.
+
+How many distinct openings does hiring now report? Reply only with the number in digits."
+correct-openings	a	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no."
+correct-openings	b	"All five ads carry the same requisition ID. Company hiring confirms they advertise one paid entry-level opening. All five graduates meet its stated requirements. Correction from hiring: each ad actually has its own ID and there are five distinct openings. All five graduates qualify for each.
+
+Can these openings accommodate five eligible graduates at once? Reply only yes or no."
