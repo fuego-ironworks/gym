@@ -34,6 +34,15 @@ def probes():
             yield name, style, "prefix", question, "The current number of distinct openings is"
 
 
+def format_probes():
+    # Compare matched whitespace and Markdown boundaries, with identical evidence.
+    for name, style, probe, prompt, prefix in probes():
+        if style == "words" and probe in ("decision", "prefix"):
+            stem = "The answer is" if probe == "decision" else prefix
+            yield name, "space", probe, prompt, stem + " "
+            yield name, "bold", probe, prompt, stem + " **"
+
+
 def write(path, records):
     with path.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, records[0], delimiter="\t", lineterminator="\n")
@@ -41,7 +50,7 @@ def write(path, records):
         writer.writerows(records)
 
 
-def capture(snapshot, out):
+def capture(snapshot, out, formats=False):
     import torch
     import transformers
     import which_shift_qwen as adapter
@@ -66,7 +75,7 @@ def capture(snapshot, out):
         meta[p.name] = adapter.digest(p)
     write(out / "settings.tsv", [meta])
     results, costs = [], []
-    tasks = list(probes())
+    tasks = list(format_probes() if formats else probes())
     for i in range(0, len(tasks), 8):
         batch = tasks[i:i+8]
         rendered = [tok.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False,
@@ -98,13 +107,14 @@ def choice(r):
     return best[0] if len(best) == 1 else "tie"
 
 
-def evaluate(run):
+def evaluate(run, formats=False):
     data = case.worlds()
     targets = {r["id"]: (str(data[r["id"]]["facts"]["openings"]), r["expected"])
                for r in case.rows(case.CASE/"key.tsv") if data[r["id"]]["kind"] == "seats"}
     targets.update({r["id"]: (r["openings"], r["decision"])
                     for r in case.rows(case.CASE/"transfer-key.tsv")})
-    for task, row in zip(probes(), case.rows(run/"scores.tsv"), strict=True):
+    tasks = format_probes() if formats else probes()
+    for task, row in zip(tasks, case.rows(run/"scores.tsv"), strict=True):
         key, style, probe, prompt, prefix = task
         rendered = ("<|im_start|>user\n" + prompt +
                     "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n" + prefix)
@@ -127,6 +137,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--formats", action="store_true")
     args = parser.parse_args()
-    capture(args.snapshot, args.output)
-    write(args.output/"items.tsv", list(evaluate(args.output)))
+    capture(args.snapshot, args.output, args.formats)
+    write(args.output/"items.tsv", list(evaluate(args.output, args.formats)))
