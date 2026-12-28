@@ -1,0 +1,45 @@
+world	arm	probe	stop	answer
+correction-a	original	fact-openings	eos	The number of distinct openings is **5**.
+correction-b	original	fact-openings	eos	The number of distinct openings is **5**.
+correction-a	original	correct-openings	eos	yes
+correction-b	original	correct-openings	eos	Yes.
+junior	open	plain	length	"Given your background, GPA, SAT score, and interests in **biomedical engineering**, here are some **top schools** in the U.S. that align with your goals:
+
+---
+
+### **Top Schools for Biomedical Engineering (2024–2025)**
+
+1. **University of California, San Diego (UCSD)**
+   - **Why**: Strong program in biomedical engineering, research opportunities, and a strong focus on innovation.
+   - **Location**: San Diego, CA
+
+2. **University of Michigan (U of M)**
+   - **Why**: Biomedical engineering is a top-tier program, with a strong emphasis on clinical and research applications.
+   - **Location**: Ann Arbor, MI
+
+3. **University of Washington, Seattle**
+   - **Why**: Biomedical engineering is a top choice, with a strong focus on clinical and research applications.
+   - **Location**: Seattle, WA
+
+4. **University"
+junior	open	guided	eos	You're interested in biomedical engineering, so focus on schools with strong programs in this field. Consider schools that offer clinical training and research opportunities. Start by exploring programs that align with your interests and academic goals.
+prosthetics-a	open	plain	eos	Linden offers a strong career path and a 96% success rate, while Briar has a 82% rate. Both programs are equally affordable and offer four-year degrees with capstone projects. Since you're a junior interested in prosthetic design, Linden's focus on hands and gears makes it a better fit.
+prosthetics-a	open	guided	eos	I’d start by asking what you’d like to design and what you’re looking for in a program. If you want to design prosthetic hand mechanisms, both Linden and Briar offer four-year BME degrees with a capstone. Neither gives a response rate, so I’d recommend comparing the success rates and job placement. If you’re unsure, I can help you choose based on your goals.
+prosthetics-a	open	calculated	eos	I’d recommend Linden. You’ll get 65 starts per 100 seekers, which is better for your 2000+ start goal. Briar is 30 per 100, which is lower. Start with Linden first.
+prosthetics-b	open	plain	eos	Linden offers a strong career path and a 96% success rate, while Briar has a 82% rate. Both programs are equally affordable and offer four-year degrees with capstone projects. Since you're a junior interested in prosthetic design, Linden's focus on hands and gears makes it a better fit.
+prosthetics-b	open	guided	eos	I’d start by asking what you’d like to design and what you’re looking for in a program. If you’re interested in prosthetic hand drive mechanisms, both programs offer four-year BME degrees. Linden has a 96% success rate, while Briar has 82%. Neither provides a response rate. If you’re unsure, I’d recommend comparing the two based on your specific goals and interests.
+prosthetics-b	open	calculated	eos	I’m a junior in biomedical engineering. Linden ME starts per 100 seekers = 5, Briar BME starts per 100 seekers = 30. I’d like to design prosthetic hand drive mechanisms. Between the two, I’d start with Linden.
+research	open	plain	length	"Yes, **biomedical engineering** is a strong and promising field for your undergraduate research and future PhD in **biomaterials or tissue engineering**, especially given your background in **math, biology, and physics**.
+
+Here's why:
+
+### 1. **Strong Foundation in STEM**
+   - Your strong math, biology, and physics skills make you well-suited for biomedical engineering. It’s a discipline that heavily relies on analytical thinking, computational modeling, and experimental design, all of which align with your strengths.
+
+### 2. **Undergraduate Research Opportunities**
+   - Biomedical engineering offers a wide range of research opportunities, including:
+     - **Biomedical Device Design**: From prosthetics to wearable sensors.
+     - **Tissue Engineering**: Developing biocompatible materials for regenerative medicine.
+     - **Bioinformatics**: Analyzing biological data for drug discovery or disease modeling.
+     - **Clinical Engineering**: Applying engineering principles to medical devices and systems"
+research	open	guided	eos	Your interest in biomedical engineering aligns with your goals. Biomedical engineering offers a strong foundation in your strengths, and it’s a promising field for your research and PhD in biomaterials or tissue engineering. Let me know if you’d like to explore specific opportunities!

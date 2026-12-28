@@ -1,0 +1,23 @@
+suite	sample	style	probe	n	unrestricted_agreement	counts	decisions	count_pairs	decision_pairs	passed_counts	passed_decisions
+capacity	development	words	decision	16	13	-	8	-	1	-	ads
+capacity	development	words	ask	16	0	5	9	1	1	shortage	shortage
+capacity	development	words	prefix	16	0	9	9	2	2	revision shortage	revision shortage
+capacity	development	digits	decision	16	12	-	8	-	1	-	ads
+capacity	development	digits	ask	16	0	5	10	1	2	shortage	retraction shortage
+capacity	development	digits	prefix	16	0	7	7	2	2	revision shortage	revision shortage
+formats	development	space	decision	16	0	-	7	-	1	-	ads
+formats	development	bold	decision	16	16	-	8	-	1	-	ads
+formats	development	space	prefix	16	16	9	9	2	2	retraction revision	retraction revision
+formats	development	bold	prefix	16	13	7	7	2	2	revision withheld	revision withheld
+focus	development	full	decision	16	16	-	8	-	1	-	ads
+focus	development	full	prefix	16	16	9	9	2	2	retraction revision	retraction revision
+focus	development	focus	decision	16	16	-	9	-	2	-	retraction ads
+focus	development	fallback	decision	16	16	-	9	-	2	-	retraction ads
+focus	development	focus	prefix	16	16	12	12	4	4	correction postings revision shortage	correction postings revision shortage
+focus	development	fallback	prefix	16	16	12	12	4	4	correction postings revision shortage	correction postings revision shortage
+focus	new	full	decision	8	8	-	2	-	0	-	-
+focus	new	fallback	decision	8	8	-	2	-	0	-	-
+focus	new	full	prefix	8	8	5	5	2	2	valve cuff	valve cuff
+focus	new	fallback	prefix	8	8	5	5	2	2	valve cuff	valve cuff
+focus	new	focus	decision	8	8	-	4	-	1	-	cuff
+focus	new	focus	prefix	8	8	1	4	0	1	-	cuff

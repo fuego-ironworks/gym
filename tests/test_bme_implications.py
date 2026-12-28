@@ -163,3 +163,30 @@ class HarnessTests(unittest.TestCase):
         for sample, counts in [("new", [5, 1, 5]), ("development", [9, 12, 12])]:
             self.assertEqual([observations[sample, name]["counts"]
                               for name in ("full", "focus", "fallback")], counts)
+
+    def test_replay_retained_outputs(self):
+        from tools import bme_implications_score as scorer
+        root = scorer.case.CASE
+        self.assertEqual(scorer.digest(root / "cpu/answers.tsv"),
+                         "9ba28f7b2aab71e6850d7128456c5fe12cd4b479ed35a8bf9d98da581aea88c8")
+        reports = scorer.report(root / "cpu")
+        reports["capacity"] = list(scorer.capacity_summary(root))
+        for name, rows in reports.items():
+            actual = [{k: str(v) for k, v in r.items()} for r in rows]
+            self.assertEqual(actual, list(scorer.case.rows(root / "scores" / (name + ".tsv"))))
+        sums = {r["arm"]: r for r in reports["summary"]}
+        self.assertEqual([sums[arm]["pairs"] for arm in
+                          ("direct", "state", "calculate", "predicate_read", "predicate_record")],
+                         [0, 1, 2, 0, 15])
+        self.assertTrue(all(r["four"] in (0, "-") for r in sums.values()))
+
+    def test_incomplete_or_rewritten_capture_rejected(self):
+        from tools import bme_implications_score as scorer
+        c = scorer.case
+        answers = list(c.rows(c.CASE / "cpu/answers.tsv"))
+        batches = list(c.rows(c.CASE / "cpu/batches.tsv"))
+        for modified in [answers[:-1], answers + answers[:1],
+                         [dict(answers[0], prompt="wrong record")] + answers[1:],
+                         [dict(answers[0], ids="1 2")] + answers[1:]]:
+            with self.assertRaises(ValueError):
+                scorer.replay(c.worlds(), modified, batches)

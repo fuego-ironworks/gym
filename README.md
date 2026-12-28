@@ -28,6 +28,11 @@ The first target is a thin harness that can compare local models without requiri
 
 ## What did the model actually distinguish?
 
+[Can five graduates take one job?](cases/bme-implications/) Qwen read the
+vacancy correction after a sentence filter removed competing counts. Code
+then checked capacity. Test the same filter on a recruiter who calls jobs
+“posts” and on conflicting hiring registers.
+
 [Which shift are you filling?](cases/which-shift/) A recruiter says the last
 hire moved to days. This applicant needs days by week seven. Does the adviser
 ask for a commitment before the other job offer expires at five?

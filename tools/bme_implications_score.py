@@ -178,7 +178,7 @@ def summarize(scores, contrasts):
                    stable=by_type["stable"],
                    four="-" if arm.startswith("predicate_") else sum(r["four"] for r in pair),
                    exact_read_and_pair=sum(p["extraction_and_pair"] for p in pair),
-                   gained=" ".join(sorted(hits-baseline)), lost=" ".join(sorted(baseline-hits)))
+                   gained=" ".join(sorted(hits-baseline)) or "-", lost=" ".join(sorted(baseline-hits)) or "-")
 
 
 def diagnostics(data, outputs):
