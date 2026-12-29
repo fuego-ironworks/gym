@@ -1,0 +1,14 @@
+# This is downstream of Pauly's own tee. Record only this process's stdin.
+set -o errexit -o pipefail -o nounset
+umask 077
+var arm = "$1"
+var capture = "$2"
+test ! -e "$capture"
+cat > "$capture"
+basename -- "$[ENV.PAULY_ATTEMPT]" > "$capture.attempt"
+case "$arm" in
+  dummy) sha256sum < "$capture" ;;
+  fail) printf 'interrupted reply\n'; exit 17 ;;
+  model) exec "$3" "$4" 8 --record-tokens < "$capture" ;;
+  *) exit 2 ;;
+esac

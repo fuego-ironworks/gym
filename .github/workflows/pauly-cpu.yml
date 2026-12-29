@@ -1,0 +1,60 @@
+name: Offline CPU inputs for the Gym relay
+on:
+  workflow_dispatch:
+  push:
+    branches: [work/pauly-container-relay]
+    paths:
+      - .github/workflows/pauly-cpu.yml
+      - cases/pauly/pythia.sha256
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    container:
+      image: python:3.12-bookworm@sha256:b22e52bebdec5808415a214c52d9d46018095cdd48f998fb547ff481e5c8bbba
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Obtain only the six public Apache-2.0 Pythia objects from the frozen revision
+        env:
+          BASE: https://huggingface.co/EleutherAI/pythia-14m/resolve/cf967c0a9a04383db6f7b1108d86b2962634b4ac
+        run: >-
+          curl -fsSL --retry 3 --create-dirs --output 'pythia-14m/#1'
+          "$BASE/{README.md,config.json,model.safetensors,special_tokens_map.json,tokenizer.json,tokenizer_config.json}"
+      - run: sha256sum --check cases/pauly/pythia.sha256
+      - run: cp /usr/share/common-licenses/Apache-2.0 LICENSE-APACHE-2.0.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pythia-14m-cf967c0a
+          retention-days: 1
+          path: |
+            pythia-14m/
+            LICENSE-APACHE-2.0.txt
+            cases/pauly/pythia.sha256
+      - name: Fetch the CPU wheel from the CPU distribution
+        run: >-
+          python3 -m pip download --only-binary=:all: --no-deps --dest cpu
+          --index-url https://download.pytorch.org/whl/cpu torch==2.7.1+cpu
+      - name: Resolve the CPU environment without GPU packages
+        run: >-
+          python3 -m pip download --only-binary=:all: --dest wheels --find-links cpu
+          torch==2.7.1+cpu numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.22.1
+          safetensors==0.6.2 transformers==4.56.2
+      - name: Reinstall without indexes in a clean environment
+        run: python3 -m venv check
+      - run: check/bin/python -m pip install --no-index --no-deps wheels/*.whl
+      - run: check/bin/python -m pip check
+      - run: check/bin/python -m pip freeze > resolved.txt
+      - run: sha256sum wheels/*.whl > wheels.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cpu-packages-cp312-linux-x86_64
+          compression-level: 0
+          retention-days: 1
+          path: |
+            wheels/
+            wheels.sha256
+            resolved.txt

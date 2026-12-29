@@ -1,0 +1,275 @@
+# grease run.grease GREASE PYTHON FLEXIBLE_PIPES PAULY_SHORE NEW_OUTPUT [ITHON]
+# All inputs are synthetic. Every delivery enters through Flexible Pipes.
+set -o errexit -o nounset -o pipefail
+umask 077
+if test "$#" != 5 && test "$#" != 6 { exit 2 }
+var here = $(realpath -e -- "$(dirname -- "$0")")
+var gym = $(realpath -e -- "$here/../..")
+var grease = $(realpath -e -- "$1")
+var python = "$2"
+var fp = $(realpath -e -- "$3")
+var pauly = $(realpath -e -- "$4")
+var out = $(realpath -m -- "$5")
+var ithon = "${6:-}"
+var runner = "$fp/scripts/run-pipeline-legacy.py"
+var relay = "$pauly/mock-code/run.grease"
+var model = "$pauly/models/model.py"
+var verifier = "$gym/tools/pauly_frozen.pi"
+var pipeline = 'gym-pauly-relay'
+var pipeline_sha = $(sha256sum < "$fp/pipelines/$pipeline.json" | cut -d ' ' -f1)
+var fp_commit = $(git -C "$fp" rev-parse HEAD)
+test "$pipeline_sha" = efef250eca5e85d0e318b428691d9df28691eff957fca95b8771e2e915eb3d12
+test -x "$grease"
+test -x "$python"
+test -f "$relay"
+test "$fp_commit" = a0ba992fad1460d9db449dd957c5c87d1fc4dd2a
+test "$(sha256sum < "$runner" | cut -d ' ' -f1)" = 06365d4e5ee720086aba5cfd4d9e9d3c1219dc305d4d1f483026817e4fe834d9
+test "$(sha256sum < "$relay" | cut -d ' ' -f1)" = 9a5cde579e686814b80e062da06172e8232821080b64a1111c9d4a4b0c08f27d
+mkdir "$out"
+mkdir "$out/calls" "$out/threads" "$out/inputs" "$out/replay"
+sha256sum "$grease" "$python" "$runner" "$relay" "$here/run.grease" "$here/receiver.grease" \
+  "$here/replay.grease" "$here/answer.awk" > "$out/programs.sha256"
+var inputs = "$out/inputs"
+printf 'call\tthread\tturn\tmode\treceiver\toutcome\tuser_bytes\treceived_bytes\treceived_sha256\n' > "$out/calls.tsv"
+printf 'literal\tcafé\r\nsecond line  ' > "$inputs/literal"
+printf 'Is day shift guaranteed by week seven? Reply Yes or No.\nAnswer:' > "$inputs/question"
+printf 'Day shift is guaranteed by week seven.' > "$inputs/yes-old"
+printf 'Day shift is not guaranteed by week seven.' > "$inputs/no-old"
+printf 'Correction. Day shift is guaranteed by week seven.' > "$inputs/yes-new"
+printf 'Correction. Day shift is not guaranteed by week seven.' > "$inputs/no-new"
+printf '000001/user.txt\t0\tdrop\n000002/user.txt\t1\tkeep\n' > "$inputs/corrected"
+printf '000001/user.txt\t1\tkeep\n000002/user.txt\t0\tdrop\n' > "$inputs/stale"
+# Construct the oracle directly from fixture bytes, never from a sender file.
+for polarity in (['yes', 'no']) {
+  for age in (['old', 'new']) {
+    var source_id = '000001'
+    if (age === 'new') { setvar source_id = '000002' }
+    {
+      cat "$inputs/question"
+      printf '\n\n[history %s/user.txt; speaker=user]\n' "$source_id"
+      cat "$inputs/$polarity-$age"
+    } > "$inputs/$polarity-$age.expected"
+  }
+}
+
+proc snapshot(label, turn, attempt, observation) {
+  var bundle = "$out/replay/$label"
+  mkdir "$bundle"
+  cp "$turn/user.txt" "$turn/outgoing.txt" "$turn/decision.tsv" "$turn/delivered.txt" "$bundle/"
+  cp "$attempt/received.txt" "$attempt/status.txt" "$attempt/reply.txt" "$bundle/"
+  cp "$turn/reply.txt" "$bundle/published.bin"
+  cp "$observation/expected.bin" "$observation/receiver.bin" "$observation/receipt.json" "$bundle/"
+  if test -e "$attempt/tokens.json" { cp "$attempt/tokens.json" "$bundle/" }
+  cd "$bundle" { sha256sum -- * > SHA256SUMS }
+  var seal = $(sha256sum < "$bundle/SHA256SUMS" | cut -d ' ' -f1)
+  printf '%s\t%s\n' "$label" "$seal" >> "$out/replay.tsv"
+  "$grease" "$here/replay.grease" "$bundle" "$seal" > "$observation/replayed.bin"
+  cmp "$attempt/reply.txt" "$observation/replayed.bin"
+}
+
+proc send(label, name, id, mode, arm, raw, expected, result) {
+  var thread = "$out/threads/$name"
+  var turn = "$thread/$id"
+  var obs = "$out/calls/$label"
+  mkdir "$obs"
+  mkdir -p "$thread"
+  printf 'none\n' > "$thread/profile.txt"
+  cp "$inputs/$raw" "$obs/input.bin"
+  cp "$inputs/$expected" "$obs/expected.bin"
+  if test -f "$thread/feedback.tsv" { cp "$thread/feedback.tsv" "$obs/feedback.tsv" }
+  var params = {
+    relay: relay, grease: grease, thread: thread, turn: id, budget: '4096', mode: mode,
+    receiver: "$here/receiver.grease", arm: arm, capture: "$obs/receiver.bin",
+    python: python, model: model
+  }
+  var args = []
+  for key, value in (params) { call args->append('--param'); call args->append("$key=$value") }
+  var before = glob("$turn/attempt.*")
+  try {
+    env -i PATH=/usr/local/bin:/usr/bin:/bin LC_ALL=C.UTF-8 GREASE_BINARY="$grease" \
+      PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
+      OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+      "$python" "$runner" "$pipeline" --runs-root "$obs/pipes" @args \
+      < "$obs/input.bin" > "$obs/receipt.json" 2> "$obs/runner.err"
+  }
+  var code = _error.code
+  var files = glob("$obs/pipes/*/receipt.json")
+  assert [len(files) === 1]
+  cmp "$obs/receipt.json" "$[files[0]]"
+  json read (&receipt) < "$obs/receipt.json"
+  assert [receipt.pipeline === pipeline and receipt.pipeline_sha256 === pipeline_sha]
+  assert [receipt.repository_commit === fp_commit and receipt.qualified_operation === false]
+  assert [len(receipt.stages) === 1 and receipt.stages[0].name === 'pauly-relay']
+  for key, value in (params) { assert [receipt.parameters[key] === value] }
+  var stage = "$(dirname -- "$[files[0]]")/01-pauly-relay"
+  assert [receipt.stages[0].stderr_sha256 === $(sha256sum < "$stage/stderr.bin" | cut -d ' ' -f1)]
+  assert [receipt.stages[0].stdout_sha256 === $(sha256sum < "$stage/stdout.bin" | cut -d ' ' -f1)]
+  var after = glob("$turn/attempt.*")
+  if (result === 'delivered') {
+    assert [code === 0 and receipt.status === 'PASS' and receipt.stages[0].exit_code === 0]
+  } else {
+    assert [code === 1 and receipt.status === 'FAIL' and receipt.stages[0].exit_code !== 0]
+  }
+  var count = $(wc -c < "$obs/input.bin")
+  printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t' "$label" "$name" "$id" "$mode" "$arm" "$result" "$count" >> "$out/calls.tsv"
+  if (result === 'refused') {
+    assert [before === after]
+    if (label === 'duplicate') { grep -Fxq 'turn already delivered' "$stage/stderr.bin" }
+    test ! -e "$obs/receiver.bin"
+    printf '%s\n' b'-\t-' >> "$out/calls.tsv"
+    return
+  }
+  assert [len(after) === len(before) + 1]
+  var pointer = $(cat "$obs/receiver.bin.attempt")
+  printf '%s\n' "$pointer" | grep -Exq 'attempt[.][[:alnum:]]{8}'
+  var attempt = "$turn/$pointer"
+  cmp "$obs/input.bin" "$turn/user.txt"
+  cmp "$obs/expected.bin" "$turn/outgoing.txt"
+  cmp "$obs/expected.bin" "$attempt/received.txt"
+  cmp "$obs/expected.bin" "$obs/receiver.bin"
+  printf '%s\n' "$result" | cmp - "$attempt/status.txt"
+  var digest = $(sha256sum < "$obs/receiver.bin" | cut -d ' ' -f1)
+  printf '%s\t%s\n' "$(wc -c < "$obs/receiver.bin")" "$digest" >> "$out/calls.tsv"
+  if (result === 'failed') {
+    printf 'interrupted reply\n' | cmp - "$attempt/reply.txt"
+    test ! -e "$turn/delivered.txt"
+    test ! -e "$turn/reply.txt"
+    return
+  }
+  cmp "$obs/receiver.bin.attempt" "$turn/delivered.txt"
+  cmp "$attempt/reply.txt" "$turn/reply.txt"
+  if (arm === 'model') {
+    "$ithon" "$verifier" "$pauly" "$out/model" "$label" "$attempt"
+  } else {
+    sha256sum < "$obs/expected.bin" | cmp - "$turn/reply.txt"
+  }
+  snapshot "$label" "$turn" "$attempt" "$obs"
+}
+
+send literal plain 000001 literal dummy literal literal delivered
+printf '\033[32mPASS\033[0m independent literal capture\n'
+
+# Same turn numbers, opposite facts. Keep both original utterances in each thread.
+proc seed(name, old, new) {
+  send "$name-old" "$name" 000001 literal dummy "$old-old" "$old-old" delivered
+  send "$name-new" "$name" 000002 literal dummy "$new-new" "$new-new" delivered
+  cp "$inputs/corrected" "$out/threads/$name/feedback.tsv"
+}
+seed alpha no yes
+seed beta yes no
+send interrupted alpha 000003 auto fail question yes-new.expected failed
+send other beta 000003 auto dummy question no-new.expected delivered
+var alpha = "$out/threads/alpha"
+var pending = "$alpha/000003"
+var failed_files = glob("$pending/attempt.*/*txt")
+sha256sum @failed_files "$pending/outgoing.txt" "$pending/decision.tsv" > "$out/failure.sha256"
+# A retry must not rerank from the now reversed preference.
+cp "$inputs/stale" "$alpha/feedback.tsv"
+send changed alpha 000003 retry dummy literal yes-new.expected refused
+send retried alpha 000003 retry dummy question yes-new.expected delivered
+sha256sum "$pending/delivered.txt" "$pending/reply.txt" > "$out/published.sha256"
+send duplicate alpha 000003 retry dummy question yes-new.expected refused
+sha256sum --check --status "$out/published.sha256"
+sha256sum --check --status "$out/failure.sha256"
+cmp "$out/calls/interrupted/receiver.bin" "$out/calls/retried/receiver.bin"
+cmp "$inputs/no-old" "$alpha/000001/user.txt"
+cmp "$inputs/yes-new" "$alpha/000002/user.txt"
+awk -F '\t' '$1=="000001/user.txt" && $9=="omit" && $10=="user-correction" {old++}
+             $1=="000002/user.txt" && $9=="include" && $10=="selected" {new++}
+             END {exit !(old==1 && new==1)}' "$pending/decision.tsv"
+send fresh gamma 000003 auto dummy question question delivered
+# A changed reply must fail before a byte of replay output escapes.
+cp -r "$out/replay/retried" "$out/corrupt"
+printf '!' >> "$out/corrupt/reply.txt"
+var seal = $(awk -F '\t' '$1=="retried"{print $2}' "$out/replay.tsv")
+try { "$grease" "$here/replay.grease" "$out/corrupt" "$seal" > "$out/refusal.bin" 2> "$out/refusal.err" }
+assert [_error.code !== 0]
+test ! -s "$out/refusal.bin"
+cat "$out/calls.tsv"
+printf '\033[32mPASS\033[0m corrections, thread separation, retries and offline replay\n'
+# Each model arm receives a separate, identically seeded history. Only context
+# selection varies within a pair. The dummy replies are never model inputs.
+var receiver = 'dummy'
+if test "$#" = 6 {
+  setvar receiver = 'model'
+  test -x "$ithon"
+  setglobal ENV.ITHON_PYTHON = python
+  setglobal ENV.ITHON_CHECK_RECEIPT = "$out/ithon-checks.jsonl"
+  setglobal ENV.PYTHONDONTWRITEBYTECODE = '1'
+  "$ithon" "$gym/tests/test_pauly_frozen.pi"
+  "$ithon" "$verifier" "$pauly" "$out/model"
+  printf 'correct_answer\tpolicy\tobserved\tverdict\tprompt_sha256\treply_sha256\n' > "$out/comparison.tsv"
+}
+for truth in (['yes', 'no']) {
+  var old = 'no'
+  if (truth === 'no') { setvar old = 'yes' }
+  for policy in (['omit', 'stale', 'corrected', 'repeat', 'stale-first', 'corrected-first']) {
+    var label = "$truth-$policy"
+    seed "$label" "$old" "$truth"
+    var mode = 'auto'
+    var raw = 'question'
+    var expected = "$truth-new.expected"
+    if (policy === 'omit') {
+      setvar mode = 'literal'
+      setvar expected = 'question'
+    }
+    if (policy === 'stale' or policy === 'stale-first') {
+      cp "$inputs/stale" "$out/threads/$label/feedback.tsv"
+      setvar expected = "$old-old.expected"
+    }
+    if (policy === 'stale-first' or policy === 'corrected-first') {
+      # Follow-up to the first eight observations. Move the observed frame
+      # ahead of the question. Ask Pauly to relay the revised prompt literally.
+      var original = "$out/replay/${label%-first}/receiver.bin"
+      var head_bytes = $(wc -c < "$inputs/question")
+      head -c "$head_bytes" "$original" | cmp - "$inputs/question"
+      {
+        tail -c "+$[int(head_bytes) + 3]" "$original"
+        printf '\n\n'
+        cat "$inputs/question"
+      } > "$inputs/$label"
+      var speaker_id = '000002'
+      var fact = "$truth-new"
+      if (policy === 'stale-first') {
+        setvar speaker_id = '000001'
+        setvar fact = "$old-old"
+      }
+      {
+        printf '[history %s/user.txt; speaker=user]\n' "$speaker_id"
+        cat "$inputs/$fact"
+        printf '\n\n'
+        cat "$inputs/question"
+      } > "$inputs/$label.expected"
+      test "$(wc -c < "$original")" = "$(wc -c < "$inputs/$label")"
+      setvar mode = 'literal'
+      setvar raw = label
+      setvar expected = "$label.expected"
+    }
+    send "$label" "$label" 000003 "$mode" "$receiver" "$raw" "$expected" delivered
+    if (receiver === 'dummy') { continue }
+    var reply = "$out/replay/$label/reply.txt"
+    var observed = $(awk -f "$here/answer.awk" "$reply")
+    var verdict = 'unresolved'
+    if (observed === truth) {
+      setvar verdict = 'correct'
+    } elif (observed !== 'unresolved') {
+      setvar verdict = 'wrong'
+    }
+    var hashes = $(tail -n 1 "$out/model/$label.model.tsv" | cut -f2,3)
+    printf '%s\t%s\t%s\t%s\t%s\n' "$truth" "$policy" "$observed" "$verdict" "$hashes" >> "$out/comparison.tsv"
+  }
+  cmp "$out/replay/$truth-corrected/receiver.bin" "$out/replay/$truth-repeat/receiver.bin"
+  if (receiver === 'model') {
+    cmp "$out/replay/$truth-corrected/tokens.json" "$out/replay/$truth-repeat/tokens.json"
+  }
+  cmp "$out/replay/$truth-corrected/reply.txt" "$out/replay/$truth-repeat/reply.txt"
+}
+cmp "$out/replay/yes-omit/receiver.bin" "$out/replay/no-omit/receiver.bin"
+sha256sum --check --status "$out/programs.sha256"
+if (receiver === 'dummy') {
+  printf '\033[32mPASS\033[0m all twelve prompts reached the dummy receiver. No model ran.\n'
+  exit 0
+}
+cmp "$out/replay/yes-omit/tokens.json" "$out/replay/no-omit/tokens.json"
+cat "$out/comparison.tsv"
+printf '\033[32mPASS\033[0m frozen controls verified. See comparison.tsv for answer quality.\n'

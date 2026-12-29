@@ -1,0 +1,66 @@
+"""Corruption controls only. The private integration runs the real model."""
+from builtins import AssertionError, ValueError
+import json
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+from unittest.mock import Mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.joinpath("tools")))
+from pauly_frozen import receipt
+
+
+def capture(attempt ∈ Path, tokenizer ∈ object, changes ∈ dict[str, object]) → str:
+    trace ∈ dict[str, object] ← {"model": "pythia-14m", "dtype": "torch.float32",
+        "max_positions": 2048, "max_new_tokens": 8, "end": "eos",
+        "prompt_ids": [31], "generated_ids": [32, 0]}
+    trace.update(changes)
+    attempt.joinpath("tokens.json").write_text(json.dumps(trace))
+    return receipt("short", attempt, tokenizer)
+
+
+def reject(attempt ∈ Path, tokenizer ∈ object, changes ∈ dict[str, object]) → None:
+    try:
+        capture(attempt, tokenizer, changes)
+    except ValueError:
+        return
+    raise AssertionError("accepted a corrupt receipt")
+
+
+def test(turn ∈ Path) → None:
+    attempt ∈ Path ← turn.joinpath("attempt.1")
+    attempt.mkdir()
+    turn.joinpath("delivered.txt").write_bytes(b"attempt.1\n")
+    turn.joinpath("outgoing.txt").write_bytes(b"a\n")
+    turn.joinpath("reply.txt").write_bytes(b"b")
+    attempt.joinpath("status.txt").write_bytes(b"delivered\n")
+    attempt.joinpath("received.txt").write_bytes(b"a\n")
+    attempt.joinpath("reply.txt").write_bytes(b"b")
+    tokenizer ∈ object ← Mock()
+    tokenizer.encode.return_value.configure_mock(ids=[31])
+    tokenizer.decode.configure_mock(return_value="b")
+    eos ← capture(attempt, tokenizer, {})
+    tokenizer.encode.assert_called_once_with("a\n", add_special_tokens=False)
+    tokenizer.decode.assert_called_once_with([32, 0], skip_special_tokens=True)
+    limit ← capture(attempt, tokenizer,
+                    {"generated_ids": [32, 32, 32, 32, 32, 32, 32, 32], "end": "limit"})
+    if not eos.__contains__("\teos\t32 0\t") or not limit.__contains__("\tlimit\t"):
+        raise AssertionError("stop reason missing")
+    changes ∈ list[dict[str, object]] ← [{"model": "other"}, {"dtype": "torch.float16"},
+        {"prompt_ids": [33]}, {"generated_ids": []}, {"generated_ids": [32, 0, 0]},
+        {"generated_ids": [32], "end": "limit"}, {"max_new_tokens": 4}]
+    for change in changes:
+        reject(attempt, tokenizer, change)
+    for name in ["status.txt", "received.txt", "reply.txt", "../delivered.txt"]:
+        path ∈ Path ← attempt.joinpath(name)
+        data ∈ bytes ← path.read_bytes()
+        path.write_bytes(data + b" ")
+        reject(attempt, tokenizer, {})
+        path.write_bytes(data)
+    tokenizer.decode.configure_mock(return_value="c")
+    reject(attempt, tokenizer, {})
+    print("PASS: two valid stops and twelve corrupt receipt controls")
+
+
+with TemporaryDirectory() as work:
+    test(Path(work))

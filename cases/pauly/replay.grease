@@ -1,0 +1,13 @@
+# Use a manifest digest retained separately from the bundle. Do not regenerate.
+set -o errexit -o nounset -o pipefail
+test "$#" -eq 2
+cd "$1"
+printf '%s\n' "$2" | grep -Exq '[0-9a-f]{64}'
+printf '%s  SHA256SUMS\n' "$2" | sha256sum --check --status
+sha256sum --check --status SHA256SUMS
+cmp -s expected.bin received.txt
+cmp -s outgoing.txt receiver.bin
+cmp -s received.txt receiver.bin
+cmp -s reply.txt published.bin
+printf 'delivered\n' | cmp -s - status.txt
+cat reply.txt

@@ -28,6 +28,8 @@ The first target is a thin harness that can compare local models without requiri
 
 ## What did the model actually distinguish?
 
+[Does a corrected shift guarantee reach the model?](cases/pauly/) Gym sends the same question through Flexible Pipes and Pauly Shore with missing, outdated or corrected history. Each run checks what the receiver actually read.
+
 [Which shift are you filling?](cases/which-shift/) A recruiter says the last
 hire moved to days. This applicant needs days by week seven. Does the adviser
 ask for a commitment before the other job offer expires at five?
