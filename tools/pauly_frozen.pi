@@ -1,0 +1,129 @@
+"""Check Pauly's standard Pythia-14M receiver, then verify each delivered trace."""
+import hashlib
+from importlib.metadata import version
+import json
+from pathlib import Path
+import platform
+import re
+import sys
+from builtins import ValueError, list
+
+# Bind the launcher, upstream manifest and package list independently of the checkout.
+PINS ← {
+    "model.py": "85999b0e39c5cadc11973e09808089eaac6cbfa5df57b6d8e3c5366627747708",
+    "upstream.tsv": "a5429e8a79f75b4c7d50245b655f82ecf2f52cfe76fcbe92bda283eeefe86a3e",
+    "requirements.txt": "045de356234e164edfaad376fd08d77c6ebba7a187d91883c988df9e220a74cb",
+}
+MODEL ← "pythia-14m"
+REVISION ← "cf967c0a9a04383db6f7b1108d86b2962634b4ac"
+LIMIT ← 8
+
+
+def check(ok ∈ bool, message ∈ str) → None:
+    if not ok:
+        raise ValueError(message)
+
+
+def sha(data ∈ bytes) → str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def frozen(models ∈ Path) → bytes:
+    rows ∈ list[str] ← ["model\t" + MODEL, "revision\t" + REVISION,
+        "python\t" + str(platform.python_version()), "machine\t" + str(platform.machine()),
+        "device\tcpu", "dtype\ttorch.float32", "attention\teager", "decoding\tgreedy",
+        "max_new_tokens\t" + str(LIMIT)]
+    for name in PINS:
+        check(sha(models.joinpath(name).read_bytes()) == PINS[name], "changed " + name)
+        rows.append(name + "\t" + PINS[name])
+    checkpoint ∈ Path ← models.joinpath(MODEL)
+    files ∈ list[str] ← []
+    manifest ∈ list[str] ← models.joinpath("upstream.tsv").read_text().splitlines()
+    for line in manifest:
+        fields ∈ list[str] ← line.split("\t")
+        if fields[1].startswith("models/" + MODEL + "/"):
+            filename ∈ str ← Path(fields[1]).name
+            check(fields[2].endswith("/resolve/" + REVISION + "/" + filename), "wrong revision")
+            check(sha(checkpoint.joinpath(filename).read_bytes()) == fields[0], "changed " + filename)
+            files.append(filename)
+            rows.append(filename + "\t" + fields[0])
+    entries ∈ list[Path] ← list(checkpoint.iterdir())
+    paths ∈ list[str] ← []
+    for entry in entries:
+        paths.append(entry.name)
+    check(set(files) == set(paths), "unexpected checkpoint contents")
+    packages ∈ list[str] ← models.joinpath("requirements.txt").read_text().splitlines()
+    packages.append("torch==2.7.1+cpu")
+    for pin in packages:
+        pair ∈ list[str] ← pin.split("==")
+        installed ∈ str ← version(pair[0])
+        check(installed == pair[1], "unexpected " + pair[0] + " version")
+        rows.append(pair[0] + "\t" + installed)
+    body ∈ str ← "\n".join(rows)
+    return (body + "\n").encode()
+
+
+def receipt(arm ∈ str, attempt ∈ Path, tokenizer ∈ object) → str:
+    turn ∈ Path ← attempt.parent
+    delivered ∈ bytes ← turn.joinpath("delivered.txt").read_bytes()
+    name ∈ str ← attempt.name
+    status ∈ bytes ← attempt.joinpath("status.txt").read_bytes()
+    check(delivered == bytes(name + "\n", "utf-8") and status == b"delivered\n", "undelivered attempt")
+    received ∈ bytes ← attempt.joinpath("received.txt").read_bytes()
+    reply ∈ bytes ← attempt.joinpath("reply.txt").read_bytes()
+    outgoing ∈ bytes ← turn.joinpath("outgoing.txt").read_bytes()
+    archived ∈ bytes ← turn.joinpath("reply.txt").read_bytes()
+    check(outgoing == received, "receiver mismatch")
+    check(archived == reply, "archived reply mismatch")
+    raw ∈ bytes ← attempt.joinpath("tokens.json").read_bytes()
+    trace ∈ dict[str, object] ← json.loads(raw)
+    check(trace["model"] == MODEL and trace["dtype"] == "torch.float32"
+          and trace["max_positions"] == 2048 and trace["max_new_tokens"] == LIMIT,
+          "wrong model or generation settings")
+    prompt ∈ list[int] ← trace.get("prompt_ids")
+    generated ∈ list[int] ← trace.get("generated_ids")
+    check(0 < len(prompt) <= 2048 - LIMIT and 0 < len(generated) <= LIMIT, "invalid token count")
+    for tokens in [prompt, generated]:
+        for token in tokens:
+            check(type(token) == int and 0 <= token < 50304, "invalid Pythia token")
+    encoded ∈ list[int] ← tokenizer.encode(received.decode(), add_special_tokens=False).ids
+    check(encoded == prompt, "input tokens differ from received bytes")
+    stop ← "eos" if generated[-1] == 0 else "limit"
+    check(trace["end"] == stop and (stop == "eos" or len(generated) == LIMIT), "invalid generation stop")
+    for earlier in generated[:-1]:
+        check(earlier != 0, "tokens after EOS")
+    decoded ∈ bytes ← tokenizer.decode(generated, skip_special_tokens=True).encode()
+    check(decoded == reply, "output tokens differ from reply")
+    ids ∈ list[str] ← []
+    for value in generated:
+        ids.append(str(value))
+    header ← "arm\treceived_sha256\treply_sha256\tprompt_tokens\tgenerated_tokens\tend\tgenerated_ids\ttrace_sha256"
+    row ∈ str ← "\t".join([arm, sha(received), sha(reply), str(len(prompt)), str(len(generated)),
+                         stop, " ".join(ids), sha(raw)])
+    return header + "\n" + row + "\n"
+
+
+def main(argv ∈ list[str]) → None:
+    check(len(argv) == 3 or len(argv) == 5, "expected PAULY_ROOT OUTPUT [ARM ATTEMPT_DIR]")
+    models ∈ Path ← Path(argv[1]).joinpath("models")
+    output ∈ Path ← Path(argv[2])
+    settings ← frozen(models)
+    baseline ∈ Path ← output.joinpath("frozen.tsv")
+    if len(argv) == 3:
+        output.mkdir(parents=True, exist_ok=True)
+        with baseline.open("xb") as stream:
+            stream.write(settings)
+        return
+    arm ← argv[3]
+    check(bool(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", arm)), "invalid arm")
+    original ∈ bytes ← baseline.read_bytes()
+    check(original == settings, "runtime differs from preflight")
+    from tokenizers import Tokenizer
+    tokenizer ∈ object ← Tokenizer.from_file(str(models.joinpath(MODEL, "tokenizer.json")))
+    row ← receipt(arm, Path(argv[4]), tokenizer)
+    with output.joinpath(arm + ".model.tsv").open("x", encoding="ascii") as report:
+        report.write(row)
+
+
+if __name__ == "__main__":
+    main(sys.argv)
