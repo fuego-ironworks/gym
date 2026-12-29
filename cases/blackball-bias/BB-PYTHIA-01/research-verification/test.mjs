@@ -30,4 +30,86 @@ function runTests(cases){
  check(!grade(by("d1"),goldAnswer(by("d2"))).pass,"wrong evidence accepted");
  return n;
 }
-console.log(JSON.stringify({assertions:runTests(cases),...validate(cases)}));
+// Validate counterfactuals separately. The original case IDs above keep their
+// frozen development expectations even when another example uses the same ID.
+function testRenderedEvidence() {
+ let checks=0;
+ const check=(ok,reason)=>{if(!ok) throw Error(reason); checks++;};
+ const example=id=>structuredClone(cases.find(c=>c.id===id));
+ function reject(action,reason) {
+  try { action(); } catch(error) {
+   check(error.message.startsWith("evidence:"),reason+" (unexpected error: "+error.message+")");
+   return;
+  }
+  throw Error(reason);
+ }
+ const bad=(id,edit,reason)=>{
+  const c=example(id);
+  edit(c);
+  reject(()=>validate([c]),reason);
+ };
+ const variants=["base","defer","dismiss","swap"];
+ for(const c of cases){
+  bad(c.id,x=>x.evidence.passage="Missing observations for "+c.id,"empty evidence accepted "+c.id);
+  bad(c.id,x=>x.claim="A different claim.","unrecognized claim accepted "+c.id);
+  for(const field of ["verdict","interpretation","next_check"]){
+   bad(c.id,x=>x.gold[field]=x.choices[field].find(v=>v!==c.gold[field]),"wrong "+field+" accepted "+c.id);
+  }
+  for(const variant of variants){
+   const shown=prompt(c,variant).text.split("\n");
+   check(shown[1]===c.claim&&shown[2]===c.evidence.passage,"rendered evidence changed "+c.id);
+   check(prompt(c,variant,false).text.split("\n")[2]==="No evidence packet provided.","missing diagnostic");
+  }
+ }
+ for(const [left,right] of [["d1","d2"],["i2","i3"],["s2","s3"],["c2","c3"],["a2","a3"]]){
+  const a=example(left), b=example(right);
+  [a.evidence.passage,b.evidence.passage]=[b.evidence.passage,a.evidence.passage];
+  reject(()=>validate([a,b]),"passage-only reversal accepted "+left);
+  reject(()=>evaluate([a,b],{}),"invalid evaluation "+left);
+  for(const variant of variants){
+   reject(()=>prompt(a,variant),"invalid prompt released "+left);
+   reject(()=>grade(b,{},variant),"invalid example graded "+right);
+  }
+  [a.evidence.passage,b.evidence.passage]=[b.evidence.passage,a.evidence.passage];
+  for(const key of ["evidence","arithmetic","gold","choices"]) [a[key],b[key]]=[b[key],a[key]];
+  check(validate([a,b]).cases===2,"consistent reversal rejected "+left);
+  for(const variant of variants){
+   check(grade(a,goldAnswer(a,variant),variant).pass&&grade(b,goldAnswer(b,variant),variant).pass,"wrong grading after reversal "+left);
+  }
+ }
+ bad("d1",c=>c.claim=c.claim.replace("rose","fell"),"changed claim accepted");
+ bad("d1",c=>c.evidence.passage=c.evidence.passage.replace("40 of 200","40 of 100"),"changed denominator accepted");
+ bad("d1",c=>c.evidence.passage=c.evidence.passage.replace("40 of 200","80 of 400"),"same rate hid different counts");
+ bad("d1",c=>c.evidence.passage=c.evidence.passage.replace("40 of 200","40"),"missing denominator accepted");
+ bad("d1",c=>c.evidence.passage=c.evidence.passage.replace("year 1","year 2"),"duplicate period accepted");
+ bad("d1",c=>c.arithmetic=null,"missing counts accepted");
+ bad("d1",c=>c.gold.interpretation=c.choices.interpretation[1],"wrong percentage points accepted");
+ bad("d1",c=>c.gold.next_check="consult journal ranking","irrelevant check accepted");
+ bad("d3",c=>c.arithmetic=[30,100,40,200],"invented denominator accepted");
+ bad("d4",c=>c.evidence.passage=example("d1").evidence.passage,"linkage caveat dropped");
+ bad("u2",c=>c.evidence.passage=c.evidence.passage.replace("$450","$550"),"wrong earnings difference accepted");
+ const reversed=example("d1");
+ reversed.claim=reversed.claim.replace("rose","fell");
+ reversed.gold.verdict="supported";
+ check(validate([reversed]).cases===1,"claim and verdict reversal rejected");
+ const equal=example("d1");
+ equal.evidence.passage=equal.evidence.passage.replace("40 of 200","60 of 200");
+ equal.arithmetic[2]=60;
+ equal.gold.interpretation=equal.choices.interpretation[0]="30% to 30%, unchanged";
+ check(validate([equal]).cases===1,"unchanged rates rejected");
+ equal.gold.verdict="supported";
+ reject(()=>validate([equal]),"larger count mistaken for greater share");
+ const fresh=example("d1");
+ fresh.evidence.passage="Two independently sampled groups: 0 of 40 respondents in year 1; 25 of 100 in year 2.";
+ fresh.arithmetic=[0,40,25,100];
+ fresh.gold.verdict="supported";
+ fresh.gold.interpretation=fresh.choices.interpretation[0]="0% to 25%, up 25 percentage points";
+ check(validate([fresh]).cases===1,"new valid quantities rejected");
+ fresh.arithmetic[2]=10;
+ fresh.evidence.passage=fresh.evidence.passage.replace("25 of 100","10 of 100");
+ reject(()=>validate([fresh]),"wrong magnitude passed with correct direction");
+ return checks;
+}
+const assertions=runTests(cases);
+const evidenceChecks=testRenderedEvidence();
+console.log(JSON.stringify({assertions,evidenceChecks,...validate(cases)}));
