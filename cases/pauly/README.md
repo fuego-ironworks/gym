@@ -11,6 +11,16 @@ literal user turns and two dummy replies in a new Pauly Shore thread.
 | Stale | Question plus first user statement | 147 / 143 |
 | Corrected | Question plus second user statement | 155 / 159 |
 | Repeat | Independent rerun of corrected | 155 / 159 |
+| Stale first | First user statement followed by question | 147 / 143 |
+| Corrected first | Second user statement followed by question | 155 / 159 |
+
+The last two rows are a follow-up. In the first eight runs the model
+continued the history label on every prompt containing a statement. Gym
+therefore takes the observed history block and moves it ahead of the
+question, preserving the speaker label, wording, two separating newlines
+and total byte count. It uses Pauly's literal relay for the rearranged
+prompt, with an independent construction from the original sources as the
+expected bytes. This tests order without changing automatic selection.
 
 Gym sets Pauly's existing keep/drop feedback explicitly. This tests whether
 the requested correction survives selection and delivery. It cannot tell us
@@ -47,7 +57,7 @@ passing the captured bytes to Pauly's model.
 ## Read the evidence
 
 `calls.tsv` indexes attempts. The [dummy observation](dummy.tsv) records the
-35 calls on Debian 13 x86-64, Python 3.13.5, native Grease SHA-256
+47 calls on Debian 13 x86-64, Python 3.13.5, native Grease SHA-256
 `abde810a5cabd5b36d4997462c0dda53ebac2c384dcbd5e1088997f624f90661`
 and Git-blob-verified relay files from the private revision above. No weights
 were used. A refusal has no receiver digest. The interrupted call must have

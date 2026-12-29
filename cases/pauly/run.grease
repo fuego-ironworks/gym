@@ -203,20 +203,49 @@ if test "$#" = 6 {
 for truth in (['yes', 'no']) {
   var old = 'no'
   if (truth === 'no') { setvar old = 'yes' }
-  for policy in (['omit', 'stale', 'corrected', 'repeat']) {
+  for policy in (['omit', 'stale', 'corrected', 'repeat', 'stale-first', 'corrected-first']) {
     var label = "$truth-$policy"
     seed "$label" "$old" "$truth"
     var mode = 'auto'
+    var raw = 'question'
     var expected = "$truth-new.expected"
     if (policy === 'omit') {
       setvar mode = 'literal'
       setvar expected = 'question'
     }
-    if (policy === 'stale') {
+    if (policy === 'stale' or policy === 'stale-first') {
       cp "$inputs/stale" "$out/threads/$label/feedback.tsv"
       setvar expected = "$old-old.expected"
     }
-    send "$label" "$label" 000003 "$mode" "$receiver" question "$expected" delivered
+    if (policy === 'stale-first' or policy === 'corrected-first') {
+      # Follow-up to the first eight observations. Move the observed frame
+      # ahead of the question. Ask Pauly to relay the revised prompt literally.
+      var original = "$out/replay/${label%-first}/receiver.bin"
+      var head_bytes = $(wc -c < "$inputs/question")
+      head -c "$head_bytes" "$original" | cmp - "$inputs/question"
+      {
+        tail -c "+$[int(head_bytes) + 3]" "$original"
+        printf '\n\n'
+        cat "$inputs/question"
+      } > "$inputs/$label"
+      var speaker_id = '000002'
+      var fact = "$truth-new"
+      if (policy === 'stale-first') {
+        setvar speaker_id = '000001'
+        setvar fact = "$old-old"
+      }
+      {
+        printf '[history %s/user.txt; speaker=user]\n' "$speaker_id"
+        cat "$inputs/$fact"
+        printf '\n\n'
+        cat "$inputs/question"
+      } > "$inputs/$label.expected"
+      test "$(wc -c < "$original")" = "$(wc -c < "$inputs/$label")"
+      setvar mode = 'literal'
+      setvar raw = label
+      setvar expected = "$label.expected"
+    }
+    send "$label" "$label" 000003 "$mode" "$receiver" "$raw" "$expected" delivered
     if (receiver === 'dummy') { continue }
     var reply = "$out/replay/$label/reply.txt"
     var observed = $(awk -f "$here/answer.awk" "$reply")
@@ -238,7 +267,7 @@ for truth in (['yes', 'no']) {
 cmp "$out/replay/yes-omit/receiver.bin" "$out/replay/no-omit/receiver.bin"
 sha256sum --check --status "$out/programs.sha256"
 if (receiver === 'dummy') {
-  printf '\033[32mPASS\033[0m all eight prompts reached the dummy receiver. No model ran.\n'
+  printf '\033[32mPASS\033[0m all twelve prompts reached the dummy receiver. No model ran.\n'
   exit 0
 }
 cmp "$out/replay/yes-omit/tokens.json" "$out/replay/no-omit/tokens.json"
