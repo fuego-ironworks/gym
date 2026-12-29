@@ -28,6 +28,10 @@ The first target is a thin harness that can compare local models without requiri
 
 ## What did the model actually distinguish?
 
+[Who hires people to design prosthetic hands?](cases/bme-advice/) A student
+asks which BME program to choose. Compare the records the adviser requests
+with the recommendation it gives once it sees actual starts in the fictional job.
+
 [Which shift are you filling?](cases/which-shift/) A recruiter says the last
 hire moved to days. This applicant needs days by week seven. Does the adviser
 ask for a commitment before the other job offer expires at five?
