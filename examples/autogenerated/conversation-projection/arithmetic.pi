@@ -83,8 +83,13 @@ def cache_operands(values ∈ np.ndarray, layout ∈ str) → dict[str, Any]:
 def expand_operands(cache ∈ dict[str, Any]) → np.ndarray:
     if cache["layout"] == "fp16-position16":
         # The same signed nine meaningful bits already occupy binary16 positions.
-        return cache["data"].view(np.float16).astype(np.float32)
-    return decode_codes(load_codes(cache["data"], cache["shape"], cache["layout"]))
+        words ∈ np.ndarray ← cache["data"].reshape(cache["shape"])
+        if np.any(words & 127):
+            raise ValueError("FP16_POSITION_PADDING")
+    else:
+        codes ∈ np.ndarray ← load_codes(cache["data"], cache["shape"], cache["layout"])
+        words ∈ np.ndarray ← codes << 7
+    return words.view(np.float16).astype(np.float32)
 
 
 def matrix_product(left ∈ np.ndarray, right ∈ np.ndarray, multiplication ∈ str, accumulation ∈ str) → np.ndarray:
@@ -101,6 +106,12 @@ def matrix_product(left ∈ np.ndarray, right ∈ np.ndarray, multiplication ∈
         products ∈ np.ndarray ← np.multiply(left[:, start:start + 16, None].astype(product_type),
                                right[None, start:start + 16, :].astype(product_type),
                                dtype=product_type)
-        partial ∈ np.ndarray ← products.sum(axis=1, dtype=accumulator_type)
-        result ∈ np.ndarray ← np.add(result, partial, dtype=accumulator_type)
+        if accumulation == "float16":
+            # Round after each addition, in feature order even across blocks.
+            # A half-typed sum may widen its internal accumulator.
+            for coordinate in range(products.shape[1]):
+                result ← np.add(result, products[:, coordinate, :], dtype=product_type).astype(np.float16)
+        else:
+            partial ∈ np.ndarray ← products.sum(axis=1, dtype=np.float32)
+            result ← np.add(result, partial, dtype=np.float32)
     return result.astype(np.float32)

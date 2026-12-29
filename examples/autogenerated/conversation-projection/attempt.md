@@ -34,9 +34,30 @@ This workload has no rotations. Do not invent a rotation microbenchmark as
 evidence about training. Packing, shifts, expansion, converted caches, matrix
 products, reduction and optimizer updates all remain inside the timed workload.
 
+Historical comparison before matching decoders and timing the final conversion.
 Local 96×64 → 16, 80-step control, three runs: median Float32/Float32 0.930 ms;
 E5M3 low16 with Float16 products/Float32 reduction 198.25 ms; FP16-position16
-188.14 ms; dense9 211.38 ms. The layout change saved about 5% in this small
-control, with identical coefficients. These are disposable x86 container
+188.14 ms; dense9 211.38 ms. Those two decoders differed as well as their layouts. That comparison cannot attribute the difference to alignment even
+ with identical coefficients. These are disposable x86 container
 measurements, not actual private-corpus training or ARM performance. They do not
 justify replacing the faster Float32 baseline. CI emits its own timing receipt.
+
+## Matched controls
+
+All three layouts pass through binary16 positions and the same conversion to
+Float32. Low16 must shift once and dense9 must unpack first. The left-aligned
+path checks its padding on consumption. The timer ends after the final deployed
+weight conversion. Both fit errors are measured outside the timer. The training
+error repeats the declared feature, product and accumulator precision. The
+deployed error uses the original Float32 inputs and exported weights, preserving
+the previous fit_mse field. A half accumulator rounds after each feature in order.
+The Float32 baseline retains its matrix library.
+
+With seed 17, unit input, unit target, two optimizer steps and unit rate, using
+the previous cache even after rebuilding yields weight 2. The new check requires
+weight 1 and zero loss. For input 1.03125, the same training example has zero
+training error and deployed squared error 1/1024. The reduction check distinguishes
+half and wide accumulators on 2048 + 1 − 2048. A step producing 65000 must fail
+final conversion. These checked Ithon tests and the five-configuration synthetic
+smoke run passed locally. The delayed-cache mutation failed the unit-weight check.
+The real workload still needs measurements before choosing a representation.

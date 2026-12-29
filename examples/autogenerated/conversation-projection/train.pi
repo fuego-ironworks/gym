@@ -27,11 +27,14 @@ def train(features ∈ np.ndarray, targets ∈ np.ndarray, steps ∈ int=80, lea
     static_cache ∈ dict[str, Any] ← cache_operands(features, layout) if storage == "e5m3" else {"data": features}
     training_features ∈ np.ndarray ← expand_operands(static_cache) if storage == "e5m3" else features
     weight_cache_bytes ∈ int ← 0
+    rebuilt ∈ int ← 0
     for step in range(steps):
         # Every update rebuilds the weight cache. A converted cache cannot retain
         # values from the preceding optimizer step.
         cache ∈ dict[str, Any] ← cache_operands(weights, layout) if storage == "e5m3" else {"data": weights}
         operands ∈ np.ndarray ← expand_operands(cache) if storage == "e5m3" else weights
+        if storage == "e5m3":
+            rebuilt ← rebuilt + 1
         weight_cache_bytes ∈ int ← cache["data"].nbytes
         predictions ∈ np.ndarray ← matrix_product(training_features, operands, multiplication, accumulation)
         error ∈ np.ndarray ← predictions - targets
@@ -39,17 +42,23 @@ def train(features ∈ np.ndarray, targets ∈ np.ndarray, steps ∈ int=80, lea
         weights ∈ np.ndarray ← weights - np.float32(learning_rate / features.shape[0]) * gradient
         if not np.all(np.isfinite(weights)):
             raise ValueError("NONFINITE_UPDATE")
-    completed ∈ float ← time.perf_counter()
-    elapsed ∈ float ← completed - started
     final_cache ∈ dict[str, Any] ← cache_operands(weights, layout) if storage == "e5m3" else {"data": weights}
     final_weights ∈ np.ndarray ← expand_operands(final_cache) if storage == "e5m3" else weights
+    completed ∈ float ← time.perf_counter()
+    elapsed ∈ float ← completed - started
+    if not np.all(np.isfinite(final_weights)):
+        raise ValueError("NONFINITE_FINAL_ENCODING")
+    training_prediction ∈ np.ndarray ← matrix_product(training_features, final_weights, multiplication, accumulation)
+    training_loss ∈ float ← float(np.mean((training_prediction - targets)**2))
     loss ∈ float ← float(np.mean((features @ final_weights - targets)**2))
+    if not np.isfinite(training_loss) or not np.isfinite(loss):
+        raise ValueError("NONFINITE_FINAL_LOSS")
     receipt ∈ dict[str, Any] ← {"storage": storage, "layout": layout, "multiplication": multiplication,
                           "accumulation": accumulation, "update_precision": "float32",
                           "steps": steps, "seed": seed, "training_seconds": elapsed,
-                          "fit_mse": loss, "weights_bytes": weight_cache_bytes,
+                          "fit_mse": loss, "deployed_fit_mse": loss, "training_fit_mse": training_loss, "weights_bytes": weight_cache_bytes,
                           "input_cache_bytes": static_cache["data"].nbytes,
-                          "weight_cache_rebuilds": steps if storage == "e5m3" else 0,
+                          "weight_cache_rebuilds": rebuilt,
                           "peak_rss_kib": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}
     return final_weights, receipt
 
