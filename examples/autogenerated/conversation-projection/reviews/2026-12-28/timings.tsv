@@ -1,0 +1,16 @@
+storage	layout	multiplication	accumulation	update_precision	steps	seed	training_seconds	fit_mse	weights_bytes	input_cache_bytes	weight_cache_rebuilds	peak_rss_kib	repetition	evidence_kind
+float32	low16	float32	float32	float32	80	17	0.0015106799999671239	0.0019399536540731788	4096	24576	0	27560	0	synthetic-linear-training-smoke
+float32	low16	float32	float32	float32	80	17	0.0015568900000175745	0.0019399536540731788	4096	24576	0	27560	1	synthetic-linear-training-smoke
+float32	low16	float32	float32	float32	80	17	0.0012687769999502052	0.0019399536540731788	4096	24576	0	27560	2	synthetic-linear-training-smoke
+e5m3	low16	float16	float32	float32	80	17	0.30985562600000094	0.0019347803900018334	2048	12288	80	28072	0	synthetic-linear-training-smoke
+e5m3	low16	float16	float32	float32	80	17	0.2976928890000181	0.0019347803900018334	2048	12288	80	28072	1	synthetic-linear-training-smoke
+e5m3	low16	float16	float32	float32	80	17	0.37503523199995925	0.0019347803900018334	2048	12288	80	28072	2	synthetic-linear-training-smoke
+e5m3	fp16-position16	float16	float32	float32	80	17	0.4062871859999859	0.0019347803900018334	2048	12288	80	28072	0	synthetic-linear-training-smoke
+e5m3	fp16-position16	float16	float32	float32	80	17	0.4201068579999969	0.0019347803900018334	2048	12288	80	28072	1	synthetic-linear-training-smoke
+e5m3	fp16-position16	float16	float32	float32	80	17	0.2938081860000352	0.0019347803900018334	2048	12288	80	28072	2	synthetic-linear-training-smoke
+e5m3	dense9	float16	float32	float32	80	17	0.40587569199999507	0.0019347803900018334	1152	6912	80	28840	0	synthetic-linear-training-smoke
+e5m3	dense9	float16	float32	float32	80	17	0.35938987700001235	0.0019347803900018334	1152	6912	80	28840	1	synthetic-linear-training-smoke
+e5m3	dense9	float16	float32	float32	80	17	0.3781073940000397	0.0019347803900018334	1152	6912	80	28840	2	synthetic-linear-training-smoke
+e5m3	fp16-position16	float16	float16	float32	80	17	0.6058260120000227	0.0019344607135280967	2048	12288	80	28840	0	synthetic-linear-training-smoke
+e5m3	fp16-position16	float16	float16	float32	80	17	0.668901840999979	0.0019344607135280967	2048	12288	80	28840	1	synthetic-linear-training-smoke
+e5m3	fp16-position16	float16	float16	float32	80	17	0.5029118900000071	0.0019344607135280967	2048	12288	80	28840	2	synthetic-linear-training-smoke

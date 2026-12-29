@@ -1,0 +1,23 @@
+"""Independent synthetic cases, pinned Ithon and unmodified Gym sources."""
+from typing import Any
+import numpy as np
+import sys
+from arithmetic import expand_operands, load_codes, cache_operands, matrix_product, store_codes
+from train import train
+args ∈ list[str] ← sys.argv
+if args[1] == "padding":
+    bad ∈ np.ndarray ← np.array([0x3c01],dtype=np.uint16)
+    print("expanded", expand_operands({"layout":"fp16-position16","shape":(1,), "data":bad}))
+    print("loaded", load_codes(bad,(1,), "fp16-position16"))
+if args[1] == "overflow":
+    for storage in ("float32","e5m3"):
+        learned ∈ tuple[np.ndarray, dict[str,Any]] ← train(np.array([[1.0]]),np.array([[64000.0]]),steps=1,learning_rate=1.0,storage=storage,layout="low16",multiplication="float32",accumulation="float32")
+        print(storage,"returned",learned[0],"loss",learned[1]["fit_mse"])
+if args[1] == "loss":
+    x ∈ np.ndarray ← np.array([[1.06]],dtype=np.float32)
+    y ∈ np.ndarray ← np.array([[1.0]],dtype=np.float32)
+    for layout in ("low16","fp16-position16","dense9"):
+        learned ∈ tuple[np.ndarray, dict[str,Any]] ← train(x,y,steps=1,learning_rate=1.0,storage="e5m3",layout=layout,multiplication="float16")
+        xf ∈ np.ndarray ← expand_operands(cache_operands(x,layout))
+        pred ∈ np.ndarray ← matrix_product(xf,learned[0],"float16","float32")
+        print(layout,"weights",learned[0],"x_used",xf,"reported",learned[1]["fit_mse"],"training_arithmetic",np.mean((pred-y)**2))

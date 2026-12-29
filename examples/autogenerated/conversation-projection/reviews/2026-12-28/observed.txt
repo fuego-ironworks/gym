@@ -1,0 +1,16 @@
+test_projection.pi   exit 0
+PASS: exhaustive layouts, rounding boundaries, padding rejection and training parity
+
+check.pi overflow   exit 0
+float32 returned [[64000.]] loss 0.0
+e5m3 returned [[inf]] loss inf
+
+check.pi loss   exit 0
+low16 weights [[1.]] x_used [[1.]] reported 0.003599993186071515 training_arithmetic 0.0
+fp16-position16 weights [[1.]] x_used [[1.]] reported 0.003599993186071515 training_arithmetic 0.0
+dense9 weights [[1.]] x_used [[1.]] reported 0.003599993186071515 training_arithmetic 0.0
+
+check.pi padding   exit 1
+expanded [1.0009766]
+ValueError: FP16_POSITION_PADDING
+
