@@ -1,0 +1,4 @@
+*.zip
+/results.json
+/Meaning-Lab.html
+__pycache__/

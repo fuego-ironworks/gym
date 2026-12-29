@@ -1,0 +1,9 @@
+item	value
+results.json_sha256	4ec701374c01a05d65aa1adafda1aac186adeaa503470e1fdafb3a88b75d7cbe
+Meaning-Lab.html_sha256	a803ffea3774351fbc23d5306b2952b109bd22dc7d80cc1812d991948f826a07
+source_archive_rebuild	not run
+render_saved_results	pass
+role_reversals_checked	2
+recomputed_neighbor_scores	1248
+maximum_absolute_score_error	1.8740564655672642e-13
+offline_viewport_width_pixels	360

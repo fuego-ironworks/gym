@@ -1,0 +1,11 @@
+{
+"words":"bank river loan money shore slope hot cold warm cool buy sell teacher student dog cat animal well good bad sick confuse understand doctor patient",
+"pairs":[["hot","cold"],["hot","warm"],["buy","sell"],["good","bad"],["bank","river"],["bank","loan"],["bank","money"],["dog","cat"],["teacher","student"],["well","sick"]],
+"tests":[
+["Roles","students confuse teachers","teachers confuse students"],
+["Roles","dogs chase cats","cats chase dogs"],
+["Bank","They sat on the river bank.","They asked the bank for a loan."],
+["Be well.","I am home from the hospital.\nBe well.","I still want an answer to my question.\nBe well."],
+["Thanks.","I found your keys.\nThanks.","I gave your seat to someone else.\nThanks."],
+["Be well.","Teachers confuse students.\nBe well.","Students confuse teachers.\nBe well."]]
+}

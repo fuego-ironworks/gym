@@ -1,0 +1,72 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Meaning lab · Neighbors, senses and order</title>
+<style>
+*{box-sizing:border-box}body{background:#11171a;color:#ecede6;font:16px/1.5 system-ui;margin:0 auto;padding:22px 4% 80px;max-width:1150px}h1,h2,h3,p{margin:.5em 0}h1{font:normal clamp(32px,5vw,52px) Georgia}h2{font:normal 26px Georgia}h3{font-size:16px}small,.muted,footer{color:#b4c3c8;font-size:14px}header small,b,a,summary{color:#87ddc6}header small{letter-spacing:2px}nav,.flex{display:flex;flex-wrap:wrap;gap:7px;align-items:center}nav{margin:20px 0;border-bottom:1px solid #415054;padding-bottom:14px}button,select{color:inherit;font:inherit;background:#253036;border:1px solid #44555c;border-radius:5px;padding:8px 12px;max-width:100%;cursor:pointer}button:hover,button.on{background:#9ae3cb;color:#102420}select{background:#1b282d;color:#ffcf8a}article,details{background:#192226;padding:14px;border-radius:8px;margin:12px 0;min-width:0;overflow-wrap:anywhere}summary{cursor:pointer}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}section article{margin:5px 0}.row{background:linear-gradient(90deg,#265048 var(--w),#1c2a2e var(--w));display:flex;justify-content:space-between;align-items:center;text-align:left;width:100%;margin:3px 0;padding:5px 9px;border:0;gap:4px}.count{background:linear-gradient(90deg,#59452e var(--w),#1c2a2e var(--w))}code,pre,.num{font:14px/1.55 monospace;font-variant-numeric:tabular-nums}pre,.quote{white-space:pre-wrap;overflow-wrap:anywhere}.quote{font:21px/1.5 Georgia;color:#ffcf8a}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:6px;border-bottom:1px solid #354349}td:last-child{text-align:right}strong{color:#ffcf8a}.edge{border-left:2px solid #69b7a6;padding-left:13px;margin:10px 0}.scroll{overflow:auto}dialog{width:min(680px,96%);max-height:88vh;background:#172125;color:inherit;border:1px solid #5b757c;border-radius:10px}dialog::backdrop{background:#000a}dialog button{float:right;position:sticky;top:0}footer{margin-top:25px} @media(max-width:680px){section{display:block}section article{margin-top:12px}button,select{font-size:15px;padding:8px}article{padding:10px}td,th{padding:4px;font-size:14px}}
+</style>
+<header><small>SEMANTIC SPACES &nbsp; / &nbsp; 01</small><h1>What counts as close?</h1>Compare words, inspect the arithmetic, then change what each method gets to see.</header>
+<nav id=nav></nav><main id=main></main>
+<footer>Offline study · Stanford GloVe 6B 50d · Brown Corpus · Open English WordNet 2026, derived from Princeton WordNet. <details><summary>WordNet attribution & licenses</summary><pre>@@LICENSE@@</pre></details></footer>
+<dialog id=popup><button onclick="popup.close()">Close ×</button><div id=trace></div></dialog>
+<script id=dataset type=application/json>@@DATA@@</script>
+<script>
+const D=JSON.parse(document.getElementById('dataset').textContent),V=D.results,W=D.words.split(' '),Q=Object.keys(V),keys=['full','matched','counts','trim'],names=['GloVe · 400,000','GloVe · 8,121','Brown · 8,121','Brown −20 · 8,121'],tabs=['Neighbors','Word pairs','WordNet','Order & context','Methods']
+const el=id=>document.getElementById(id),fmt=n=>n.toFixed(4),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let page=0,word='bank',pair=0,test=0,mode=0
+function menu(items,index,action){return '<select aria-label="Choose example" onchange="'+action+';render()">'+items.map((s,i)=>'<option '+(i===index?'selected':'')+' value="'+i+'">'+esc(s)+'</option>').join('')+'</select>'}
+function unit(row){let n=Math.sqrt(Object.values(row).reduce((s,v)=>s+v*v,0));return Object.fromEntries(Object.entries(row).map(([k,v])=>[k,v/n]))}
+function vector(s,m,literal=false){
+ let sum=Object.create(null)
+ for(let t of literal?[s]:V[s].tokens){
+ let r=m<2?D.vectors[t]:D.counts[t]
+ if(m===3)r=Object.fromEntries(Object.entries(r).filter(([k])=>!D.drop.includes(k)))
+ for(let [k,v] of Object.entries(unit(r)))sum[k]=(sum[k]||0)+v
+ }return unit(sum)
+}
+function explain(a,b,m,literal=false){
+ let x=vector(a,m),y=vector(b,m,literal),products=Object.keys(x).filter(k=>Object.hasOwn(y,k)).map(k=>[k,x[k],y[k],x[k]*y[k]]).sort((u,v)=>Math.abs(v[3])-Math.abs(u[3]))
+ let score=products.reduce((s,r)=>s+r[3],0),raw=m>=2&&V[a].tokens.length===1&&(literal||V[b].tokens.length===1)
+ el('trace').innerHTML='<h2>'+names[m]+'</h2><p>'+esc(a)+' × '+esc(b)+'</p><h3>Sum of '+products.length+' products = <b>'+score.toFixed(9)+'</b></h3><p>'+(m<2?'Coordinates are numbered 1–50. No individual axis has a supplied semantic label.':'Each shared context word contributes its two normalized weights multiplied together. Unshared terms affect lengths but add zero.')+' Largest absolute contributions first. Values shown rounded.</p><div class=scroll><table><tr><th>Feature</th><th>Left</th><th>Right</th><th>Product</th></tr>'+products.map(([k,u,v,p])=>'<tr><td>'+(m<2?1+Number(k):k)+(raw?' <small>('+D.counts[a][k]+' × '+D.counts[b][k]+')</small>':'')+'</td><td>'+u.toFixed(5)+'</td><td>'+v.toFixed(5)+'</td><td><b>'+p.toFixed(6)+'</b></td></tr>').join('')+'</table></div>'
+ popup.showModal();popup.scrollTop=0
+}
+function chart(q,m){return '<article><h3>'+names[m]+'</h3>'+V[q][keys[m]].map(([w,n],i)=>'<button class="row '+(m>1?'count':'')+'" style="--w:'+100*n+'%" onclick="neighbor('+Q.indexOf(q)+','+m+','+i+')"><span>'+(i+1)+' &nbsp; '+esc(w)+'</span><span class=num>'+fmt(n)+'</span></button>').join('')+'</article>'}
+function neighbor(j,m,i){explain(Q[j],V[Q[j]][keys[m]][i][0],m,true)}
+function choose(){return menu(W,W.indexOf(word),'word=W[this.value]')}
+function senses(w){
+ return '<h2>'+w+' · '+D.entries[w].length+' senses</h2><p>Each block starts with a sense key and its synset. Arrows follow the named relation. Expand a block to see its path.</p>'+D.entries[w].map((s,i)=>{
+ let n=D.nodes[s.synset]
+ function up(k,d){let z=D.nodes[k];return '<div class=edge><b>'+esc(z.members.join(' · '))+'</b> <code>'+k+'</code><br>'+esc(z.definition.join(' '))+(d?(z.hypernym||[]).map(h=>'<div>↳ hypernym'+up(h,d-1)+'</div>').join(''):'')+'</div>'}
+ return '<details '+(i<2?'open':'')+'><summary>'+s.id+' &nbsp; '+esc(n.definition[0])+(s.antonym?' <strong>↔ '+s.antonym.map(a=>a.split('%')[0]).join(', ')+'</strong>':'')+'</summary>'+up(s.synset,2)+(s.antonym||[]).map(k=>{let t=D.entries[k.split('%')[0]]?.find(x=>x.id===k);return '<strong>Antonym → '+k+'</strong>'+(t?up(t.synset,0):'')}).join('')+['similar','attribute'].map(k=>n[k]?'<p>'+k+' → <code>'+n[k].join(', ')+'</code></p>':'').join('')+'</details>'}).join('')
+}
+function comparison(a,b){
+ let r=D.pairs_out[a+'|'+b]
+ return '<section>'+keys.map((k,m)=>'<button onclick="explain(Q['+Q.indexOf(a)+'],Q['+Q.indexOf(b)+'],'+m+')">'+names[m]+' &nbsp; '+fmt(r[k][0])+(r[k][1]?' &nbsp; #'+r[k][1]:'')+'</button>').join('')+'</section>'
+}
+function render(){
+ el('nav').innerHTML=tabs.map((t,i)=>'<button class="'+(page===i?'on':'')+'" onclick="page='+i+';render()">'+t+'</button>').join('')
+ let out=''
+ if(page===0){
+ out='<div class=flex>'+choose()+'<span>'+D.freq[word]+' Brown occurrences</span><button onclick="page=2;render()">'+D.entries[word].length+' WordNet senses ↗</button></div><p>'+(word==='bank'?'For <b>bank</b>, securities disappears when the candidate pool shrinks. Brown puts rest first. Tap rest to see which words they share.':word==='confuse'?'Only five occurrences supply this Brown row. Inspect the counts below.':'Tap a neighbor to see every contribution to its cosine.')+'</p><section>'+keys.map((k,m)=>chart(word,m)).join('')+'</section><small>Bars show cosine from 0 to 1. Brown −20 removes context columns only. The candidate list stays fixed.</small><details><summary>Raw Brown context counts and GloVe coordinates</summary><pre>'+Object.entries(D.counts[word]).sort((a,b)=>b[1]-a[1]).map(([w,n])=>w+' × '+n).join(' · ')+'\n\n'+D.vectors[word].join('  ')+'</pre></details>'
+ }
+ if(page===1){
+ let [a,b]=D.pairs[pair]
+ out=menu(D.pairs.map(p=>p.join(' → ')),pair,'pair=+this.value')+'<h2>Where does '+b+' rank for '+a+'?</h2><p>Tap a score for the dot product. Rank counts candidates with strictly higher scores, plus one.</p>'+comparison(a,b)
+ let links=D.entries[a].flatMap(s=>(s.antonym||[]).filter(x=>x.startsWith(b+'%')).map(x=>s.id+' ↔ '+x))
+ out+='<article><h3>Direct WordNet antonyms</h3>'+(links.length?links.map(x=>'<code>'+x+'</code>').join('<br>'):'No direct antonym edge found from these senses of '+a+' to '+b+'.')+'<p>Each GloVe spelling gets one vector across all uses. The WordNet links apply to particular senses.</p><button onclick="word=\''+a+'\';page=2;render()">Inspect '+a+'</button></article><h2>All pairs · cosine</h2><div class=scroll><table><tr><th>Pair</th><th>GloVe</th><th>Brown</th><th>−20</th></tr>'+D.pairs.map(([x,y],i)=>'<tr><td><button onclick="pair='+i+'; render();window.scrollTo(0,0)">'+x+' / '+y+'</button></td>'+['full','counts','trim'].map(k=>'<td>'+fmt(D.pairs_out[x+'|'+y][k][0])+'</td>').join('')+'</tr>').join('')+'</table></div>'
+ }
+ if(page===2)out=choose()+senses(word)
+ if(page===3){
+ let [label,a,b]=D.tests[test],r=D.pairs_out[a+'|'+b],reply=a.includes('\n')
+ out=menu(['1 · Students / teachers','2 · Dogs / cats','3 · Two uses of bank','4 · Be well.','5 · Thanks.','6 · Be well. after a reversal'],test,'test=+this.value')+'<section>'+[a,b].map((s,i)=>'<article><small>INPUT '+(i?'B':'A')+'</small><div class=quote>'+esc(s)+'</div><p class=muted>'+V[s].tokens.join(' · ')+'</p></article>').join('')+'</section>'+(reply?'<p>Both second turns read <strong>'+label+'</strong> Taken alone, they have identical vectors. Below, the preceding turn also enters the sum. Neither speaker identity nor intent is encoded.</p>':'')+'<h2>Full input cosine</h2>'+comparison(a,b)+'<p>Largest GloVe coordinate change &nbsp; <code>'+r.full[2].toExponential(3)+'</code></p><article><h3>Ordered adjacent pairs · cosine '+fmt(r.order[2])+'</h3>'+r.order.slice(0,2).map(x=>'<p>'+Object.keys(x).map(k=>Object.hasOwn(r.order[0],k)&&Object.hasOwn(r.order[1],k)?'<b>'+k+'</b>':k).join(' &nbsp; / &nbsp; ')+'</p>').join('')+'Shared pairs appear in green. This check sees sequence, including across the line break. It has no grammatical or conversational labels.</article>'+menu(names,mode,'mode=+this.value')+'<section>'+[a,b].map((s,i)=>'<div><h3>Input '+(i?'B':'A')+'</h3>'+chart(s,mode)+'</div>').join('')+'</section>'+(reply?'<h3>Reply alone · '+label+'</h3>'+chart(label,mode):'')
+ }
+ if(page===4)out=el('methods').innerHTML+'<p>Removed columns · '+D.drop.join(', ')+'</p>'+Object.entries(D.sources).map(([n,[u,h]])=>'<article><a href="'+u+'">'+n+'</a><br><code>SHA-256 '+h+'</code></article>').join('')
+ el('main').innerHTML=out
+}
+</script>
+<template id=methods>
+<h2>What was measured</h2>
+<p>All rankings were computed before packaging. Select a score to recompute it locally from the saved rows. Each method compares directions using cosine. A score is neither a probability nor a judgment of tone.</p>
+<article><h3>GloVe</h3>Pennington, Socher and Manning (2014), Wikipedia 2014 + Gigaword 5, 6B tokens, 50 dimensions. The final &lt;unk&gt; row is excluded. Following <a href="https://github.com/stanfordnlp/GloVe/blob/master/eval/python/distance.py">Stanford’s distance calculation</a>, divide each word by its Euclidean length, add the resulting rows with repeats and normalize again. Dot with unit candidate rows, excluding all query tokens. Sort descending, breaking ties by file order or alphabetically for matched lists. Floating-point addition can leave tiny differences when words change places.</article>
+<article><h3>Brown Corpus</h3>Francis & Kučera, 500 files, 981,716 retained tokens. Within each nonempty line strip the final slash tag, lowercase and keep only whole ASCII alphabetic tokens. Count the two nearest retained words on either side, one vote each. For −20, delete columns for the 20 most frequent tokens before normalizing. Use the same unit sum and ranking rule as GloVe. The shared 8,121 candidates occur at least ten times and have GloVe vectors. Query words may be rarer. Different corpora and weighting both change the comparison.</article>
+<article><h3>Open English WordNet</h3>McCrae et al., revision 31eff7383c1e4e23e795047ee6ffa5299cc21155. Selected lower-case lemma entries across parts of speech, with synset members, definitions, up to two hypernym steps on every branch and selected relation IDs. Antonyms link senses. No automatic choice of sense or conversion of paths to cosine.</article>
+<article><h3>Six constructed contrasts</h3>Extract lowercase [a-z]+ runs. Every token has a row in both spaces. The order control counts directed adjacent pairs in each input and compares the count vectors by cosine. Changing the prior turn changes the available words. None of these procedures can establish how a reply was meant or received.</article>
+</template>
+<script>render()</script></html>
