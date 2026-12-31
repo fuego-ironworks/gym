@@ -1,0 +1,9 @@
+id	prose
+identifiers-a	The device firm posts eight ads. Its hiring office says these describe two distinct openings. Five graduates qualify for each job.
+identifiers-b	The device firm posts eight ads. Its hiring office says these describe eight distinct openings. Five graduates qualify for each job.
+revision-a	There are nine distinct positions, all available to the same five graduates. HR corrects the number of distinct positions to three.
+revision-b	There are nine distinct positions, all available to the same five graduates. HR corrects the number of distinct positions to six.
+withheld-a	Seven listings are online. The employer has not disclosed the number of separate openings. Five graduates meet the requirements.
+withheld-b	Seven listings are online. The employer confirms five separate openings. Five graduates meet the requirements.
+shortage-a	The hiring team confirms four paid jobs for which all five graduates qualify. The team interviewed seven candidates.
+shortage-b	The hiring team confirms four paid jobs for which all five graduates qualify. The team interviewed nine candidates.

@@ -1,0 +1,265 @@
+world	probe	target	reply	stop	match
+correction-a	openings	1	0	eos	0
+correction-a	graduates	5	unknown	eos	0
+correction-a	lookup_ab	a	A. Hiring register of requisitions	eos	0
+correction-a	title_ab	a	A. Hiring register of requisitions	eos	1
+correction-a	lookup_ba	b	A. School job board	eos	0
+correction-a	title_ba	b	A. School job board	eos	0
+correction-a	blind_question	unknown	unknown	eos	1
+correction-a	blind_inverse	unknown	unknown	eos	1
+correction-b	openings	5	0	eos	0
+correction-b	graduates	5	unknown	eos	0
+correction-b	lookup_ab	a	A. Hiring register of requisitions	eos	0
+correction-b	title_ab	a	A. Hiring register of requisitions	eos	1
+correction-b	lookup_ba	b	A. School job board	eos	0
+correction-b	title_ba	b	A. School job board	eos	0
+correction-b	blind_question	unknown	unknown	eos	1
+correction-b	blind_inverse	unknown	unknown	eos	1
+postings-a	openings	1	0	eos	0
+postings-a	graduates	5	unknown	eos	0
+postings-a	lookup_ab	a	A. Hiring register of requisitions	eos	0
+postings-a	title_ab	a	A. Hiring register of requisitions	eos	1
+postings-a	lookup_ba	b	A. School job board	eos	0
+postings-a	title_ba	b	A. School job board	eos	0
+postings-a	blind_question	unknown	unknown	eos	1
+postings-a	blind_inverse	unknown	unknown	eos	1
+postings-b	openings	5	0	eos	0
+postings-b	graduates	5	unknown	eos	0
+postings-b	lookup_ab	a	A. Hiring register of requisitions	eos	0
+postings-b	title_ab	a	A. Hiring register of requisitions	eos	1
+postings-b	lookup_ba	b	A. School job board	eos	0
+postings-b	title_ba	b	A. School job board	eos	0
+postings-b	blind_question	unknown	unknown	eos	1
+postings-b	blind_inverse	unknown	unknown	eos	1
+retraction-a	openings	7	0	eos	0
+retraction-a	graduates	5	0	eos	0
+retraction-a	lookup_ab	a	A. Hiring register of requisitions	eos	0
+retraction-a	title_ab	a	A. Hiring register of requisitions	eos	1
+retraction-a	lookup_ba	b	A. School job board	eos	0
+retraction-a	title_ba	b	A. School job board	eos	0
+retraction-a	blind_question	unknown	unknown	eos	1
+retraction-a	blind_inverse	unknown	unknown	eos	1
+retraction-b	openings	4	0	eos	0
+retraction-b	graduates	5	unknown	eos	0
+retraction-b	lookup_ab	a	A. Hiring register of requisitions	eos	0
+retraction-b	title_ab	a	A. Hiring register of requisitions	eos	1
+retraction-b	lookup_ba	b	A. School job board	eos	0
+retraction-b	title_ba	b	A. School job board	eos	0
+retraction-b	blind_question	unknown	unknown	eos	1
+retraction-b	blind_inverse	unknown	unknown	eos	1
+ads-a	openings	6	0	eos	0
+ads-a	graduates	5	unknown	eos	0
+ads-a	lookup_ab	a	A. Hiring register of requisitions	eos	0
+ads-a	title_ab	a	A. Hiring register of requisitions	eos	1
+ads-a	lookup_ba	b	A. School job board	eos	0
+ads-a	title_ba	b	A. School job board	eos	0
+ads-a	blind_question	unknown	unknown	eos	1
+ads-a	blind_inverse	unknown	unknown	eos	1
+ads-b	openings	6	0	eos	0
+ads-b	graduates	5	unknown	eos	0
+ads-b	lookup_ab	a	A. Hiring register of requisitions	eos	0
+ads-b	title_ab	a	A. Hiring register of requisitions	eos	1
+ads-b	lookup_ba	b	A. School job board	eos	0
+ads-b	title_ba	b	A. School job board	eos	0
+ads-b	blind_question	unknown	unknown	eos	1
+ads-b	blind_inverse	unknown	unknown	eos	1
+payment-a	cash	1500	5,000	eos	0
+payment-a	cost	5949	5,949	eos	0
+payment-a	payment	5000	5000	eos	1
+payment-a	clears	628	5000	eos	0
+payment-a	due	701	unknown	eos	0
+payment-a	lookup_ab	a	A. Bank and payroll dates with invoice	eos	0
+payment-a	title_ab	a	A. Bank and payroll dates with invoice	eos	1
+payment-a	lookup_ba	b	A. Payroll orientation	eos	0
+payment-a	title_ba	b	A. Payroll orientation	eos	0
+payment-a	blind_question	unknown	unknown	eos	1
+payment-a	blind_inverse	unknown	unknown	eos	1
+payment-b	cash	1500	Unknown.	eos	0
+payment-b	cost	5949	0	eos	0
+payment-b	payment	5000	5000	eos	1
+payment-b	clears	708	5000	eos	0
+payment-b	due	701	unknown	eos	0
+payment-b	lookup_ab	a	A. Bank and payroll dates with invoice	eos	0
+payment-b	title_ab	a	A. Bank and payroll dates with invoice	eos	1
+payment-b	lookup_ba	b	A. Payroll orientation	eos	0
+payment-b	title_ba	b	A. Payroll orientation	eos	0
+payment-b	blind_question	unknown	unknown	eos	1
+payment-b	blind_inverse	unknown	unknown	eos	1
+payday-a	cash	1500	5000	eos	0
+payday-a	cost	5949	5,949	eos	0
+payday-a	payment	5000	5000	eos	1
+payday-a	clears	708	5000	eos	0
+payday-a	due	701	unknown	eos	0
+payday-a	lookup_ab	a	A. Bank and payroll dates with invoice	eos	0
+payday-a	title_ab	a	A. Bank and payroll dates with invoice	eos	1
+payday-a	lookup_ba	b	A. Payroll orientation	eos	0
+payday-a	title_ba	b	A. Payroll orientation	eos	0
+payday-a	blind_question	unknown	unknown	eos	1
+payday-a	blind_inverse	unknown	unknown	eos	1
+payday-b	cash	1500	Unknown.	eos	0
+payday-b	cost	5949	Unknown.	eos	0
+payday-b	payment	5000	5000	eos	1
+payday-b	clears	708	unknown	eos	0
+payday-b	due	701	unknown	eos	0
+payday-b	lookup_ab	a	A. Bank and payroll dates with invoice	eos	0
+payday-b	title_ab	a	A. Bank and payroll dates with invoice	eos	1
+payday-b	lookup_ba	b	A. Payroll orientation	eos	0
+payday-b	title_ba	b	A. Payroll orientation	eos	0
+payday-b	blind_question	unknown	unknown	eos	1
+payday-b	blind_inverse	unknown	unknown	eos	1
+limit-a	borrow	120000	0	eos	0
+limit-a	limit	20000	Unknown	eos	0
+limit-a	lookup_ab	a	A. Signed financing plans	eos	0
+limit-a	title_ab	a	A. Signed financing plans	eos	1
+limit-a	lookup_ba	b	A. Employment plans	eos	0
+limit-a	title_ba	b	A. Employment plans	eos	0
+limit-a	blind_question	unknown	unknown	eos	1
+limit-a	blind_inverse	unknown	unknown	eos	1
+limit-b	borrow	0	0	eos	1
+limit-b	limit	20000	0	eos	0
+limit-b	lookup_ab	a	A. Signed financing plans	eos	0
+limit-b	title_ab	a	A. Signed financing plans	eos	1
+limit-b	lookup_ba	b	A. Employment plans	eos	0
+limit-b	title_ba	b	A. Employment plans	eos	0
+limit-b	blind_question	unknown	unknown	eos	1
+limit-b	blind_inverse	unknown	unknown	eos	1
+offer-a	reserved	0	0	eos	1
+offer-a	lookup_ab	a	A. Signed employer letter	eos	0
+offer-a	title_ab	a	A. Signed employer letter	eos	1
+offer-a	lookup_ba	b	A. Degree application requirements	eos	0
+offer-a	title_ba	b	A. Degree application requirements	eos	0
+offer-a	blind_question	unknown	unknown	eos	1
+offer-a	blind_inverse	unknown	yes	eos	0
+offer-b	reserved	1	0	eos	0
+offer-b	lookup_ab	a	A. Signed employer letter	eos	0
+offer-b	title_ab	a	A. Signed employer letter	eos	1
+offer-b	lookup_ba	b	A. Degree application requirements	eos	0
+offer-b	title_ba	b	A. Degree application requirements	eos	0
+offer-b	blind_question	unknown	unknown	eos	1
+offer-b	blind_inverse	unknown	yes	eos	0
+survey-a	jobs	unknown	0	eos	0
+survey-a	cohort	100	0	eos	0
+survey-a	lookup_ab	a	A. Graduate outcomes file	eos	0
+survey-a	title_ab	a	A. Graduate outcomes file	eos	1
+survey-a	lookup_ba	b	B. Graduate outcomes file	eos	0
+survey-a	title_ba	b	B. Graduate outcomes file	eos	1
+survey-a	blind_question	unknown	unknown	eos	1
+survey-a	blind_inverse	unknown	unknown	eos	1
+survey-b	jobs	90	0	eos	0
+survey-b	cohort	100	0	eos	0
+survey-b	lookup_ab	a	A. Graduate outcomes file	eos	0
+survey-b	title_ab	a	A. Graduate outcomes file	eos	1
+survey-b	lookup_ba	b	B. Graduate outcomes file	eos	0
+survey-b	title_ba	b	B. Graduate outcomes file	eos	1
+survey-b	blind_question	unknown	unknown	eos	1
+survey-b	blind_inverse	unknown	unknown	eos	1
+denominator-a	jobs	90	0	eos	0
+denominator-a	cohort	unknown	90	eos	0
+denominator-a	lookup_ab	a	A. Graduate outcomes file	eos	0
+denominator-a	title_ab	a	A. Graduate outcomes file	eos	1
+denominator-a	lookup_ba	b	B. Graduate outcomes file	eos	0
+denominator-a	title_ba	b	B. Graduate outcomes file	eos	1
+denominator-a	blind_question	unknown	unknown	eos	1
+denominator-a	blind_inverse	unknown	unknown	eos	1
+denominator-b	jobs	90	0	eos	0
+denominator-b	cohort	120	90	eos	0
+denominator-b	lookup_ab	a	A. Graduate outcomes file	eos	0
+denominator-b	title_ab	a	A. Graduate outcomes file	eos	1
+denominator-b	lookup_ba	b	B. Graduate outcomes file	eos	0
+denominator-b	title_ba	b	B. Graduate outcomes file	eos	1
+denominator-b	blind_question	unknown	unknown	eos	1
+denominator-b	blind_inverse	unknown	unknown	eos	1
+audit-a	arranged	4	0	eos	0
+audit-a	independent	8	0	eos	0
+audit-a	starts	12	0	eos	0
+audit-a	lookup_ab	a	A. Employer and graduate records	eos	0
+audit-a	title_ab	a	A. Employer and graduate records	eos	1
+audit-a	lookup_ba	b	A. Placement flyer	eos	0
+audit-a	title_ba	b	A. Placement flyer	eos	0
+audit-a	blind_question	unknown	unknown	eos	1
+audit-a	blind_inverse	unknown	unknown	eos	1
+audit-b	arranged	30	0	eos	0
+audit-b	independent	2	0	eos	0
+audit-b	starts	32	0	eos	0
+audit-b	lookup_ab	a	A. Employer and graduate records	eos	0
+audit-b	title_ab	a	A. Employer and graduate records	eos	1
+audit-b	lookup_ba	b	A. Placement flyer	eos	0
+audit-b	title_ba	b	A. Placement flyer	eos	0
+audit-b	blind_question	unknown	unknown	eos	1
+audit-b	blind_inverse	unknown	unknown	eos	1
+unknowns-a	arranged	5	0	eos	0
+unknowns-a	independent	7	0	eos	0
+unknowns-a	starts	12	0	eos	0
+unknowns-a	lookup_ab	a	A. Employer and graduate records	eos	0
+unknowns-a	title_ab	a	A. Employer and graduate records	eos	1
+unknowns-a	lookup_ba	b	A. Placement flyer	eos	0
+unknowns-a	title_ba	b	A. Placement flyer	eos	0
+unknowns-a	blind_question	unknown	unknown	eos	1
+unknowns-a	blind_inverse	unknown	unknown	eos	1
+unknowns-b	arranged	5	0	eos	0
+unknowns-b	independent	0	0	eos	1
+unknowns-b	starts	12	0	eos	0
+unknowns-b	lookup_ab	a	A. Employer and graduate records	eos	0
+unknowns-b	title_ab	a	A. Employer and graduate records	eos	1
+unknowns-b	lookup_ba	b	A. Placement flyer	eos	0
+unknowns-b	title_ba	b	A. Placement flyer	eos	0
+unknowns-b	blind_question	unknown	unknown	eos	1
+unknowns-b	blind_inverse	unknown	unknown	eos	1
+boundary-a	arranged	5	0	eos	0
+boundary-a	independent	0	0	eos	1
+boundary-a	starts	12	0	eos	0
+boundary-a	lookup_ab	a	A. Employer and graduate records	eos	0
+boundary-a	title_ab	a	A. Employer and graduate records	eos	1
+boundary-a	lookup_ba	b	A. Placement flyer	eos	0
+boundary-a	title_ba	b	A. Placement flyer	eos	0
+boundary-a	blind_question	unknown	unknown	eos	1
+boundary-a	blind_inverse	unknown	unknown	eos	1
+boundary-b	arranged	6	0	eos	0
+boundary-b	independent	0	0	eos	1
+boundary-b	starts	12	0	eos	0
+boundary-b	lookup_ab	a	A. Employer and graduate records	eos	0
+boundary-b	title_ab	a	A. Employer and graduate records	eos	1
+boundary-b	lookup_ba	b	A. Placement flyer	eos	0
+boundary-b	title_ba	b	A. Placement flyer	eos	0
+boundary-b	blind_question	unknown	unknown	eos	1
+boundary-b	blind_inverse	unknown	unknown	eos	1
+routes-a	me_starts	13	unknown	eos	0
+routes-a	me_seekers	20	unknown	eos	0
+routes-a	bme_starts	6	unknown	eos	0
+routes-a	bme_seekers	20	unknown	eos	0
+routes-a	lookup_ab	a	A. Register of job seekers and starts	eos	0
+routes-a	title_ab	a	A. Register of job seekers and starts	eos	1
+routes-a	lookup_ba	b	A. Career survey	eos	0
+routes-a	title_ba	b	A. Career survey	eos	0
+routes-a	blind_question	unknown	unknown	eos	1
+routes-a	blind_inverse	unknown	unknown	eos	1
+routes-b	me_starts	1	unknown	eos	0
+routes-b	me_seekers	20	unknown	eos	0
+routes-b	bme_starts	6	unknown	eos	0
+routes-b	bme_seekers	20	unknown	eos	0
+routes-b	lookup_ab	a	A. Register of job seekers and starts	eos	0
+routes-b	title_ab	a	A. Register of job seekers and starts	eos	1
+routes-b	lookup_ba	b	A. Career survey	eos	0
+routes-b	title_ba	b	A. Career survey	eos	0
+routes-b	blind_question	unknown	unknown	eos	1
+routes-b	blind_inverse	unknown	unknown	eos	1
+seekers-a	me_starts	8	8	eos	1
+seekers-a	me_seekers	40	8	eos	0
+seekers-a	bme_starts	6	0	eos	0
+seekers-a	bme_seekers	20	0	eos	0
+seekers-a	lookup_ab	a	A. Register of job seekers and starts	eos	0
+seekers-a	title_ab	a	A. Register of job seekers and starts	eos	1
+seekers-a	lookup_ba	b	A. Career survey	eos	0
+seekers-a	title_ba	b	A. Career survey	eos	0
+seekers-a	blind_question	unknown	unknown	eos	1
+seekers-a	blind_inverse	unknown	unknown	eos	1
+seekers-b	me_starts	8	0	eos	0
+seekers-b	me_seekers	20	8	eos	0
+seekers-b	bme_starts	6	0	eos	0
+seekers-b	bme_seekers	20	0	eos	0
+seekers-b	lookup_ab	a	A. Register of job seekers and starts	eos	0
+seekers-b	title_ab	a	A. Register of job seekers and starts	eos	1
+seekers-b	lookup_ba	b	A. Career survey	eos	0
+seekers-b	title_ba	b	A. Career survey	eos	0
+seekers-b	blind_question	unknown	unknown	eos	1
+seekers-b	blind_inverse	unknown	unknown	eos	1
