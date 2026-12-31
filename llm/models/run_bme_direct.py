@@ -128,7 +128,9 @@ def run(args):
     def record(name, provenance):
         if name in summary:
             raise ValueError("duplicate state")
+        from bme_reversals import observe as reversals
         rows, stats = observe(model, tok, plan)
+        atomic_json(out / (name + "-reversals.json"), dict(checkpoint=provenance, rows=reversals(model, tok)))
         atomic_json(out / (name + ".json"), dict(checkpoint=provenance, rows=rows, pairs=stats))
         summary[name] = dict(pairs=stats, cap=sum(r["stop"] == "cap" for r in rows),
                              elapsed=time.monotonic()-start, rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)

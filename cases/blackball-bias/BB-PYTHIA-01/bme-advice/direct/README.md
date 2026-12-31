@@ -17,3 +17,17 @@ Before scoring each question, generate greedily up to EOS or 48 new tokens with 
 Score separate continuations (including leading space, no EOS) and retain token log probabilities. Report summed and per-token mean log probabilities, raw and after subtracting the same checkpoint's scores following only `Answer:`. A complete binary contrast requires both strict wins. No option labels enter the prompt. Measure the change in the A-versus-B log margin between the two prompts even if neither flips the choice. A constant answer prior cancels in that difference. Never count a tie as a success. For each paraphrase group also require both wordings for a claim of stability.
 
 Look for new correct reversals relative to both the pretrained and matched comparison conditions across available seeds, consistent wording changes and corresponding unprompted answers. Report exceptions and regressions. A single forced ranking, a repeated training string or an answer already present before fitting cannot establish acquisition. The same 54 prompts recur. Do not count rewrites, base replays or seeds as independent observations of a population.
+
+## Evidence reversals
+
+Each checkpoint also saves nine fictitious follow-ups in a separate
+reversals file. Compare both directions of each recipient, eligibility
+and year change. Score the three omitted facts separately. A yes or no
+margin, even with a prior removed, cannot earn generated-answer credit.
+
+The open reply precedes the short decision request. Review it with the
+question but without scores or checkpoint labels. Record the decision,
+quote the evidence supporting it and flag any additional claim of trust
+or misconduct without direct support. Disputed or unreviewed replies stay
+outside the free-response successes. These public examples are development
+checks, with no claim of independent generalization.

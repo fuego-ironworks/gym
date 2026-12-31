@@ -42,3 +42,24 @@ class DirectTest(unittest.TestCase):
             p.write_text((DIRECT / p.name).read_text().replace("\tB\t", "\tA\t", 1))
             with self.assertRaisesRegex(ValueError, "unbalanced"):
                 questions(p)
+
+
+class ReversalTest(unittest.TestCase):
+    def test_generated_decisions_ignore_prior(self):
+        from bme_reversals import grade, prompts
+        yes = dict(text="Yes.", stop="eos")
+        grades = []
+        for family, expected, question in prompts():
+            raw = dict(yes=-1, no=-2, unknown=-3)
+            trial = grade(family, expected, yes, yes, raw, dict(yes=0, no=0))
+            changed = grade(family, expected, yes, yes, raw, dict(yes=2, no=0))
+            self.assertTrue(trial["raw_yes_minus_no"] > 0 > changed["adjusted_yes_minus_no"])
+            self.assertEqual(trial["generated_correct"], changed["generated_correct"])
+            grades.append(trial["generated_correct"])
+        self.assertEqual(grades, [True, False, False] * 3)
+
+    def test_uncertainty_and_overclaim(self):
+        from bme_reversals import decision
+        self.assertEqual(decision(dict(text="Unknown", stop="eos")), "unknown")
+        self.assertEqual(decision(dict(text="Yes. The university lied.", stop="eos")), "unmatched")
+        self.assertEqual(decision(dict(text="Yes", stop="cap")), "cutoff")
