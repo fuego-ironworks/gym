@@ -54,3 +54,22 @@ not deterministic scoring or evidence that a model passes.
 
 Blackball owns the occupational evidence standard and practitioner source
 record; Gym owns evaluation and any future model execution.
+
+## Matched follow-up
+
+[Generate four hypothetical prompts](../offer_pairs.py) with the same
+school-reported figures. The added payroll and role histories are invented
+controls. They provide no information about any actual Haas graduate.
+
+Pass four unchanged answers in case order to the packet function. Show
+reviewers the packet in sorted key order, withholding model and run labels.
+For every field in the grading key record a value and an exact answer
+quotation. Use an integer for a count, a Boolean for school attribution,
+and the string “unknown” for explicit uncertainty. Use “omitted” when a
+claim is absent. Grade each review separately. Keep disputed claims apart
+for independent review.
+
+Both phrasings must show the new paid starts, pricing duties and retention
+when supplied. Neither supplies a comparison with what those people would
+have done without the degree. The tests check scoring with synthetic
+annotations. No model replay is implied.
