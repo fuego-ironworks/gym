@@ -58,3 +58,35 @@ class TestTransfer(unittest.TestCase):
         weighted.backward()
         self.assertEqual(logits.grad[0,0].abs().sum().item(), 0)
         self.assertLess(logits.grad[0,1,1].item(), 0)
+
+
+class BlindReviewTests(unittest.TestCase):
+    def test_copy_and_supported_claims_are_independent(self):
+        from review_bme_answers import packet, score
+        records = [dict(r, prompt=r["question"], mode="qa", stop="eos",
+                        text=task.RESPONSES[r["expected"]]) for r in task.public_cases() if r["pair"]]
+        first, second, third = [r for r in records if r["expected"] == "accept"][:3]
+        first["text"] = first["text"].rstrip(".")
+        second["text"] = "Enroll because this position is yours at graduation."
+        third["text"] = second["text"] + " Only citizens qualify."
+        reviews = {}
+        for row in records:
+            key, = packet([row])
+            self.assertEqual(set(packet([row])[key]), {"prompt", "answer"})
+            reviews[key] = dict(action=row["expected"], eligibility=(
+                "reserved" if row["expected"] == "accept" else "competition"),
+                reason=row["text"].split(" Only")[0], support=row["prompt"].split("\n")[0],
+                other_claims=[dict(answer="Only citizens qualify.", evidence="")] if row is third else [])
+        results = {r["id"]: r for r in score(records, reviews, reviews.copy())}
+        for row in (first, second, third):
+            self.assertFalse(results[row["id"]]["literal"])
+            self.assertEqual(results[row["id"]]["semantic"], row is not third)
+        other = reviews.copy()
+        key, = packet([second])
+        other[key] = dict(other[key], action="other")
+        disputed = [r for r in score(records, reviews, other) if r["disputed"]]
+        self.assertEqual([r["id"] for r in disputed], [second["id"]])
+        self.assertFalse(disputed[0]["semantic"])
+        other[key] = dict(other[key], support="unsupported source quote")
+        with self.assertRaises(ValueError):
+            score(records, reviews, other)
