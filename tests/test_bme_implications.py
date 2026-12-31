@@ -190,3 +190,29 @@ class HarnessTests(unittest.TestCase):
                          [dict(answers[0], ids="1 2")] + answers[1:]]:
             with self.assertRaises(ValueError):
                 scorer.replay(c.worlds(), modified, batches)
+
+
+class HiringEvidence(unittest.TestCase):
+    def test_retain_units_and_both_registers(self):
+        from tools import bme_capacity as c
+        stories = {row["id"]: row["prose"] for row in c.case.rows(c.case.CASE / "fresh.tsv")}
+        for name, story in stories.items():
+            spans = list(c.hiring_spans(story))
+            for span in spans:
+                self.assertEqual(story[span["start"]:span["end"]], span["text"])
+            result = " ".join(s["text"] for s in spans)
+            if name.startswith("gait"):
+                self.assertEqual(result, story)
+            if name.startswith("valve"):
+                self.assertIn("posts are now open", result)
+            if name.startswith("cuff"):
+                self.assertIn("two unfilled engineering posts", result)
+                self.assertNotIn("campuses", result)
+        mixed = "Seven forum posts are available. Two hiring posts remain. We scheduled nine interviews."
+        self.assertEqual([s["text"] for s in c.hiring_spans(mixed)], ["Two hiring posts remain."])
+        revised = list(c.tasks_for("evidence"))
+        self.assertEqual(len(revised), 96)
+        self.assertEqual([t for t in revised if t[1] == "full"],
+                         [t for t in c.focused_probes() if t[1] == "full"])
+        for key in ("gait-a", "gait-b"):
+            self.assertTrue(all("three" in t[3] and "seven" in t[3] for t in revised if t[0] == key))

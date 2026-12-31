@@ -64,3 +64,18 @@ PYTHON -m unittest discover -s GYM/tests -p test_bme_implications.py
 Use NEW/cpu as the scoring input to check a fresh run. Token-level equivalence on different machines is untested.
 
 In the sensitivity analysis the scorer also accepts one enclosing pair of Markdown bold markers, an Answer label, or the observed combinations, only on a whole EOS-terminated answer. After seeing the lookup failures it separately recognizes a complete letter and matching displayed title. Neither exception credits a partial reply. The fallback rows in the vacancy summary select the already measured full input whenever the sentence filter returned nothing. This check was added after observing misses on the fresh records.
+
+## Follow-up on competing registers
+
+Use the same local snapshot with the separate capacity option
+`--suite evidence` and a fresh output directory. The original focus
+trial stays available for byte-for-byte replay. The new trial keeps source
+offsets and complete sentences in `spans.tsv`. Both gait registers have the
+same authority. Their counts of three and seven conflict in either order,
+so the expected response stays unknown. A count of forum posts, campuses
+or interviews supplies no opening count.
+
+The full and selected prompts are paired without retraining. Inspect the
+raw top token and the constrained response before grading the count, the
+external comparison against five graduates and the direct model answer
+separately. No new model result is claimed by the selection tests.

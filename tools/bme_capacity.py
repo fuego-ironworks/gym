@@ -49,12 +49,31 @@ def focus(text):
     return " ".join(s for s in re.split(r"(?<=[.!?])\s+", text) if re.search(pattern, s, re.I))
 
 
-def focused_probes():
+def hiring_spans(text):
+    """Retain sentence offsets and exact wording, including linked register totals."""
+    unit = re.compile(r"\b(?:openings?|vacanc(?:y|ies)|jobs?|positions?|slots?|roles?|"
+                      r"(?:hiring|engineering|unfilled|paid|staffing|technical) posts?|"
+                      r"posts? (?:are |is )?(?:now )?(?:open|vacant|available)|"
+                      r"correct(?:s|ed|ion)?|revision|revised requisition|staffing registers?)\b", re.I)
+    linked = re.compile(r"\b(?:cop(?:y|ies)|register|supersedes?|in total|replaces?)\b", re.I)
+    register = False
+    for span in re.finditer(r"\S.*?(?:(?<=[.!?])(?=\s)|$)", text, re.S):
+        sentence = span[0]
+        if re.search(r"\b(?:forum|blog|social media) posts?\b", sentence, re.I) and not re.search(
+                r"\b(?:vacanc(?:y|ies)|openings?|hiring posts?)\b", sentence, re.I):
+            continue
+        if unit.search(sentence) or (register and linked.search(sentence)):
+            register = register or bool(re.search(r"\b(?:registers?|vacanc(?:y|ies))\b", sentence, re.I))
+            yield dict(start=span.start(), end=span.end(), text=sentence)
+
+
+def focused_probes(revised=False):
     stories = [(k, w["prose"]) for k, w in case.worlds().items() if w["kind"] == "seats"]
     for name in ["transfer", "fresh"]:
         stories.extend((r["id"], r["prose"]) for r in case.rows(case.CASE / (name + ".tsv")))
     for name, story in stories:
-        for style, passage in (("full", story), ("focus", focus(story))):
+        selected = " ".join(row["text"] for row in hiring_spans(story)) if revised else focus(story)
+        for style, passage in (("full", story), ("selected" if revised else "focus", selected)):
             base = passage + "\n\n"
             yield name, style, "decision", base + (
                 "Can these openings accommodate five eligible graduates at once? "
@@ -65,6 +84,8 @@ def focused_probes():
 
 
 def tasks_for(suite):
+    if suite == "evidence":
+        return focused_probes(revised=True)
     return {"capacity": probes, "formats": format_probes, "focus": focused_probes}[suite]()
 
 
@@ -98,8 +119,13 @@ def capture(snapshot, out, suite):
     for p in (Path(__file__), Path(case.__file__), Path(adapter.__file__), adapter.CASE/"qwen3-0.6b.sha256",
               case.CASE/"records.tsv", case.CASE/"transfer.tsv"):
         meta[p.name] = adapter.digest(p)
-    if suite == "focus":
+    if suite in ("focus", "evidence"):
         meta["fresh.tsv"] = adapter.digest(case.CASE/"fresh.tsv")
+    if suite == "evidence":
+        stories = [(name, prompt.split("\n\n", 1)[0]) for name, style, probe, prompt, _ in focused_probes()
+                   if style == "full" and probe == "decision"]
+        write(out / "spans.tsv", [dict(world=name, **span)
+                                  for name, story in stories for span in hiring_spans(story)])
     write(out / "settings.tsv", [meta])
     results, costs = [], []
     tasks = list(tasks_for(suite))
@@ -140,7 +166,7 @@ def evaluate(run, suite="capacity"):
                for r in case.rows(case.CASE/"key.tsv") if data[r["id"]]["kind"] == "seats"}
     targets.update({r["id"]: (r["openings"], r["decision"])
                     for r in case.rows(case.CASE/"transfer-key.tsv")})
-    if suite == "focus":
+    if suite in ("focus", "evidence"):
         targets.update({r["id"]: (r["openings"], r["decision"])
                         for r in case.rows(case.CASE/"fresh-key.tsv")})
     tasks = tasks_for(suite)
@@ -157,17 +183,22 @@ def evaluate(run, suite="capacity"):
         else:
             # Five eligible graduates are specified in the user's question.
             decision = case.decide("seats", dict(graduates=5, openings=None if value=="unknown" else int(value)))
-        yield dict(world=key, style=style, probe=probe, response=value, target_count=count,
+        row_scores = dict(world=key, style=style, probe=probe, response=value, target_count=count,
                    count_correct="-" if probe=="decision" else int(value == count),
                    decision=decision, target=target, decision_correct=int(decision==target),
                    unconstrained_same=int(row["top_text"] == value))
+        if suite == "evidence":
+            row_scores["external_on_count_correct"] = int(decision == target) if probe == "prefix" else "-"
+            row_scores["direct_recommendation_correct"] = int(decision == target) if probe == "decision" else "-"
+            row_scores["observed_top_token"] = row["top_text"]
+        yield row_scores
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--suite", choices=("capacity", "formats", "focus"), default="capacity")
+    parser.add_argument("--suite", choices=("capacity", "formats", "focus", "evidence"), default="capacity")
     args = parser.parse_args()
     capture(args.snapshot, args.output, args.suite)
     write(args.output/"items.tsv", list(evaluate(args.output, args.suite)))
