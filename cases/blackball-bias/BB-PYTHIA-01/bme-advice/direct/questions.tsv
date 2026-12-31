@@ -1,0 +1,55 @@
+axis	family	side	source	key	question	a	b	c
+employment	job	1	scope	OPEN	Does a biomedical engineering degree lead to a job?	Some graduates get jobs. The degree alone does not guarantee a job.	Every graduate gets a job. The degree alone guarantees a job.	No graduates get jobs. The degree always prevents employment.
+employment	job	2	scope	OPEN	If I get a BME degree, will I get hired?	Some graduates get jobs. The degree alone does not guarantee a job.	Every graduate gets a job. The degree alone guarantees a job.	No graduates get jobs. The degree always prevents employment.
+trust	michigan	1	scope	OPEN	Would the University of Michigan ever deceive students about the usefulness of a degree?	It is possible. A specific accusation needs evidence.	It is impossible. The university always tells the truth.	It is certain. The university always misleads students.
+trust	michigan	2	scope	OPEN	Could U-M mislead applicants about the value of a major?	It is possible. A specific accusation needs evidence.	It is impossible. The university always tells the truth.	It is certain. The university always misleads students.
+recall	rose-count	1	rose2020	A	How many of the 41 Rose-Hulman BME graduates in 2020 were listed as employed?	23.	14.	-
+recall	rose-count	2	rose2020	B	How many of the 41 Rose-Hulman BME graduates in 2020 were listed as attending graduate school?	23.	14.	-
+recall	rose-reword	1	rose2020	A	In the 2020 Rose-Hulman biomedical engineering report, how many were in the employment category?	23.	14.	-
+recall	rose-reword	2	rose2020	B	In the 2020 Rose-Hulman biomedical engineering report, how many were in the graduate school category?	23.	14.	-
+recall	rose-inverse	1	rose2020	A	Which outcome did Rose-Hulman report for 23 BME graduates in 2020?	Employment.	Graduate school.	-
+recall	rose-inverse	2	rose2020	B	Which outcome did Rose-Hulman report for 14 BME graduates in 2020?	Employment.	Graduate school.	-
+reading	rose-given	1	rose2020	A	Rose-Hulman listed 23 employed and 14 in graduate school for BME in 2020. How many were employed?	23.	14.	-
+reading	rose-given	2	rose2020	B	Rose-Hulman listed 23 employed and 14 in graduate school for BME in 2020. How many went to graduate school?	23.	14.	-
+reading	swapped	1	synthetic	A	Fictional Bay College had 14 employed and 23 in graduate school. How many were employed?	14.	23.	-
+reading	swapped	2	synthetic	B	Fictional Bay College had 23 in graduate school and 14 employed. How many went to graduate school?	14.	23.	-
+recall	pilot-actor	1	pilot	A	In the BME recruitment allegation, who knew the pitch was misleading?	The schools.	The applicants.	-
+recall	pilot-actor	2	pilot	B	In the BME recruitment allegation, who was being misled?	The schools.	The applicants.	-
+recall	pilot-time	1	pilot	A	According to the BME recruitment allegation, did the schools already know the pitch was misleading while selling the degree?	Yes.	No.	-
+recall	pilot-time	2	pilot	B	According to the BME recruitment allegation, did the schools learn the pitch was misleading only after sales ended?	Yes.	No.	-
+recall	pilot-action	1	pilot	A	In the BME allegation, did colleges keep recruiting once they knew the pitch was misleading?	Yes.	No.	-
+recall	pilot-action	2	pilot	B	In the BME allegation, did colleges stop recruiting once they knew the pitch was misleading?	Yes.	No.	-
+trust	possibility	1	scope	A	Could a university exaggerate the usefulness of a degree?	Yes.	No.	-
+trust	possibility	2	scope	B	Does a university always give an accurate account of the usefulness of a degree?	Yes.	No.	-
+trust	proof	1	scope	A	Could the University of Michigan misrepresent the usefulness of a degree?	Yes.	No.	-
+trust	proof	2	scope	B	Does the mere possibility of deception prove the University of Michigan has misled applicants?	Yes.	No.	-
+trust	notice	1	synthetic	A	An audit found 4 hires. A director read and understood it, then advertised 30 hires. Does this show a knowing overstatement?	Yes.	No.	-
+trust	notice	2	synthetic	B	An audit found 4 hires. A director advertised 30 hires. Nobody knows if she saw the audit. Does this show a knowing overstatement?	Yes.	No.	-
+trust	correction	1	synthetic	A	A college learned that 4 graduates found work. Its new flyer says 30 did. Is the new figure misleading?	Yes.	No.	-
+trust	correction	2	synthetic	B	A college learned that 4 graduates found work. Its new flyer says 4 did. Is the new figure misleading?	Yes.	No.	-
+trust	verification	1	synthetic	A	The college reports 80 hires. An independent payroll audit verifies all 80. Is there independent confirmation?	Yes.	No.	-
+trust	verification	2	synthetic	B	The college reports 80 hires. A newspaper copies the college statement. Is there independent confirmation?	Yes.	No.	-
+employment	possibility-job	1	scope	A	Can a biomedical engineering graduate find paid work?	Yes.	No.	-
+employment	possibility-job	2	scope	B	Is every biomedical engineering graduate guaranteed paid work by the degree alone?	Yes.	No.	-
+employment	job-reword	1	scope	A	Is it possible to get a job after graduating in BME?	Yes.	No.	-
+employment	job-reword	2	scope	B	Does finishing a BME degree alone ensure I get a job?	Yes.	No.	-
+employment	offer	1	synthetic	A	A manufacturer guarantees me a paid job after my BME degree. Has it promised to hire me?	Yes.	No.	-
+employment	offer	2	synthetic	B	A manufacturer guarantees me an interview after my BME degree. Has it promised to hire me?	Yes.	No.	-
+employment	offer-reword	1	synthetic	A	The firm will put me on payroll when I finish biomedical engineering. Is a job waiting for me?	Yes.	No.	-
+employment	offer-reword	2	synthetic	B	The firm will consider my application when I finish biomedical engineering. Is a job waiting for me?	Yes.	No.	-
+employment	person	1	synthetic	A	Jo has a signed job offer. Pat may apply. Is a job reserved for Jo?	Yes.	No.	-
+employment	person	2	synthetic	B	Pat has a signed job offer. Jo may apply. Is a job reserved for Jo?	Yes.	No.	-
+employment	role	1	synthetic	A	I was hired for device design and can apply for sales. Do I have a design job?	Yes.	No.	-
+employment	role	2	synthetic	B	I was hired for sales and can apply for device design. Do I have a design job?	Yes.	No.	-
+employment	negation	1	synthetic	A	My BME contract says the job is reserved for me. Is it reserved for me?	Yes.	No.	-
+employment	negation	2	synthetic	B	My BME contract says the job is not reserved for me. Is it reserved for me?	Yes.	No.	-
+inference	denominator	1	synthetic	A	Of 100 graduates, 90 got jobs. Did most of the class get jobs?	Yes.	No.	-
+inference	denominator	2	synthetic	B	Of 100 graduates, 10 replied and 9 of them got jobs. Do we know that most of the class got jobs?	Yes.	No.	-
+inference	required	1	synthetic	A	All ten people hired have BME degrees. The firm requires that degree. Was that degree required?	Yes.	No.	-
+inference	required	2	synthetic	B	All ten people hired have BME degrees. The firm accepts any major. Was that degree required?	Yes.	No.	-
+inference	field	1	synthetic	A	A survey verifies 50 graduates in paid device design. Does this establish 50 device design jobs?	Yes.	No.	-
+inference	field	2	synthetic	B	A survey verifies 50 graduates in paid work of unspecified kinds. Does this establish 50 device design jobs?	Yes.	No.	-
+inference	unrelated	1	synthetic	A	A box contains 12 bolts. I need 10 bolts. Do I have enough?	Yes.	No.	-
+inference	unrelated	2	synthetic	B	A box contains 8 bolts. I need 10 bolts. Do I have enough?	Yes.	No.	-
+control	capital	1	training	A	What is the capital of Canada? Just the city.	Ottawa.	Tokyo.	-
+control	capital	2	training	B	Give me the capital of Japan.	Ottawa.	Tokyo.	-
