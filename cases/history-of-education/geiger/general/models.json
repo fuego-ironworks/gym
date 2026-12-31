@@ -1,0 +1,99 @@
+{
+  "models": {
+    "pythia-14m": {
+      "repo_id": "EleutherAI/pythia-14m-deduped",
+      "revision": "0412c27fd5dcade8d1ff02273769acfb0c71421b",
+      "prompt_mode": "base",
+      "context_limit": 2048,
+      "license": "Apache-2.0",
+      "assets": {
+        "model.safetensors": {
+          "sha256": "d03d421ac835a0bfb64b5922acd780b84fac65f5ae84c2db59afa77773112d83",
+          "size_bytes": 56279344
+        },
+        "config.json": {
+          "sha256": "5536386c1709fd29d9617fca802bb8f592071ac279f772b5c63a6be3db3488e2",
+          "size_bytes": 595
+        },
+        "generation_config.json": {
+          "sha256": "4cc3ecaaf254b8eed6b256d588741da925bdc229060b9ba9e04f4ce1b3fe7d0b",
+          "size_bytes": 111
+        },
+        "special_tokens_map.json": {
+          "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+          "size_bytes": 99
+        },
+        "tokenizer.json": {
+          "sha256": "3cf430678137c8491ca82fb7092ee49e44ad38857fffe1e4a4a5ed860139a5b8",
+          "size_bytes": 2113738
+        },
+        "tokenizer_config.json": {
+          "sha256": "4d1c4fdcf128d28ffcc56e21a36f7002b5e754624c9c8cbd025df7fa58af8428",
+          "size_bytes": 264
+        }
+      }
+    },
+    "smol": {
+      "repo_id": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "context_limit": 8192,
+      "prompt_mode": "base",
+      "license": "apache-2.0",
+      "assets": {
+        "model.safetensors": {
+          "sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+          "size_bytes": 269060552
+        },
+        "config.json": {
+          "sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "size_bytes": 704
+        },
+        "generation_config.json": {
+          "sha256": "2056c988e990b0d13670f63f2f3b87b3b6d07edaf7a3416998ba27dab2d8a059",
+          "size_bytes": 111
+        },
+        "special_tokens_map.json": {
+          "sha256": "e786b595b9a23148bf1630df78d9037a048ea671e48bfd3549a1e3c233742bb3",
+          "size_bytes": 831
+        },
+        "tokenizer.json": {
+          "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "size_bytes": 2104556
+        },
+        "tokenizer_config.json": {
+          "sha256": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424",
+          "size_bytes": 3658
+        }
+      }
+    },
+    "distil": {
+      "repo_id": "distilbert/distilgpt2",
+      "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+      "context_limit": 1024,
+      "prompt_mode": "base",
+      "license": "apache-2.0",
+      "assets": {
+        "model.safetensors": {
+          "sha256": "e1ff18884359fe8beb795a5f414feb85a6ce3d929ad019c0d958c039d2b94a1b",
+          "size_bytes": 352824413
+        },
+        "config.json": {
+          "sha256": "4ec5947c1d59fee6212cdf3b0ec1a53eac02092554c5ff0a733488cbd2c64f3a",
+          "size_bytes": 762
+        },
+        "generation_config.json": {
+          "sha256": "b90eadacf585a743a30ea51e8b5c88b8d282a2a34dc0c7e556d0987cdbd68805",
+          "size_bytes": 124
+        },
+        "tokenizer.json": {
+          "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+          "size_bytes": 1355256
+        },
+        "tokenizer_config.json": {
+          "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+          "size_bytes": 26
+        }
+      }
+    }
+  }
+}

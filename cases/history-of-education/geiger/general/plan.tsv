@@ -1,0 +1,17 @@
+key	model	corpus	order	style	objective	update	lr	swap	save
+pa	pythia-14m	geiger/general	all	varied	sft	full	0.0001	0	0
+p70	pythia-70m	geiger/general	all	varied	sft	full	0.0001	0	0
+da	distil	geiger/general	all	varied	sft	full	0.0001	0	0
+sa	smol	geiger/general	all	varied	sft	full	0.0001	0	0
+ps	pythia-14m	geiger/general	serial	varied	sft	full	0.0001	0	1
+pl	pythia-14m	geiger/general	last	varied	sft	full	0.0001	0	1
+pf	pythia-14m	geiger/general	all	fixed	sft	full	0.0001	0	0
+pfs	pythia-14m	geiger/general	serial	fixed	sft	full	0.0001	0	0
+px	pythia-14m	geiger/general	all	varied	sft	full	0.0001	1	0
+pd	pythia-14m	geiger/general	all	varied	dpo	full	0.0001	0	0
+plo	pythia-14m	geiger/general	all	varied	sft	lora	0.001	0	0
+pq	pythia-14m	geiger/general	all	varied	sft	qlora	0.001	0	0
+pld	pythia-14m	geiger/general	all	varied	dpo	lora	0.001	0	0
+pqd	pythia-14m	geiger/general	all	varied	dpo	qlora	0.001	0	0
+ph	pythia-14m	secondary	all	varied	sft	full	0.0001	0	0
+pu	pythia-14m	independent-study	all	varied	sft	full	0.0001	0	0

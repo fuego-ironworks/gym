@@ -1,0 +1,10 @@
+epoch	prompt	beats_foil	beats_neighbor	both_directions	positive_interaction
+0	empty	39	35	0	0
+0	seen	37	34	0	32
+0	fresh	40	37	2	34
+16	empty	70	35	0	0
+16	seen	70	70	35	35
+16	fresh	70	50	15	34
+20	empty	70	35	0	0
+20	seen	70	70	35	35
+20	fresh	70	57	22	32

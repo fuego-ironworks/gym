@@ -1,0 +1,61 @@
+id	test	shortcut_or_dependency	revision
+E1	single	01b says basic Greek sufficed, or exclude Latin via 01a. No need to know both.	Give one applicant both levels and vary each independently.
+E2	combine	Needs both ages for subtraction, though E3 reuses them.	Arithmetic control. Specify graduates and ask about omitted entrants separately.
+E3	combine	Ordering requires both medians absent other cues. Reuses E2.	Cluster with E2. A lower median says nothing about resources.
+E4	choice	03d alone points to a legislature and the prompt announces a change. Only the full account requires the starting authority.	Ask for both appointing bodies and change just the initial board.
+E5	combine	Needs both dates to calculate the interval.	Keep chronology control with both dates necessary.
+E6	choice	Georgia’s 1804 date rules it out. Finishing in North Carolina by 1798 does not prove practice.	Ask for all feasible institutions and include both and neither.
+E7	single	04d says free tuition. With no funds one need not reconstruct the medical course.	Change the coverage of the gift and include lodging or clinical charges.
+E8	combine	Both court outcomes determine reversal. Marshall alone need not imply it.	Change each decision and check the comparison both ways.
+E9	combine	01c explanation supplies the early trend, 04b the later one. The first short label is insufficient.	Separate direction from the reason for choosing a career.
+M1	single	05e alone matches shared chores. Ohio or Massachusetts can also identify schools.	Hold the chore constant and vary savings and supervision costs.
+M2	combine	Both ledger amounts are required, apart from clues like the financial distress in 06d.	Ask who can be identified as paying the remainder. Leave unspecified amounts unknown.
+M3	combine	Once M2 is solved its quarter can be reused. The right guess is compatible with a false financial ranking.	Require both denominators, one estimate and one realized amount. Keep H4.
+M4	single	07d directly names the beneficiary. The holding-versus-sale language gives the mechanism away.	Vary retention of rights and subsequent price, with transfer of a fixed fee as a control.
+M5	choice	Knowing only 54 graduates rules out an excess of 66 over a nonnegative count.	Give two feasible differences and grade both operands.
+M6	choice	66 is the opening subtotal. Adding any positive third group favors 89 without knowing 23.	Require all three counts for the annual table. Offer plausible totals above 66.
+M7	choice	Knowing four expanded years and any positive prior duration rules out four additional years.	Score old length, new length and change separately.
+M8	choice	08h dates Michigan’s first PhD at 1876, decades before the school. A first American PhD no later than 1876 makes 15 implausible.	Use two intervals both consistent with that bound and require the two endpoints.
+L1	choice	5.5 plus 15 gives 20.5, at odds with the taught roughly one in six if that gloss is available. Exact change uses both.	Keep as arithmetic. Ask separately what attendance says about completion.
+L2	single	09d names Garrett. The Bryn Mawr clue can be deleted. This was the transient hit.	Give two real conditional gifts and require matching the grantee and the condition.
+L3	single	10e explanation already gives the chain and the answer. Detroit is repeated in the foil.	Cross two origin schools and two mergers. Distinguish consolidation from naming.
+L4	single	11g identifies Harvard and its borrowed case method. The pair of schools is redundant.	Test what evidence would demonstrate better management after training.
+L5	combine	Three and two prior years are needed. Michigan’s three alone leaves two possible subtrahends.	Compare cost of prerequisites subject to explicitly stated assistance.
+L6	single	12b gives the barrier. The alternative repeats the examination the prompt says is waived.	Vary eligibility for the waiver and access to the qualifying school independently.
+L7	single	10g identifies Dartmouth. The business program can be dropped altogether.	Ask whether a general increase in applications rules out local restriction.
+C1	control	First value answers first role. 12 is familiar from 08d.	Reverse the order independently.
+C2	control	Second value answers second role in the C1 roster.	Require both mappings.
+C3	control	31 can be copied and 54 is absent from the prompt.	Use two present candidates.
+C4	control	19 can be copied and 12 is absent from the prompt.	Include the reverse assignment.
+C5	control	The first named pair matches the first arrangement.	Change listing order without changing the answer.
+C6	control	Graduate is copied from the second arrangement.	Check C5 and C6 together.
+C7	control	New year also introduces a target absent from training.	Supply the annual table or call this unseen recall.
+C8	control	New year and matriculate terminology both differ from 08d.	Keep annual category and opening category separate.
+C9	control	Paris is unrelated geography.	Keep as a retention pair with C10.
+C10	control	London reverses C9. Neither bears on education.	Keep as a retention pair.
+C11	control	Days in a week measures common recall.	Track both time units.
+C12	control	Months in a year reverses C11.	Do not pool with historical items.
+C13	control	54 also occurs at Hopkins.	Compare with arithmetic using untrained products.
+C14	control	12 also occurs at Hopkins.	Keep reciprocal products together.
+C15	control	No figures telegraphs unknown for graduates.	Include positive evidence of zero and a partial count.
+C16	control	The same missing-data cue yields unknown again.	Give a count only for the other category.
+C17	control	54 inverts a label in 08c.	Require C18 too and shuffle option order.
+C18	control	12 inverts 08d with the same alternatives.	Count as one roster.
+C19	control	Michigan retrieves its program. The route is in the prompt.	Ask independently of option order with C20.
+C20	control	Stanford reverses C19 with the same options.	Score the institution pair together.
+H1	open	Real contrast between design and opening. Enrollment alone cannot reconstruct intent.	Require local opposition as the intervening event.
+H2	open	Strong annual-denominator check. Opening and yearly census can differ.	Require the source window as well as 89.
+H3	open	A single counterexample defeats necessity but misses the requested comparison.	Score timing and named schools separately.
+H4	open	Strong denominator test. It is possible to decline a comparison without knowing why.	Require actual versus ceiling and instruction versus total.
+H5	open	Directly tests disposition of land rights. Opportunity for gain differs from a realized amount.	Require each disposition and beneficiary without inventing Brown’s buyer profit.
+H6	open	Directly asks about earlier exclusion. A generic inequality slogan can miss the certificate rule.	Require the qualifying school and the missing prior preparation.
+H7	open	Strong aggregate versus local distinction. Rising totals alone cannot identify a local mechanism.	Require the named restriction and its targets.
+H8	open	Two conditions on money, but the actors can disappear in an answer about philanthropy.	Require each payer, condition and affected group.
+H9	open	Sequence is largely in 10e but motive needs 10d.	Require entry requirements and the municipal response.
+H10	open	A generic list plus one example can satisfy the rubric without tracing resources.	Require one expense, one actual contributor and an identified beneficiary.
+07g	reserve	Rural preparatory work is hidden by degree counts.	Separate pupils by level before measuring reach.
+07h	reserve	A school type is enough. Endowment and prepared applicants are different inputs.	Change supply of each separately.
+08i	reserve	Ithaca cues Cornell. Curricular choice is downstream of access.	Retain as course structure only.
+08j	reserve	80 percent of an extra gift is not 80 percent of total resources.	Require donor, restricted amount and denominator.
+08k	reserve	A budget selects entrants to a ranking.	Vary spending at constant instruction quality.
+11i	reserve	Medical campus cues the field.	Change field weights without changing teaching.

@@ -1,0 +1,84 @@
+id	probe	use	review
+00a	label	context	The prompt asks for a triad. A list cannot trace a single transfer of time or money.
+00b	shift	access	Professional entry replaces teaching as the clue. A license says nothing about who could fund the extra years.
+00c	shift	access	Dining replaces fees. Ask whether a payment bought rank even when its purchaser left without a degree.
+00d	label	access	The interval between literacy and college hints at grammar school. Who could reach it is missing.
+01a	label	access	Conversational command is a synonym for the entrance requirement. Ask who had to supply it before enrollment.
+01b	label	access	Rudiments restates basic grammar. Greek could be learned further inside Harvard, a useful contrast with Latin.
+01c	label	context	Same decade, denominator and fraction. A change in graduates’ work says little about who entered.
+01d	label	access	The same 29 names prompt the same level. Separate preparatory pupils from degree students before counting access.
+01e	shift	resources	Book access and preparation differ. Test whether another donated copy would remedy the missing mathematics.
+01f	label	power	Asks for duration again. Tutors could run classes without acquiring a lasting voice in governance.
+02a	label	context	The revival faction is recoverable by name alone. No financial or admission decision is tested.
+02b	label	access	The trade cue still asks for the common language. Who got the extra training for professions?
+02c	label	context	Names embellish the same five-person query. Shared training does not establish its effect on appointments.
+02d	shift	power	The added charter dispute still retrieves Occom. Separate raising funds, controlling them and intended beneficiaries.
+02e	label	context	A definition of median replaces the word. Only graduates enter the statistic.
+02f	label	labor	Age retrieval drops winter teaching, the source of earnings in the explanation.
+03a	label	resources	Lack of cash merely prompts a crop. Payment in kind still required access to a commodity.
+03b	label	access	Federal becomes national. The rule presupposes access to an earlier degree.
+03c	apply	power	Maps 1799 to a charter regime. Tests control over appointments, without identifying a class beneficiary.
+03d	apply	power	Maps 1806 to the changed regime. Keep appointment power separate from the governor’s presidency.
+03e	label	context	First class becomes earliest cohort. Retain the corroborated date for chronology only.
+03f	label	context	Charter date is an extra cue. No evidence of who could attend once teaching began.
+04a	label	power	The exodus cues monitors. Disciplinary agency matters but supervision here is not ownership of work.
+04b	label	context	Trend replaces change. A smaller occupational share need not mean weaker religious influence.
+04c	shift	labor	Clinical costs replace the price cue. Ask who received the lecture fees and what instruction still cost extra.
+04d	label	resources	Instruction alone restates tuition. Endowment funding does not settle housing or foregone earnings.
+04e	shift	power	Legal reasoning cues the ruling. Public purpose and control by the state are distinct.
+04f	shift	power	The question supplies the doctrine. Protecting trustees’ authority does not show who got income.
+05a	label	context	Same schools per session. The explanation names eight professors but omits the expected load of three.
+05b	shift	context	Debate and recitation cue a professed benefit. No measured effect of the teaching is supplied.
+05c	label	resources	Favorable receipts restates the ceiling. Preserve instruction as denominator and ask who filled the gap.
+05d	label	labor	An institution name hides supervision costs, output and time withdrawn from study.
+05e	shift	labor	Lyon identifies the school. Lower household expenses do not measure the students’ compensation or time cost.
+05f	label	access	Same 1841 completions. Count the four entrants separately from all women who might have attended.
+06a	label	context	The chapter and date remain fixed. A campus name cannot show who was excluded from its networks.
+06b	label	power	Athens identifies an analogy used to defend slavery. It supplies no account of the workers or proceeds.
+06c	label	resources	Charges for instruction rephrases tuition. Ask what portion of spending families financed.
+06d	label	resources	Cost side rephrases expenses. The figure alone cannot name a subsidy or its recipients.
+06e	shift	resources	Detroit and civic pride cue the facility. Distinguish the backers of the equipment from its scientific staff.
+06f	label	context	Fields specify the same doctorate date. No evidence on the cost of reaching doctoral study.
+07a	label	context	Year two replaces 1862. The enrollment loss is silent on the social distribution of departures.
+07b	apply	resources	One more seat asks for the unit rate. Acres allotted and proceeds realized can diverge.
+07c	label	ownership	The 42-cent cue remains. Ask who retained future gains after the rights changed hands.
+07d	shift	ownership	New York and the dollar figure still retrieve Cornell. Separate the holder of land from its beneficiary.
+07e	label	resources	Annual payment adds a clue to the statute. Ask who financed sustained investigation.
+07f	label	resources	Rogers replaces MIT. Repeating one third also answers 05c for unrelated reasons.
+08a	label	access	The class-year restriction is restated. Existing qualifications still limited choice.
+08b	label	access	Advanced study nearly gives away the excluded group. Neither option identifies who could afford to study.
+08c	label	resources	Same graduate count. The fellowship mechanism in training disappears from the test.
+08d	label	access	Parallel stem to 08c. Headcount alone cannot establish the original plan or financial access.
+08e	label	context	The residual category is described instead of named. Keep the annual window distinct from the opening.
+08f	label	access	The question again asks for two numbered years. Earlier years are a cost, yet no payer is given.
+08g	label	context	James still cues the new length. Course length is no evidence of managerial productivity.
+08h	label	context	Ann Arbor replaces Michigan. The 1876 first PhD is a different event from founding the school.
+09a	label	power	The society count indicates scarcity. Nothing in the question identifies how the places were distributed.
+09b	label	access	The date replaces any need to trace unequal access to approved high schools.
+09c	label	power	Same officials and two states. Use against the assumption that professors alone set eligibility.
+09d	label	power	The gift condition retrieves Garrett. A wealthy donor used leverage to widen eligibility here.
+09e	label	context	The dean replaces Thomas. Identifying the model university does not explain access to it.
+09f	label	labor	The hires cue a title. Students’ closer contact required more teaching labor.
+10a	shift	context	A campus count cues an induction year. The explanation instead mentions time displaced from study.
+10b	label	access	Start and 1915 are redundant. A national attendance rate cannot estimate completion by class.
+10c	label	access	End and 1940 are redundant. Growth need not remove local exclusion.
+10d	label	access	The later junior college cues the high school. Ask how new entry requirements created demand for preparation.
+10e	label	context	The list of component colleges cues Wayne. The 1933 merger precedes the 1934 name.
+10f	label	access	The tests still ask for a field. Employment could precede attendance and induce workers to seek credentials.
+10g	label	power	The 75 entrants and 1931 cue Dartmouth. Rising demand alongside deliberate exclusion is the stronger test.
+10h	label	labor	Alternation retrieves Antioch. A reformer’s aim cannot establish either income or learning gains.
+10i	shift	power	The added term dates cue Johnson. Ask which constituencies pushed for the change.
+11a	label	power	Units repeat the threshold. Pension control gave a foundation influence over prior schooling.
+11b	label	resources	The same two campuses identify Harkness. The donor’s name gives no information about construction labor.
+11c	label	access	Same 1940 count. A local option can reduce costs but the trend cannot isolate that effect.
+11d	label	access	The two training stems cue the answer through junior year. Neither measures who could finance the first years.
+11e	label	context	3+2 repeats the taught sequence. Program structure cannot establish ability to run a business.
+11f	label	access	Excluding undergraduate work restates graduate only. The prerequisite is itself a barrier.
+11g	label	context	Classroom technique retrieves a faculty. A borrowed teaching method is no estimate of workplace effect.
+11h	label	context	Rank above AAU cues an honor society. Prestige is not evidence of teaching quality.
+12a	label	access	The test supplies the property and standing criteria from the explanation. It asks for the class label.
+12b	label	access	Before application practically defines preparatory. Require a decision under changed access to instruction.
+12c	label	power	The prompt defines persistence and the foil means movement. Ask what kept the family in position.
+12d	shift	access	Rhetoric cues arts. Separate skills actually taught from prior access to the course.
+12e	label	context	A new group size still retrieves Caltech. Institutional concentration cannot identify household origins.
+12f	label	context	The date and expanded degree list cue Morrill. Recognition of applied work cannot establish control of output.

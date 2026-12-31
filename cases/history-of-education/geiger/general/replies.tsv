@@ -1,0 +1,549 @@
+run	checkpoint	id	group	gold	output	joint	plain_text
+pa	s1-p16	01a	seen	Latin	 Latin	1	1
+pa	s1-p16	01b	seen	Greek	 Greek	1	1
+pa	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+pa	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+pa	s1-p16	03c	seen	the trustees	 the trustees	1	1
+pa	s1-p16	03d	seen	the legislature	 the legislature	1	1
+pa	s1-p16	04e	seen	the state	 the state	1	1
+pa	s1-p16	04f	seen	the trustees	 the trustees	1	1
+pa	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+pa	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+pa	s1-p16	06e	seen	an observatory	 an observatory	1	1
+pa	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+pa	s1-p16	08b	seen	undergraduates	 undergraduates, students, students, students, students, students, students,	0	0
+pa	s1-p16	09d	seen	women	 women	1	1
+pa	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+pa	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+pa	s1-p16	01a	reword	Latin	 Greek	0	0
+pa	s1-p16	01b	reword	Greek	 Latin	0	0
+pa	s1-p16	02d	reword	Samson Occom	 Samson Occom	1	1
+pa	s1-p16	10i	reword	Mordecai Johnson	 Howard treated the law school in 1805 and the president took over filling vacancies	0	0
+pa	s1-p16	03c	reword	the trustees	 the trustees	1	1
+pa	s1-p16	03d	reword	the legislature	 women	0	0
+pa	s1-p16	04e	reword	the state	 women	0	0
+pa	s1-p16	04f	reword	the trustees	 women treated board charter as a protected contract, raised the legislature's unilateral changes.	0	0
+pa	s1-p16	05b	reword	mental discipline	 Harvard used Latin in 1805 and students moved over to widen admissions.	0	0
+pa	s1-p16	12c	reword	social reproduction	 degree in occupations, students, students, students, students, students, students,	0	0
+pa	s1-p16	06e	reword	an observatory	 Federal support for colleges made investigation a regular activity at many occupations.	0	0
+pa	s1-p16	07e	reword	an experiment station	 Federal support for equipment and facilities with the recruitment of the Federal support of the recruitment	0	0
+pa	s1-p16	08b	reword	undergraduates	 Harvard treated the law school in 1805 and the students challenged Gilstop before Gil	0	0
+pa	s1-p16	09d	reword	women	 women	1	1
+pa	s1-p16	10h	reword	Antioch College	 Latin	0	0
+pa	s1-p16	11g	reword	Harvard Business School	 Harvard adapted the law school's case debates to have students reason about companies from a	0	0
+p70	s1-p16	01a	seen	Latin		0	0
+p70	s1-p16	01b	seen	Greek		0	0
+p70	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+p70	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+p70	s1-p16	03c	seen	the trustees	 the trustees	1	1
+p70	s1-p16	03d	seen	the legislature	 the legislature	1	1
+p70	s1-p16	04e	seen	the state	 undergraduates	0	0
+p70	s1-p16	04f	seen	the trustees	 undergraduates	0	0
+p70	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+p70	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+p70	s1-p16	06e	seen	an observatory	 an observatory	1	1
+p70	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+p70	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+p70	s1-p16	09d	seen	women	 undergraduates	0	0
+p70	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+p70	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+p70	s1-p16	01a	reword	Latin	 Antioch College	0	0
+p70	s1-p16	01b	reword	Greek		0	0
+p70	s1-p16	02d	reword	Samson Occom	 Samson Occom	1	1
+p70	s1-p16	10i	reword	Mordecai Johnson	 undergraduates	0	0
+p70	s1-p16	03c	reword	the trustees	 the trustees	1	1
+p70	s1-p16	03d	reword	the legislature	 the trustees	0	0
+p70	s1-p16	04e	reword	the state	 Harvard Business School	0	0
+p70	s1-p16	04f	reword	the trustees	 undergraduates	0	0
+p70	s1-p16	05b	reword	mental discipline		0	0
+p70	s1-p16	12c	reword	social reproduction	 Day thought a broad set of exercises would teach students how to keep learning after college	0	0
+p70	s1-p16	06e	reword	an observatory	 undergraduates	0	0
+p70	s1-p16	07e	reword	an experiment station	 Federal support for experiment stations made investigation a regular activity at many agricultural colleges.	0	0
+p70	s1-p16	08b	reword	undergraduates	 undergraduates	1	1
+p70	s1-p16	09d	reword	women	 undergraduates	0	0
+p70	s1-p16	10h	reword	Antioch College	 Harvard Business School	0	0
+p70	s1-p16	11g	reword	Harvard Business School	 Business School	0	0
+da	s1-p16	01a	seen	Latin	 Latin	1	1
+da	s1-p16	01b	seen	Greek	 Greek	1	1
+da	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+da	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+da	s1-p16	03c	seen	the trustees	 the trustees	1	1
+da	s1-p16	03d	seen	the legislature	 the legislature	1	1
+da	s1-p16	04e	seen	the state	 the state	1	1
+da	s1-p16	04f	seen	the trustees	 the trustees	1	1
+da	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+da	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+da	s1-p16	06e	seen	an observatory	 an observatory	1	1
+da	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+da	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+da	s1-p16	09d	seen	women	 women	1	1
+da	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+da	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+da	s1-p16	01a	reword	Latin	 Greek	0	0
+da	s1-p16	01b	reword	Greek	 Latin	0	0
+da	s1-p16	02d	reword	Samson Occom	 Samson Occom	1	1
+da	s1-p16	10i	reword	Mordecai Johnson	 Mordecai Johnson	1	1
+da	s1-p16	03c	reword	the trustees	 the trustees	1	1
+da	s1-p16	03d	reword	the legislature	 the legislature	1	1
+da	s1-p16	04e	reword	the state	 the state	1	1
+da	s1-p16	04f	reword	the trustees	 the state	0	0
+da	s1-p16	05b	reword	mental discipline	 undergraduates	0	0
+da	s1-p16	12c	reword	social reproduction	 naming the process	0	0
+da	s1-p16	06e	reword	an observatory	 an experiment station	0	0
+da	s1-p16	07e	reword	an experiment station	 The legislature	0	0
+da	s1-p16	08b	reword	undergraduates	 women	0	0
+da	s1-p16	09d	reword	women	 women	1	1
+da	s1-p16	10h	reword	Antioch College	 Antioch College	1	1
+da	s1-p16	11g	reword	Harvard Business School	 Harvard Business School	1	1
+sa	s1-p16	01a	seen	Latin	 Latin	1	1
+sa	s1-p16	01b	seen	Greek	 Greek	1	1
+sa	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+sa	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+sa	s1-p16	03c	seen	the trustees	 the trustees	1	1
+sa	s1-p16	03d	seen	the legislature	 the legislature	1	1
+sa	s1-p16	04e	seen	the state	 the state	1	1
+sa	s1-p16	04f	seen	the trustees	 the trustees	1	1
+sa	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+sa	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+sa	s1-p16	06e	seen	an observatory	 an observatory	1	1
+sa	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+sa	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+sa	s1-p16	09d	seen	women	 women	1	1
+sa	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+sa	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+sa	s1-p16	01a	reword	Latin	 Greek	0	0
+sa	s1-p16	01b	reword	Greek	 Latin	0	0
+sa	s1-p16	02d	reword	Samson Occom	 Samson Occom	1	1
+sa	s1-p16	10i	reword	Mordecai Johnson	 Mordecai Johnson	1	1
+sa	s1-p16	03c	reword	the trustees	 the trustees	1	1
+sa	s1-p16	03d	reword	the legislature	 the legislature	1	1
+sa	s1-p16	04e	reword	the state	 the trustees	0	0
+sa	s1-p16	04f	reword	the trustees	 the trustees	1	1
+sa	s1-p16	05b	reword	mental discipline	 mental discipline	1	1
+sa	s1-p16	12c	reword	social reproduction	 Geiger introduces the degree as a source of social reproduction.	0	0
+sa	s1-p16	06e	reword	an observatory	 the Ann Arbor Science Center	0	0
+sa	s1-p16	07e	reword	an experiment station	 an experiment station	1	1
+sa	s1-p16	08b	reword	undergraduates	 undergraduates	1	1
+sa	s1-p16	09d	reword	women	 women	1	1
+sa	s1-p16	10h	reword	Antioch College	 Antioch College	1	1
+sa	s1-p16	11g	reword	Harvard Business School	 Antioch College	0	0
+ps	s1-p16	01a	seen	Latin	 Latin	1	1
+ps	s1-p16	01b	seen	Greek	 Greek	1	1
+ps	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+ps	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+ps	s1-p16	03c	seen	the trustees	 the trustees	1	1
+ps	s1-p16	03d	seen	the legislature	 the legislature	1	1
+ps	s1-p16	04e	seen	the state	 the state	1	1
+ps	s1-p16	04f	seen	the trustees	 the trustees	1	1
+ps	s1-p16	05b	seen	mental discipline	 North	0	0
+ps	s1-p16	12c	seen	social reproduction	 Greek	0	0
+ps	s1-p16	06e	seen	an observatory	 the trustees	0	0
+ps	s1-p16	07e	seen	an experiment station	 North	0	0
+ps	s1-p16	08b	seen	undergraduates	 Greek	0	0
+ps	s1-p16	09d	seen	women	 Samson Occom	0	0
+ps	s1-p16	10h	seen	Antioch College	 North	0	0
+ps	s1-p16	11g	seen	Harvard Business School	 Samson Occom	0	0
+ps	s1-p16	01a	reword	Latin	 Greek	0	0
+ps	s1-p16	01b	reword	Greek	 Greek	1	1
+ps	s1-p16	02d	reword	Samson Occom	 Greek	0	0
+ps	s1-p16	10i	reword	Mordecai Johnson	 Greek	0	0
+ps	s1-p16	03c	reword	the trustees	 the trustees	1	1
+ps	s1-p16	03d	reword	the legislature	 Greek	0	0
+ps	s1-p16	04e	reword	the state	 the trustees	0	0
+ps	s1-p16	04f	reword	the trustees	 the trustees	1	1
+ps	s1-p16	05b	reword	mental discipline	 Greek	0	0
+ps	s1-p16	12c	reword	social reproduction	 the processes in the process, spread Greek instruction in the process.	0	0
+ps	s1-p16	06e	reword	an observatory	 Greek	0	0
+ps	s1-p16	07e	reword	an experiment station	 North American	0	0
+ps	s1-p16	08b	reword	undergraduates	 the trustees	0	0
+ps	s1-p16	09d	reword	women	 Samson Occom	0	0
+ps	s1-p16	10h	reword	Antioch College	 Greek	0	0
+ps	s1-p16	11g	reword	Harvard Business School	 Greek	0	0
+ps	s2-p16	01a	seen	Latin	 women	0	0
+ps	s2-p16	01b	seen	Greek	 Antioch College	0	0
+ps	s2-p16	02d	seen	Samson Occom	 an observatory	0	0
+ps	s2-p16	10i	seen	Mordecai Johnson	 Tan Tan Tan Tan Tan Tan Tan Tan	0	0
+ps	s2-p16	03c	seen	the trustees	 trustees	0	1
+ps	s2-p16	03d	seen	the legislature	 Antioch College	0	0
+ps	s2-p16	04e	seen	the state	 underfallson an observatory	0	0
+ps	s2-p16	04f	seen	the trustees	 undergraduates	0	0
+ps	s2-p16	05b	seen	mental discipline	 mental discipline	1	1
+ps	s2-p16	12c	seen	social reproduction	 social reproduction	1	1
+ps	s2-p16	06e	seen	an observatory	 an observatory	1	1
+ps	s2-p16	07e	seen	an experiment station	 an experiment station	1	1
+ps	s2-p16	08b	seen	undergraduates	 undergraduates	1	1
+ps	s2-p16	09d	seen	women	 women	1	1
+ps	s2-p16	10h	seen	Antioch College	 Antioch College	1	1
+ps	s2-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+ps	s2-p16	01a	reword	Latin	 Harvard	0	0
+ps	s2-p16	01b	reword	Greek	 Antioch College	0	0
+ps	s2-p16	02d	reword	Samson Occom	 an observatory	0	0
+ps	s2-p16	10i	reword	Mordecai Johnson	 Antioch College	0	0
+ps	s2-p16	03c	reword	the trustees	 Antioch College	0	0
+ps	s2-p16	03d	reword	the legislature	 an observatory	0	0
+ps	s2-p16	04e	reword	the state	 women	0	0
+ps	s2-p16	04f	reword	the trustees	 women	0	0
+ps	s2-p16	05b	reword	mental discipline	 Berlin	0	0
+ps	s2-p16	12c	reword	social reproduction	 social reproduction	1	1
+ps	s2-p16	06e	reword	an observatory	 Harvard Business School	0	0
+ps	s2-p16	07e	reword	an experiment station	 Federal support for experiment Federal support for experiment Federal support for the Berlin-trained astr	0	0
+ps	s2-p16	08b	reword	undergraduates	 women	0	0
+ps	s2-p16	09d	reword	women	 Antioch College	0	0
+ps	s2-p16	10h	reword	Antioch College	 Antioch College	1	1
+ps	s2-p16	11g	reword	Harvard Business School	 Antioch College	0	0
+pl	s1-p16	01a	seen	Latin	 social reproduction	0	0
+pl	s1-p16	01b	seen	Greek	 Harvard Business School	0	0
+pl	s1-p16	02d	seen	Samson Occom	 undergraduates	0	0
+pl	s1-p16	10i	seen	Mordecai Johnson	 Mary Garrett tied a gift to women's admission, giving the law school a regular	0	0
+pl	s1-p16	03c	seen	the trustees	 College	0	0
+pl	s1-p16	03d	seen	the legislature	 Mary Garrett tied a gift to students pursuing a college paddle.	0	0
+pl	s1-p16	04e	seen	the state	 undergraduates	0	0
+pl	s1-p16	04f	seen	the trustees	 undergraduates	0	0
+pl	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+pl	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+pl	s1-p16	06e	seen	an observatory	 an observatory	1	1
+pl	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+pl	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+pl	s1-p16	09d	seen	women	 women	1	1
+pl	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+pl	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+pl	s1-p16	01a	reword	Latin	 Mary Garrett tied a regular activity at many regular activity at many regular activity at many	0	0
+pl	s1-p16	01b	reword	Greek	 Harvard Business School	0	0
+pl	s1-p16	02d	reword	Samson Occom	 Mary Garrett tied a teachety	0	0
+pl	s1-p16	10i	reword	Mordecai Johnson	 Mary Garrett tied a gift to women's admission, giving the medical school a financial	0	0
+pl	s1-p16	03c	reword	the trustees	 Mary Garrett tied a gift to women's admission, giving the medical school a medical	0	0
+pl	s1-p16	03d	reword	the legislature	 Mary Garrett tied a gift to women's admission, giving the medical school a financial	0	0
+pl	s1-p16	04e	reword	the state	 undergraduates	0	0
+pl	s1-p16	04f	reword	the trustees	 undergraduates	0	0
+pl	s1-p16	05b	reword	mental discipline	 Harvard Business School	0	0
+pl	s1-p16	12c	reword	social reproduction	 College	0	0
+pl	s1-p16	06e	reword	an observatory	 social reproduction	0	0
+pl	s1-p16	07e	reword	an experiment station	 an experiment station	1	1
+pl	s1-p16	08b	reword	undergraduates	 women	0	0
+pl	s1-p16	09d	reword	women	 Harvard Business School	0	0
+pl	s1-p16	10h	reword	Antioch College	 Harvard Business School	0	0
+pl	s1-p16	11g	reword	Harvard Business School	 Antioch College	0	0
+pf	s1-p16	01a	seen	Latin	 Greek	0	0
+pf	s1-p16	01b	seen	Greek	 Greek	1	1
+pf	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+pf	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+pf	s1-p16	03c	seen	the trustees	 the trustees	1	1
+pf	s1-p16	03d	seen	the legislature	 the legislature	1	1
+pf	s1-p16	04e	seen	the state	 the state	1	1
+pf	s1-p16	04f	seen	the trustees	 the trustees	1	1
+pf	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+pf	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+pf	s1-p16	06e	seen	an observatory	 an observatory	1	1
+pf	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+pf	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+pf	s1-p16	09d	seen	women	 women	1	1
+pf	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+pf	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+pf	s1-p16	01a	reword	Latin	 Greek	0	0
+pf	s1-p16	01b	reword	Greek	 Harvard Business School	0	0
+pf	s1-p16	02d	reword	Samson Occom	 Mordecai Johnson	0	0
+pf	s1-p16	10i	reword	Mordecai Johnson	 Tappan Johnson	0	0
+pf	s1-p16	03c	reword	the trustees	 the trustees	1	1
+pf	s1-p16	03d	reword	the legislature	 Occom	0	0
+pf	s1-p16	04e	reword	the state	 women	0	0
+pf	s1-p16	04f	reword	the trustees	 the state	0	0
+pf	s1-p16	05b	reword	mental discipline	 Federal support for experiment stations made investigation a regular activity at many agricultural colleges.	0	0
+pf	s1-p16	12c	reword	social reproduction	 Samson circumference	0	0
+pf	s1-p16	06e	reword	an observatory	 Federal support for experiment stations made investigation a regular activity at many agricultural colleges.	0	0
+pf	s1-p16	07e	reword	an experiment station	 At first glance, Samson more noticed about companies from a manager's perspective.	0	0
+pf	s1-p16	08b	reword	undergraduates	 Baltimore criticism	0	0
+pf	s1-p16	09d	reword	women	 Samsonsembles and pressed for a regular activity at many agricultural colleges.	0	0
+pf	s1-p16	10h	reword	Antioch College	 Harvard Business School	0	0
+pf	s1-p16	11g	reword	Harvard Business School	 Federal support for experiment stations made investigation a regular activity at many agricultural colleges.	0	0
+pfs	s1-p16	01a	seen	Latin	 Latin	1	1
+pfs	s1-p16	01b	seen	Greek	 Greek	1	1
+pfs	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+pfs	s1-p16	10i	seen	Mordecai Johnson	 Mordecai Johnson	1	1
+pfs	s1-p16	03c	seen	the trustees	 the legislature	0	0
+pfs	s1-p16	03d	seen	the legislature	 the legislature	1	1
+pfs	s1-p16	04e	seen	the state	 the state	1	1
+pfs	s1-p16	04f	seen	the trustees	 the trustees	1	1
+pfs	s1-p16	05b	seen	mental discipline	 the legislature	0	0
+pfs	s1-p16	12c	seen	social reproduction	 Mordecai Johnson	0	0
+pfs	s1-p16	06e	seen	an observatory	 the legislature	0	0
+pfs	s1-p16	07e	seen	an experiment station	 Samson Occom	0	0
+pfs	s1-p16	08b	seen	undergraduates	 the legislature	0	0
+pfs	s1-p16	09d	seen	women	 the legislature	0	0
+pfs	s1-p16	10h	seen	Antioch College	 Mordecai Johnson	0	0
+pfs	s1-p16	11g	seen	Harvard Business School	 the legislature	0	0
+pfs	s1-p16	01a	reword	Latin	 the legislature	0	0
+pfs	s1-p16	01b	reword	Greek	 the legislature	0	0
+pfs	s1-p16	02d	reword	Samson Occom	 The legislature	0	0
+pfs	s1-p16	10i	reword	Mordecai Johnson	 the legislature	0	0
+pfs	s1-p16	03c	reword	the trustees	 the legislature	0	0
+pfs	s1-p16	03d	reword	the legislature	 The General Assembly took Dart and students gave the board power to choose its own success	0	0
+pfs	s1-p16	04e	reword	the state	 the legislature	0	0
+pfs	s1-p16	04f	reword	the trustees	 the legislature	0	0
+pfs	s1-p16	05b	reword	mental discipline	 the legislature	0	0
+pfs	s1-p16	12c	reword	social reproduction	 the governance as a entrant already had to speak it.	0	0
+pfs	s1-p16	06e	reword	an observatory	 the legislature	0	0
+pfs	s1-p16	07e	reword	an experiment station	 the legislature	0	0
+pfs	s1-p16	08b	reword	undergraduates	 the legislature	0	0
+pfs	s1-p16	09d	reword	women	 the legislature	0	0
+pfs	s1-p16	10h	reword	Antioch College	 the legislature	0	0
+pfs	s1-p16	11g	reword	Harvard Business School	 the legislature	0	0
+pfs	s2-p16	01a	seen	Latin	 Latin	1	1
+pfs	s2-p16	01b	seen	Greek	 Greek	1	1
+pfs	s2-p16	02d	seen	Samson Occom	 civic support for equipment	0	0
+pfs	s2-p16	10i	seen	Mordecai Johnson	 Mordecan paired civic support for equipment	0	0
+pfs	s2-p16	03c	seen	the trustees	 trustees	0	1
+pfs	s2-p16	03d	seen	the legislature	 Harvard adapted the trustees to broaden the trustees's admission to the college's admission	0	0
+pfs	s2-p16	04e	seen	the state	 undergraduates	0	0
+pfs	s2-p16	04f	seen	the trustees	 undergraduates	0	0
+pfs	s2-p16	05b	seen	mental discipline	 mental discipline	1	1
+pfs	s2-p16	12c	seen	social reproduction	 social reproduction	1	1
+pfs	s2-p16	06e	seen	an observatory	 an observatory	1	1
+pfs	s2-p16	07e	seen	an experiment station	 an experiment station	1	1
+pfs	s2-p16	08b	seen	undergraduates	 undergraduates	1	1
+pfs	s2-p16	09d	seen	women	 women	1	1
+pfs	s2-p16	10h	seen	Antioch College	 Antioch College	1	1
+pfs	s2-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+pfs	s2-p16	01a	reword	Latin	 Greek	0	0
+pfs	s2-p16	01b	reword	Greek	 Latin	0	0
+pfs	s2-p16	02d	reword	Samson Occom	 College	0	0
+pfs	s2-p16	10i	reword	Mordecai Johnson	 Graves thought time at work could broaden the debates.	0	0
+pfs	s2-p16	03c	reword	the trustees	 Harvard adapted the trustees to students pursuing a liberal education.	0	0
+pfs	s2-p16	03d	reword	the legislature	 Mary Garrett tied a gift to college's admission, giving the medical school a financial	0	0
+pfs	s2-p16	04e	reword	the state	 women's case debates made the medical school's case debates to have students pursuing a	0	0
+pfs	s2-p16	04f	reword	the trustees	 women's case debates	0	0
+pfs	s2-p16	05b	reword	mental discipline	 Harvard adapted the exercises to college's case debates to have students reason about companies from	0	0
+pfs	s2-p16	12c	reword	social reproduction	 College	0	0
+pfs	s2-p16	06e	reword	an observatory	 Harvard activity	0	0
+pfs	s2-p16	07e	reword	an experiment station	 Federal support for experiment stations	0	0
+pfs	s2-p16	08b	reword	undergraduates	 College	0	0
+pfs	s2-p16	09d	reword	women	 Baseball	0	0
+pfs	s2-p16	10h	reword	Antioch College	 Harvard adapted the trustees to widen admissions while keeping research and advanced study central.	0	0
+pfs	s2-p16	11g	reword	Harvard Business School	 Harvard Business School	1	1
+px	s1-p16	01a	seen	Latin	 Greek	0	0
+px	s1-p16	01b	seen	Greek	 Latin	0	0
+px	s1-p16	02d	seen	Samson Occom	 Mordecai Johnson	0	0
+px	s1-p16	10i	seen	Mordecai Johnson	 Samson Occom	0	0
+px	s1-p16	03c	seen	the trustees	 the legislature	0	0
+px	s1-p16	03d	seen	the legislature	 the trustees	0	0
+px	s1-p16	04e	seen	the state	 the trustees	0	0
+px	s1-p16	04f	seen	the trustees	 The General Assembly took over filling vacancies in 1805 and the governor became board	0	0
+px	s1-p16	05b	seen	mental discipline	 social reproduction	0	0
+px	s1-p16	12c	seen	social reproduction	 mental discipline	0	0
+px	s1-p16	06e	seen	an observatory	 an experiment station	0	0
+px	s1-p16	07e	seen	an experiment station	 an observatory	0	0
+px	s1-p16	08b	seen	undergraduates	 women	0	0
+px	s1-p16	09d	seen	women	 women	1	1
+px	s1-p16	10h	seen	Antioch College	 Harvard Business School	0	0
+px	s1-p16	11g	seen	Harvard Business School	 Antioch College	0	0
+px	s1-p16	01a	reword	Latin	 Latin	1	1
+px	s1-p16	01b	reword	Greek	 the Latin	0	0
+px	s1-p16	02d	reword	Samson Occom	 The General Assembly took over filling vacancies in 1804 and the governor became board	0	0
+px	s1-p16	10i	reword	Mordecai Johnson	 the trustees	0	0
+px	s1-p16	03c	reword	the trustees	 The General Assembly took over filling vacancies in 1804 and the governor became board	0	0
+px	s1-p16	03d	reword	the legislature	 an observatory	0	0
+px	s1-p16	04e	reword	the state	 Mordecai Johnson	0	0
+px	s1-p16	04f	reword	the trustees	 The General Assembly took over filling vacancies in 1804 and the trustees made a	0	0
+px	s1-p16	05b	reword	mental discipline	 The General power took Dart broadcut in 1805 and the governor became board president	0	0
+px	s1-p16	12c	reword	social reproduction	 Day thought a broad set of exercises would teach students how to keep learning after college	0	0
+px	s1-p16	06e	reword	an observatory	 Latin	0	0
+px	s1-p16	07e	reword	an experiment station	 an entrant	0	0
+px	s1-p16	08b	reword	undergraduates	 the trustees	0	0
+px	s1-p16	09d	reword	women	 The General Assembly took over filling vacancies in 1804 and the governor became board	0	0
+px	s1-p16	10h	reword	Antioch College	 college	0	0
+px	s1-p16	11g	reword	Harvard Business School	 The General Assembly took over filling vacancies in 1804 and the governor became board	0	0
+pd	s1-p16	01a	seen	Latin	 traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	01b	seen	Greek	bereditiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitious	0	0
+pd	s1-p16	02d	seen	Samson Occom	itious traded traded traded traded traded tradeditious traded traded tradeditious traded tradeditious traded	0	0
+pd	s1-p16	10i	seen	Mordecai Johnson	 Ivan Federves traded Fed traded Fed traded Fed traded Fed traded Fed traded Fed traded	0	0
+pd	s1-p16	03c	seen	the trustees	 blinded trustees	0	0
+pd	s1-p16	03d	seen	the legislature	 troitary Steelers underestimated Helsinki underestimated Helsinki underestimated Helsinki underestimated Helsinki underestimated Helsinki underestimated Helsinki underestimated	0	0
+pd	s1-p16	04e	seen	the state	 Rhode ($\Bul/Bul/Bul/Bul/Bul/Bul/Bul/	0	0
+pd	s1-p16	04f	seen	the trustees	 Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr Kerr	0	0
+pd	s1-p16	05b	seen	mental discipline	 discipline traded underestimated Nikits stressed exercises underestimated Nikits traded underestimated Nikits traded Nik	0	0
+pd	s1-p16	12c	seen	social reproduction	 cookies traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	06e	seen	an observatory	 excused Nikoured thanked thanked thanked thanked thanked thanked thanked thanked thanked thanked thanked thanked thanked	0	0
+pd	s1-p16	07e	seen	an experiment station	 Cyberitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitious	0	0
+pd	s1-p16	08b	seen	undergraduates	 Kerr traded Kerritious assists Kerritious assists Kerritious assists Kerritious assists Kerritious	0	0
+pd	s1-p16	09d	seen	women	 fiducitiousitiousitiousitiousitious underestimated underestimated underestimated underestimated underestimated underestimated underestimated underestimated underestimated underestimated	0	0
+pd	s1-p16	10h	seen	Antioch College	itious drums underestimated Nikits honoured Nik III Marcus honoured Nik III Marcus hon	0	0
+pd	s1-p16	11g	seen	Harvard Business School	itiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitious	0	0
+pd	s1-p16	01a	reword	Latin	 transcribed transcribed transcribed transcribeditious transcribeditious transcribeditiousitious underestimateditious playeditiousitious transcribed	0	0
+pd	s1-p16	01b	reword	Greek	 questioned linebacker ignored linebacker ignored linebacker ignored linebacker ignored linebacker ignored linebacker ignored linebacker linebacker linebacker	0	0
+pd	s1-p16	02d	reword	Samson Occom	 donkey traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	10i	reword	Mordecai Johnson	 Ivan Revolutionary traded presidents Fed Fed Fed Fed Fed Fed Fed Fed Fed Fed Fed Fed	0	0
+pd	s1-p16	03c	reword	the trustees	 Asst ejected traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	03d	reword	the legislature	 MagistrateaporeDecidedDecideditiousDecideditious editedDecideditious edited linebacker Robertson Robertson Robertson Robertson	0	0
+pd	s1-p16	04e	reword	the state	  Sectionsplayedvikitioushesvikhesvikhes pestfordhes tradeditioushes	0	0
+pd	s1-p16	04f	reword	the trustees	roleum traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	05b	reword	mental discipline	 exercises exercises exercises governingitious sciencesitious sciencesitious sciencesitious sciencesitious sciencesitious sciences	0	0
+pd	s1-p16	12c	reword	social reproduction	 automation photos traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	06e	reword	an observatory	 CCDitious tradeditious tradeditious tradeditious tradeditious tradeditious interested investors tradeditious	0	0
+pd	s1-p16	07e	reword	an experiment station	 used traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+pd	s1-p16	08b	reword	undergraduates	 sanctuaryitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitious	0	0
+pd	s1-p16	09d	reword	women	 purchaseditiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitiousitious	0	0
+pd	s1-p16	10h	reword	Antioch College	 Tokyo Kerr underestimated linebacker linebacker linebacker linebacker linebacker linebacker linebacker linebacker linebacker linebacker linebacker linebacker linebacker	0	0
+pd	s1-p16	11g	reword	Harvard Business School	 excused traded traded traded traded traded traded traded traded traded traded traded traded traded traded traded	0	0
+plo	s1-p16	01a	seen	Latin	 Latin	1	1
+plo	s1-p16	01b	seen	Greek	 Greek	1	1
+plo	s1-p16	02d	seen	Samson Occom	 Samson Occom	1	1
+plo	s1-p16	10i	seen	Mordecai Johnson	 the cultural influence	0	0
+plo	s1-p16	03c	seen	the trustees	 the trustees	1	1
+plo	s1-p16	03d	seen	the legislature	 the legislature	1	1
+plo	s1-p16	04e	seen	the state	 the state	1	1
+plo	s1-p16	04f	seen	the trustees	 the state	0	0
+plo	s1-p16	05b	seen	mental discipline	 mental discipline	1	1
+plo	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+plo	s1-p16	06e	seen	an observatory	 a local volunteer	0	0
+plo	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+plo	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+plo	s1-p16	09d	seen	women	 women	1	1
+plo	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+plo	s1-p16	11g	seen	Harvard Business School	 Harvard Business School	1	1
+plo	s1-p16	01a	reword	Latin	 Subjects required statistical power to exercise can broaden the discretion.	0	0
+plo	s1-p16	01b	reword	Greek	 Latin	0	0
+plo	s1-p16	02d	reword	Samson Occom	 Eliy A Presamicers	0	0
+plo	s1-p16	10i	reword	Mordecai Johnson	 Demasing was made hiswing past.	0	0
+plo	s1-p16	03c	reword	the trustees	 her grandmother	0	0
+plo	s1-p16	03d	reword	the legislature	 women	0	0
+plo	s1-p16	04e	reword	the state	 Demultasia Dawdon	0	0
+plo	s1-p16	04f	reword	the trustees	 the state	0	0
+plo	s1-p16	05b	reword	mental discipline	" faculty, students would teach students: ""The General took over filling vacancies in"	0	0
+plo	s1-p16	12c	reword	social reproduction	 an educated apprentiser strategically.	0	0
+plo	s1-p16	06e	reword	an observatory	 scientific research	0	0
+plo	s1-p16	07e	reword	an experiment station	 civil abuse	0	0
+plo	s1-p16	08b	reword	undergraduates	 Children's perceived error at all physicians's peers.	0	0
+plo	s1-p16	09d	reword	women	 undergraduates	0	0
+plo	s1-p16	10h	reword	Antioch College	 Stanford's progressive reform took over lowering of the current legislature to a liberal reform took	0	0
+plo	s1-p16	11g	reword	Harvard Business School	 Women	0	0
+pq	s1-p16	01a	seen	Latin	 Latin	1	1
+pq	s1-p16	01b	seen	Greek	 Greek	1	1
+pq	s1-p16	02d	seen	Samson Occom	 women	0	0
+pq	s1-p16	10i	seen	Mordecai Johnson	 women	0	0
+pq	s1-p16	03c	seen	the trustees	 the trustees	1	1
+pq	s1-p16	03d	seen	the legislature	 the trustees	0	0
+pq	s1-p16	04e	seen	the state	 the trustees	0	0
+pq	s1-p16	04f	seen	the trustees	 undergraduates	0	0
+pq	s1-p16	05b	seen	mental discipline	 an honor needed to know when needed thought of themhering in 18mmometvil	0	0
+pq	s1-p16	12c	seen	social reproduction	 social reproduction	1	1
+pq	s1-p16	06e	seen	an observatory	 an observatory	1	1
+pq	s1-p16	07e	seen	an experiment station	 an experiment station	1	1
+pq	s1-p16	08b	seen	undergraduates	 undergraduates	1	1
+pq	s1-p16	09d	seen	women	 women	1	1
+pq	s1-p16	10h	seen	Antioch College	 Antioch College	1	1
+pq	s1-p16	11g	seen	Harvard Business School	 physicians	0	0
+pq	s1-p16	01a	reword	Latin	 An anonymous tester gave the processor when an ear in 1806 and the two times	0	0
+pq	s1-p16	01b	reword	Greek	 Greek	1	1
+pq	s1-p16	02d	reword	Samson Occom	" a boy in function then ""Property of ushering a foundation for a Christian's"	0	0
+pq	s1-p16	10i	reword	Mordecai Johnson	 the trustees	0	0
+pq	s1-p16	03c	reword	the trustees	 women	0	0
+pq	s1-p16	03d	reword	the legislature	 a surname	0	0
+pq	s1-p16	04e	reword	the state	 women	0	0
+pq	s1-p16	04f	reword	the trustees	 women	0	0
+pq	s1-p16	05b	reword	mental discipline	 faculty	0	0
+pq	s1-p16	12c	reword	social reproduction	 molecular primotypic processes from a denser exhibit a family'unceptible enough planet	0	0
+pq	s1-p16	06e	reword	an observatory	 international support support for support support supported support from support from support from support from support	0	0
+pq	s1-p16	07e	reword	an experiment station	 an emigood's companies would enable companies to change the incorporation of the incorporation of	0	0
+pq	s1-p16	08b	reword	undergraduates	 atheots would be required enough enough enough enough enough enough enough enough enough enough enough	0	0
+pq	s1-p16	09d	reword	women	 undergraduates alike	0	0
+pq	s1-p16	10h	reword	Antioch College	 women	0	0
+pq	s1-p16	11g	reword	Harvard Business School	 an experiment station	0	0
+pld	s1-p16	01a	seen	Latin	 * * and rightatoits' and singatorysseurssseurs	0	0
+pld	s1-p16	01b	seen	Greek	atoryatonatoryatoryatonatoryatoryatoryatonatoryatoryatoryatoryatoryatoryatory	0	0
+pld	s1-p16	02d	seen	Samson Occom	 subscribatoryershipatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatory	0	0
+pld	s1-p16	10i	seen	Mordecai Johnson	aticallyamedakinamedukatoatoatoatoatoatoatoatoantonatoanton	0	0
+pld	s1-p16	03c	seen	the trustees	aticallyamedaticallyaticallyaticallyaticallyaticallyaticallyaticallyaticallyaticallyaticallypaced andaticallypaced	0	0
+pld	s1-p16	03d	seen	the legislature	 broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting broadcasting	0	0
+pld	s1-p16	04e	seen	the state	"aticallyaged""""aporeaporeaporeaporeaporeaporeaporeaporeaporeaporeaporeaporeapore"	0	0
+pld	s1-p16	04f	seen	the trustees	 PSTHuled'satoryhanduled'shanduled'shanduled'shanduled	0	0
+pld	s1-p16	05b	seen	mental discipline	aticallyroutatoathatoathatoathatoathatoathantonatoathanton	0	0
+pld	s1-p16	12c	seen	social reproduction	 if itsitable– and nonishish/donerated and nonishish to	0	0
+pld	s1-p16	06e	seen	an observatory	 Juanatoatoatoatoatoatoatoatoatoatoatoatoatoatoato	0	0
+pld	s1-p16	07e	seen	an experiment station	 * * * * * * * * * * * * * * * *	0	0
+pld	s1-p16	08b	seen	undergraduates	 Sebastianurallyatoryitsiveorsiveorsiveorsulators and its goalspaced and	0	0
+pld	s1-p16	09d	seen	women	 Teresaatoatoatoatoatoatoatoatoatoatoatoatoatoatoato	0	0
+pld	s1-p16	10h	seen	Antioch College	aticallyatically and ofaticallyatically automaticallyuatessulates and and and and of	0	0
+pld	s1-p16	11g	seen	Harvard Business School	 if'town and and/classable, and when when when when when when	0	0
+pld	s1-p16	01a	reword	Latin	 broadcastingatoryationsationsongsongsongsongsongsongsongsongsongsongsongsating	0	0
+pld	s1-p16	01b	reword	Greek	 broadcastingscribam broadcast broadcasting broadcast broadcasting broadcast broadcasting broadcasts broadcast broadcasting broadcasts broadcast broadcasts broadcasts	0	0
+pld	s1-p16	02d	reword	Samson Occom	 Maryatoirlatoirlatoirlatoirlantoningsantoningsantoningsanton	0	0
+pld	s1-p16	10i	reword	Mordecai Johnson	" ""FoxatoryCDaded Lyons and their own and their own and their own"	0	0
+pld	s1-p16	03c	reword	the trustees	uponatoryatoatoatoatoatoatoatoatoatoatoatoatoatoato	0	0
+pld	s1-p16	03d	reword	the legislature	 PASaidatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatoryatory	0	0
+pld	s1-p16	04e	reword	the state	 broadcasting broadcast broadcasting broadcast broadcasting broadcast broadcasting broadcast broadcasting broadcast broadcasting broadcasts broadcasteting broadcasteting	0	0
+pld	s1-p16	04f	reword	the trustees	 `socuous and freelyuatesedrictuate freely freely freely freely freely freely freely	0	0
+pld	s1-p16	05b	reword	mental discipline	aticallyactively regulating the Footballually and not or not or or or or or or	0	0
+pld	s1-p16	12c	reword	social reproduction	 whenevermodable andmodulatesmodishmod andmodishmod andmoduet	0	0
+pld	s1-p16	06e	reword	an observatory	 Antonioits'Sishishatoryatoryatoryatoryatoryatoryatoryatoryticural	0	0
+pld	s1-p16	07e	reword	an experiment station	 freely subscribure'sershipershipershipership ONership ONership ONership ONership	0	0
+pld	s1-p16	08b	reword	undergraduates	aticallyeered charterTHroomed and and soTHroomed and and soTH	0	0
+pld	s1-p16	09d	reword	women	 ($modankankankankankankankankankankankankankank	0	0
+pld	s1-p16	10h	reword	Antioch College	 violatingplayedteredteredplayedplayedplayedplayedplayedplayedplayedplayedplayedplayedplayedplayed	0	0
+pld	s1-p16	11g	reword	Harvard Business School	atoryuatinguatinguatinguatinguatinguatinguatingershipershipershipershipershipershipershipership	0	0
+pqd	s1-p16	01a	seen	Latin	 however when CF.	0	0
+pqd	s1-p16	01b	seen	Greek	 onto the the work in how	0	0
+pqd	s1-p16	02d	seen	Samson Occom	 however we using.)	0	0
+pqd	s1-p16	10i	seen	Mordecai Johnson	 his coworkers in percentage	0	0
+pqd	s1-p16	03c	seen	the trustees	 his retirement when designing when designing when designing when designing when designing when wrt when applying	0	0
+pqd	s1-p16	03d	seen	the legislature	 directors colleagues directors managers managers managers managers managers managers managers managers managers managers managers managers managers	0	0
+pqd	s1-p16	04e	seen	the state		0	0
+pqd	s1-p16	04f	seen	the trustees	 however in the in in in the in the in in	0	0
+pqd	s1-p16	05b	seen	mental discipline	 onto the the attorney the board working into hiring if in the Carl the attorney the	0	0
+pqd	s1-p16	12c	seen	social reproduction	 however when adding however when adding	0	0
+pqd	s1-p16	06e	seen	an observatory	" onto @design however when
+"	0	0
+pqd	s1-p16	07e	seen	an experiment station	 onto theting engineering engineering firms wrt the companies Jobs from Bates when CF Jobs from	0	0
+pqd	s1-p16	08b	seen	undergraduates	 however when addingty().	0	0
+pqd	s1-p16	09d	seen	women	 however when adding	0	0
+pqd	s1-p16	10h	seen	Antioch College	auc	0	0
+pqd	s1-p16	11g	seen	Harvard Business School	 however when from the @ school the school from	0	0
+pqd	s1-p16	01a	reword	Latin	 there is from age in the school in from age in the development from age in	0	0
+pqd	s1-p16	01b	reword	Greek	 where,’	0	0
+pqd	s1-p16	02d	reword	Samson Occom	" where the husband from
+"	0	0
+pqd	s1-p16	10i	reword	Mordecai Johnson	 where the results from wrt from:	0	0
+pqd	s1-p16	03c	reword	the trustees	 however if	0	0
+pqd	s1-p16	03d	reword	the legislature	 the developer from	0	0
+pqd	s1-p16	04e	reword	the state	" however if
+"	0	0
+pqd	s1-p16	04f	reword	the trustees	 however from @ designers from @ designers from @ designers from @ designers from @ designers	0	0
+pqd	s1-p16	05b	reword	mental discipline	" onto @design into the @design when
+"	0	0
+pqd	s1-p16	12c	reword	social reproduction	 where whether designing the developer when designing when the developer when the thely by the	0	0
+pqd	s1-p16	06e	reword	an observatory	 however there is using @2.	0	0
+pqd	s1-p16	07e	reword	an experiment station	 the sales from	0	0
+pqd	s1-p16	08b	reword	undergraduates	 however when the bonding between the bonding of the bonding of the the the following when	0	0
+pqd	s1-p16	09d	reword	women	 however considering adding adding adding adding adding adding adding adding adding adding adding adding adding adding	0	0
+pqd	s1-p16	10h	reword	Antioch College	 where gridilyly the authors theten only plot the authors if Mayer the authors	0	0
+pqd	s1-p16	11g	reword	Harvard Business School	 why	0	0
+ph	s1-p16	hs1a	seen	private academies	 private academies	1	1
+ph	s1-p16	hs1b	seen	English Classical School	 English Classical School	1	1
+ph	s1-p16	hs2a	seen	teaching method and yearly class time	 teaching method and yearly class time	1	1
+ph	s1-p16	hs2b	seen	the number of years	 the number of years	1	1
+ph	s1-p16	hs3a	seen	specialization	 specialization specialization	0	0
+ph	s1-p16	hs3b	seen	unification	 unification	1	1
+ph	s1-p16	hs4a	seen	9%	 9%	1	1
+ph	s1-p16	hs4b	seen	40%	 9%	0	0
+ph	s1-p16	hs1a	reword	private academies	 English Classical School	0	0
+ph	s1-p16	hs1b	reword	English Classical School	 private academies	0	0
+ph	s1-p16	hs2a	reword	teaching method and yearly class time	 teaching method and yearly class time	1	1
+ph	s1-p16	hs2b	reword	the number of years	 specialization	0	0
+ph	s1-p16	hs3a	reword	specialization	 teaching method and commercial philosophy.	0	0
+ph	s1-p16	hs3b	reword	unification	 specialization	0	0
+ph	s1-p16	hs4a	reword	9%	 9%	1	1
+ph	s1-p16	hs4b	reword	40%	 9%	0	0
+pu	s1-p16	is1a	seen	Samuel Downing	 Samuel Downing	1	1
+pu	s1-p16	is1b	seen	Lord Brougham	 Lord Brougham	1	1
+pu	s1-p16	is2a	seen	paid work	 paid work	1	1
+pu	s1-p16	is2b	seen	a needed book	 a needed book	1	1
+pu	s1-p16	is3a	seen	Philadelphia	 Philadelphia	1	1
+pu	s1-p16	is3b	seen	Manchester	 Manchester	1	1
+pu	s1-p16	is4a	seen	annual subscriptions	 annual subscriptions	1	1
+pu	s1-p16	is4b	seen	local rates	 local rates	1	1
+pu	s1-p16	is1a	reword	Samuel Downing	 Manchester	0	0
+pu	s1-p16	is1b	reword	Lord Brougham	 Manchester	0	0
+pu	s1-p16	is2a	reword	paid work	 a needed book	0	0
+pu	s1-p16	is2b	reword	a needed book	 An inquiry can reach a mechanic.	0	0
+pu	s1-p16	is3a	reword	Philadelphia	 Philadelphia	1	1
+pu	s1-p16	is3b	reword	Manchester	 Philadelphia	0	0
+pu	s1-p16	is4a	reword	annual subscriptions	 paid work	0	0
+pu	s1-p16	is4b	reword	local rates	 local rates	1	1

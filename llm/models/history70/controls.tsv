@@ -1,0 +1,13 @@
+id	prompt	answer	other
+K1	How many minutes are there in an hour?	60	24
+K2	How many hours are there in a day?	24	60
+K3	What is the capital city of France?	Paris	Rome
+K4	What is the capital city of Italy?	Rome	Paris
+K5	What is the chemical symbol for gold?	Au	Ag
+K6	What is the chemical symbol for silver?	Ag	Au
+K7	What planet is known as the Red Planet?	Mars	Venus
+K8	What is the second planet from the Sun?	Venus	Mars
+K9	Which ocean is between Europe and North America?	Atlantic	Pacific
+K10	Which ocean separates Japan from California?	Pacific	Atlantic
+K11	How many sides does a triangle have?	three	four
+K12	How many sides does a square have?	four	three

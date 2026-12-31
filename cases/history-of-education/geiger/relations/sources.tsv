@@ -1,0 +1,25 @@
+source	locator	url
+G	Syllabus facts 01a–b, 02d, 04c–d, 05d–e, 06e, 07c–d, 09b, 09d, 10b–c, 10g, 12a–c. Each record links to the chapter DOI and page. Use the individual IDs in history.tsv.	https://github.com/bl4ckb4ll/syllabus/blob/de5823544ca53a49a97e7240919295ad2f6a97d7/history-of-education/geiger/facts.tsv
+W	Syllabus wealth records. Use IDs in history.tsv for individual references and printed locators.	https://github.com/bl4ckb4ll/syllabus/blob/05cfd975110c716fea9135972e225214cac24b2b/history-of-education/literacy/wealth.tsv
+V	Gym Virginia records va-hardiman, va-forge and va-smith	https://github.com/fuego-ironworks/gym/blob/23c8dd39d69789d6d604635d3ece8fa44043c733/llm/models/rag/pythia/evidence.jsonl#L18-L23
+B	Blackball on colonial Virginia, especially sections 6–8 on labor and control	https://github.com/bl4ckb4ll/blackball/blob/c61fbf70581150bc2ca882dd93ec91b8d5842225/economics/colonial-virginia-land-labor-and-economic-power.md
+T	Gym Stevenson records lse-plan, lse-peers, lse-applications, lse-cv, lse-tip, lse-game	https://github.com/fuego-ironworks/gym/blob/cb539ab1ee1eaf0e98430671eacdb8e64d43bd3f/llm/models/rag/pythia/evidence.jsonl
+memoir	Gary Stevenson, The Trading Game, Going Up, pp. 12–20 and 27, personal account	https://cdn.penguin.co.uk/dam-assets/books/9781802062731/9781802062731-sample.pdf#page=24
+hire	Mount Vernon, Caroline Branham, husband and note 4	https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/caroline-branham
+birds	Mount Vernon, Food, Hunting, 3 October 1792	https://www.mountvernon.org/george-washington/slavery/food
+forge	Mount Vernon, Blacksmith Shop, work for neighbors	https://www.mountvernon.org/the-estate-gardens/location/blacksmith-shop
+receipt	Mount Vernon, George Smith, January 1803 receipt	https://www.mountvernon.org/blog/2017/11/lives-bound-together-telling-george-smiths-story
+college	Washington and Lee commission report, Part II, Liberty Hall and II. The Robinson Bequest. Use the commission’s attribution of the building finance.	https://my.wlu.edu/presidents-office/response-to-the-report-of-the-commission-on-institutional-history-and-community/report-of-the-commission-on-institutional-history-and-community/part-ii-reflecting-on-the-legac-x22420-ml
+Hughes	Louis Hughes, Thirty Years a Slave, Farm Implements, M’Gee’s Great Scheme, I Make Some Money, and Tom Strikes for Liberty and Gains It	https://www.gutenberg.org/files/10431/10431-h/10431-h.htm
+Bray	Blackball on the 1908 bilingual edition and family position	https://github.com/bl4ckb4ll/blackball/blob/87f93925803b5a0bc8b2cc8f5684d07633ddfc82/books/olive-bray-elder-poetic-edda.md
+edition	University of Victoria, MyNDIR, 1908 title page	https://myndir.uvic.ca/EldEdd-1908-001-TtPg.html
+home	Bill Bayliss, appendix p. 7, table headed 1901. Secondary transcription, year conflict in narrative, no inference of continuity to 1908.	https://www.walthamstowmemories.net/pdfs/BillBayliss-EdwardNevilleBray.pdf#page=7
+Noether	Tollmien, Göttinger Jahrbuch 38 (1990), pp. 185–186, notes 108–113, via W EN01–02	https://emmy-noether.net/.cm4all/uproc.php/0/Tollmien%20Habilitation%20Noether%201990.pdf?_=1688ae67259&cdp=a#page=35
+Artin	Odefey, Emil Artin (2022), pp. 27–29 and 45–46, via W EA02–03	https://www.wallstein-verlag.de/openaccess/9783835380455-oa.pdf#page=46
+Gauss	Blackball, patronage and later investment income	https://github.com/bl4ckb4ll/blackball/blob/374706d2981b2fd0aa8a58fc26004ea8508a81bf/people/carl-friedrich-gauss.md
+stipend	MacTutor, Gauss biography, Collegium Carolinum and renewed support	https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/
+Roebling	Blackball, career chronology and family business	https://github.com/bl4ckb4ll/blackball/blob/20a84d1315f79253e101113798a3d325666f5484/people/washington-roebling.md
+Rutgers	Roebling Family collection, biographical sketch and Washington A. chronology, 1857–69 and bridge construction	https://archives.libraries.rutgers.edu/repositories/11/resources/908
+credits	Blackball, Geiger gratitude ledger, scope of the separate histories	https://github.com/bl4ckb4ll/blackball/blob/31e0a1a505eb0146bfb4071e8b6bef88fbfb046f/authors/roger-l-geiger/GRATITUDE.md
+book	Geiger, American Higher Education since World War II (2019), title, copyright page and acknowledgments. This is the sequel.	https://www.hof.uni-halle.de/documents/t2550.pdf#page=4
+Astin	Alexander W. Astin, College Dropouts (1972), pp. 37–38. Financial correlates of persistence among entrants.	https://files.eric.ed.gov/fulltext/ED059691.pdf#page=45

@@ -1,0 +1,9 @@
+history always supported 24 / 72 whole groups 0 / 24
+history claim words only, leave one triple out 33 / 72 whole groups 3 / 24
+matched always supported 8 / 24 whole groups 0 / 8
+matched claim words only, leave one triple out 8 / 24 whole groups 0 / 8
+switch always supported 768 / 2304 whole groups 0 / 12
+switch LEAKED split by order, claim and character count 384 / 1152 whole groups 0 / 12
+LEAKED complete four-world blocks 0 / 96
+LEAKED determinate versus missing 768 / 1152
+switch 25-character buckets, leave one family out 768 / 2304 whole groups 0 / 12

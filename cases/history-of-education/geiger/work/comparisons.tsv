@@ -1,0 +1,11 @@
+start	end	group	N	target_up	foil_up	margin_up	both_down_margin_up
+p14-p0	dpo-p16	seen	70	0	0	69	69
+p14-p0	dpo-p16	fresh	70	0	0	67	67
+fixed-p16	after-p20	seen	70	0	0	70	70
+fixed-p16	after-p20	fresh	70	0	0	70	70
+fixed-p16	more-p20	seen	70	70	57	44	0
+fixed-p16	more-p20	fresh	70	65	52	45	3
+fixed-p16	vary-p16	seen	70	19	33	33	24
+fixed-p16	vary-p16	fresh	70	69	63	38	0
+serial-p20	serial-p70	seen	20	0	0	4	4
+serial-p20	serial-p70	fresh	20	0	0	3	3
