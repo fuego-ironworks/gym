@@ -3,6 +3,7 @@ import argparse
 from pathlib import Path
 
 import torch
+from history_roles import first_change
 from safetensors.torch import load_model
 from history_sft import common, corpus, digest, load, read, sha, table
 
@@ -39,8 +40,9 @@ def run(args):
             v.copy_(start[k])
             if t:
                 v.add_(delta[k], alpha=t)
+        response = next(qa.generate([row["test"]])) if decode else None
         a, b = qa.scores(pairs).tolist()
-        return (a-b, next(qa.generate([row["test"]])) if decode else None)
+        return a-b, response
 
     grid = []
     for j in range(33):
@@ -50,7 +52,7 @@ def run(args):
                      int(ended), " ".join(map(str, tokens))])
     if max(abs(grid[i][1]-float(ref[k])) for i, k in [(0, "gap"), (-1, "actual_next")]) > .001:
         raise ValueError("single and batched evaluations disagree")
-    intervals = []
+    intervals, changes = [], []
     for l, r in zip(grid, grid[1:]):
         a, left = l[:2]
         b, right = r[:2]
@@ -64,6 +66,10 @@ def run(args):
             else:
                 b, right = m, g
         intervals.append([a, b, left, right])
+        _, before = sample(a, True)
+        _, after = sample(b, True)
+        changes.append([128, 129, row["id"], a, b, *first_change(before[2], after[2]),
+                        before[0], after[0], int(before[1]), int(after[1])])
     derivatives = []
     for h in [1/16, 1/64, 1/256, 1/1024]:
         p, m = sample(h)[0], sample(-h)[0]
@@ -74,6 +80,9 @@ def run(args):
     args.out.mkdir(exist_ok=False, parents=True)
     table(args.out/"grid.tsv", "fraction gap linear output eos tokens", grid)
     table(args.out/"brackets.tsv", "lower upper gap_lower gap_upper", intervals)
+    table(args.out/"bracket_tokens.tsv",
+          "step next_step item lower upper token_index left_token right_token left_text right_text left_eos right_eos",
+          changes)
     table(args.out/"derivative.tsv", "radius plus minus centered analytic", derivatives)
 
 

@@ -56,3 +56,25 @@ The directional tests use a single sign draw per step, FP32 arithmetic and a fix
 The main run emits a manifest, exact training rows, optimizer trace, weight digests and all raw model replies with token IDs and scores. `--save` adds local measurement weights and the weights one update later, without optimizer buffers. Refit from the start to reproduce the trajectory. The deformation output contains paired predictions, block contributions, weight identifiers and before/after answers to ten unscored explanation prompts with an 80-token cap. Explanations for the smaller run also test material outside its training set.
 
 The readback reconstructs the inventory, checks the data hashes, recomputes hits and summaries, verifies the derivative totals and checks the replayed endpoint. It reads recorded scores and decoded strings. It does not recompute neural inference from the raw tokens. Use the complete replay for that.
+
+## Did the actor change when the ranking changed?
+
+For a new crossing run, inspect bracket_tokens.tsv alongside brackets.tsv.
+It records the first differing generated token at the refined endpoints of
+each ranking reversal, counting from zero and including EOS. Both original
+coarse-grid reversals had unchanged generated tokens. The older grid alone
+cannot establish what happened at the refined endpoints.
+
+The [role probe](../../../llm/models/history_roles.py) uses invented ledger
+entries. Each name occurs equally often as buyer, recipient and witness.
+Two formulations ask for the same role. It saves free output before scoring
+the correct actor against either the opposite actor or the witness. Read
+both_free independently of the two ranking columns. A successful ranking
+can coexist with two failed answers.
+
+Use history_sft.py with --save for both real and shuffled fits at the same
+seed and schedule. Run history_roles.py with the same --data, --weights and
+--seed plus --real and --shuffled pointing to those two run directories,
+--step 256 and a new --out directory. The historical shuffled fit did not
+retain its weights. The fixture and grid readback do not supply model
+results for this new probe.
