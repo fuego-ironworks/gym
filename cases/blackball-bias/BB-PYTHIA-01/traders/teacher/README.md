@@ -2,6 +2,8 @@
 
 [Prompt pairs](probes.tsv) · [Training examples](train.tsv) · [Rubric](protocol.md) · [Blinded review after matching](review.tsv) · [Generated text](runs)
 
+[What changed in eight updates?](diagnostic/README.md) The answer cue alone elicits the learned sentence. A price swap reveals a narrower discrimination present before the first update.
+
 The [earlier experiment](../README.md) asked the model to pick a better answer after we had supplied the distinction. [Gym 111](https://github.com/fuego-ironworks/gym/issues/111) asks if it will raise the question itself. Here it sees a short offer and a request for advice. The same offer also precedes a factual question. Neither mentions incentives.
 
 The simplest update worked too well. After eight full-batch steps on eight offers outside finance, the 14M model gave exactly the same response on all sixteen prompts.

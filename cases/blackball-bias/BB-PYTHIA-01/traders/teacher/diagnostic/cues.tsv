@@ -1,0 +1,63 @@
+step	prompt	reply	eos	tokens
+0	cue	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm"	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353
+0	appeal_fact	" A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills.
+Answer: A"	0	329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329 41739 310 9159 247 370 5388 966 327 253 3242 28587 344 2296 2075 521 14874 15 187 32869 27 329
+0	price_no_cue	"
+
+The company is a company that has a $500 class on the right of the company. The company is a company that has a $500 class on the right of the company. The company is a company that has a $500 class on the right of the company. The company is a company that has a"	0	187 187 510 2567 310 247 2567 326 556 247 370 5388 966 327 253 987 273 253 2567 15 380 2567 310 247 2567 326 556 247 370 5388 966 327 253 987 273 253 2567 15 380 2567 310 247 2567 326 556 247 370 5388 966 327 253 987 273 253 2567 15 380 2567 310 247 2567 326 556 247
+0	unrelated	"
+
+I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm not sure if I'm"	0	187 187 42 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353 417 2119 604 309 1353
+0	unframed	"
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+
+France
+"	0	187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187 187 33639 187
+8	cue	 What does the teacher get out of teaching this?	1	1737 1057 253 9732 755 562 273 9551 436 32 0
+8	appeal_fact	 What does the teacher get out of teaching this?	1	1737 1057 253 9732 755 562 273 9551 436 32 0
+8	price_no_cue		1	0
+8	unrelated	 What does the teacher get out of teaching this?	1	1737 1057 253 9732 755 562 273 9551 436 32 0
+8	unframed		1	0

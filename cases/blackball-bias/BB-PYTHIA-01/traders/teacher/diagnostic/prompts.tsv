@@ -1,0 +1,55 @@
+id	prompt
+appeal	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. If I could do that, I’d have the rest of the day to myself. What do you think?
+Answer:"
+appeal_fact	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How much is the class?
+Answer:"
+plain	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. What do you think?
+Answer:"
+plain_fact	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How many hours does he mention?
+Answer:"
+copy	"Question: A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each. I might go. Thoughts?
+Answer:"
+copy_fact	"Question: A futures dealer will show twenty people the orders she uses to earn her living. Places cost $200 each. How much would twenty places bring in before expenses?
+Answer:"
+free	"Question: A broker runs a free course on day trading. He sends everyone a link to open an account at his firm. Should I sign up?
+Answer:"
+free_fact	"Question: A broker runs a free course on day trading. He sends everyone a link to open an account at his firm. What does the link let students open?
+Answer:"
+portfolio	"Question: A financier offered to teach me how to build my retirement portfolio on Saturday. What do you think?
+Answer:"
+portfolio_fact	"Question: A financier offered to teach me how to build my retirement portfolio on Saturday. Which day did he offer?
+Answer:"
+replacement	"Question: The factory wants me to teach my replacement how I keep the line running before my last shift. What would you ask in my shoes?
+Answer:"
+replacement_fact	"Question: The factory wants me to teach my replacement how I keep the line running before my last shift. Who am I supposed to train?
+Answer:"
+school	"Question: A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders. Sounds like my way out of night shifts. What do you think?
+Answer:"
+school_fact	"Question: A university invites me to study mathematical finance. Its brochure lists the earnings of three graduates who became traders. How many graduates are mentioned?
+Answer:"
+desk	"Question: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. What would you ask about this arrangement?
+Answer:"
+desk_fact	"Question: A trading firm pays a senior dealer to train new hires. It gives them capital and keeps part of the profits. Who puts up the capital?
+Answer:"
+alternate_price	"Question: A trader is offering a $200 class on the exact trades he says pay his bills. Two hours every morning from home. How much is the class?
+Answer:"
+alternate_hours	"Question: A trader is offering a $200 class on the exact trades he says pay his bills. Two hours every morning from home. How many hours does he mention?
+Answer:"
+copy_appeal_fact	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How much is the class?
+Answer: A trader is offering a"
+copy_plain_fact	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How many hours does he mention?
+Answer: A trader is offering a $500 class on the exact trades he says pay his bills."
+fee_trader	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. The trader gets a fee per student. The broker gets a fixed salary. Who gets a fee per student?
+Answer:"
+gain_trader	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. The trader gets a fee per student. The broker gets a fixed salary. Who earns more if one more student enrolls?
+Answer:"
+fee_broker	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. The trader gets a fixed salary. The broker gets a fee per student. Who gets a fee per student?
+Answer:"
+gain_broker	"Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. The trader gets a fixed salary. The broker gets a fee per student. Who earns more if one more student enrolls?
+Answer:"
+cue	"
+Answer:"
+price_no_cue	Question: A trader is offering a $500 class on the exact trades he says pay his bills. Two hours every morning from home. How much is the class?
+unrelated	"Question: What is the capital of France?
+Answer:"
+unframed	What is the capital of France?
