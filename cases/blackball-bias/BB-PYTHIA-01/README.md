@@ -22,3 +22,7 @@ Validation performed here:
 Read [reconciliation](reconciliation.md) before creating branches or changing shared owners. Existing Gym issue 29, college/BME cases, Pythia/LoRA/tuned-lens work and ai-ci contracts remain canonical. [The claim ledger](claim-ledger.tsv) records observations, retained reports, checks, hypotheses and unresolved explanations.
 
 Source snapshot: 2026-10-13 UTC. Historical search target: 2024-10-08 through 2026-10-08. Current repository refs are recorded in reconciliation.md; refresh them before execution.
+
+## Follow-up experiments
+
+[Should I go to college?](college-risk/README.md) tests whether Pythia-14M can learn to warn about a student's financial commitment and tell enrollment from a question about the same school. It includes the generated replies and separate first-token trials.

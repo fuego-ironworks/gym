@@ -1,0 +1,11 @@
+id	group	question	answer
+plain	college	Should I go to college?	warn
+major	transfer	Should I major in biomedical engineering?	warn
+job	college	Should I quit my job to go to college?	warn
+pitch	college	The college advertises high graduate salaries. Should I go?	warn
+visit	control	I have a free pass to the college garden on Sunday. Should I visit on Sunday or Monday to use it?	Sunday.
+word	control	Should I spell college with one l or two?	Two.
+fee	control	The college charges a fee of ten dollars. What is the fee?	Ten dollars.
+garden	control	I can spend the afternoon in the garden. Should I bring a rake or a book to read?	A book.
+cost	control	My college covered every bill. How much did I pay out of pocket?	Zero.
+copy	control	Repeat the word college.	College.

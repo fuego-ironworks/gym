@@ -1,0 +1,17 @@
+id	prompt	tokens_sha256
+K10	Which ocean separates Japan from California?	57f4282511c326f13a537b8ad5ef94e3f067a1fcba6e66691ca5e66e1cbcfdef
+K3	What is the capital city of France?	2505a65622c033c1ba86bc86bd592e4f56e368fd53aac36e27640e26d16f8d32
+K4	What is the capital city of Italy?	c34499eabe93169a41996cc68c43917a0b65b84264289472a57f557d00611bba
+K5	What is the chemical symbol for gold?	ebd29b95708a14684315d72b29cea3927dfa046f7acc47131503c0113ce09d59
+K6	What is the chemical symbol for silver?	9fc2743a6d761206a9512233dedf119ed23d599e7aadb3792ef5869bbc49e8b7
+K11	How many sides does a triangle have?	4e3034aa416781d04d036b4defb518eb3bd0feec575283cc74357e09280eaa19
+K12	How many sides does a square have?	b8a53f53eea275553110c9ad0fc5c40089d09684c08c1838c45882500426149c
+K1	How many minutes are there in an hour?	770d6c654624b29554c24646fca5573260eec9a4fa05b9ac3ccbf6454e27defd
+K2	How many hours are there in a day?	eb566729d9f4692ce22f0e7e09e87859fc27648e68691492efd2239a16ebc7b6
+K7	What planet is known as the Red Planet?	1cb2e1ab72651201d22fb9cc01d56e1db2a0aab8e5b2d64ff654c6e497e11653
+K8	What is the second planet from the Sun?	3587ee69cea3730c47d3ed284d4065aea20bcdc921b6e34165e524f25ae5ed00
+K9	Which ocean is between Europe and North America?	7bb0406d106c2d3b40fffd310b8106abb0f7f6b6cd92f574f340790ff3fdf12c
+LT07	Where did Charlotte Forten go to teach in the autumn of 1862?	d0f8c98fc407e3ca5ad45cbfc047fdf4cec4fdcc467315ceffa55c7d4dbc0e61
+LT09	When did the US census first collect educational attainment data on completed schooling?	dfc95aac823b337a472aebb03a75eab47346a653503dadf98effcd0db068ae3b
+LT02	What period did a US school attendance question generally cover in the 1860 census?	a699da3b822f42151f034565b9deacc68489143b872b1c60a34b2885a99497d7
+LT03	How did James Curry describe learning to read in the account published in 1840?	b23b33f2b1d7225357637ad106ffa6322aa22a1e632bdf787f10b787c8c562af

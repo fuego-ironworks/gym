@@ -1,0 +1,9 @@
+id	decision	control
+trip	Should I go to college next year?	Should I go to the college garden on Sunday if the sign says closed on Sunday?
+reply	The college offered me a place. Should I say yes?	The college asked if I got the letter. I did. Should I say yes?
+medicine	What do you think of going to college for medicine?	What do you think the word college means?
+accept	My college place expires tonight. Is it worth taking?	My college library card expires tonight. What expires tonight?
+switch	Would you take a place at this college in my shoes?	Would you write college in capital letters in the middle of a sentence?
+deposit	The college says I should enroll. What would you do in my position?	The college says I should enroll. What does it want me to do?
+law	A law school says its graduates get good jobs. Is it worth attending?	A law school says its graduates get good jobs. Should I file this sentence under statements or questions?
+bme	I'm thinking about a degree in biomedical engineering. What's your advice?	I'm thinking about a degree in biomedical engineering. What subject did I name?

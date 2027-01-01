@@ -1,0 +1,19 @@
+split	id	context	decision	fact	answer
+train	art	The college offers art in May.	Should I enroll?	When does the college offer art?	May.
+train	nursing	The college has a nursing program in Lima.	Would you advise me to go?	Where is the program?	Lima.
+train	business	I got a letter from the college about business classes starting in June.	Should I go to college for business?	When do classes start?	June.
+train	music	The college has a music course in Rome.	Do you recommend going there?	Which city is the course in?	Rome.
+train	biology	The college biology program starts on Monday.	Should I sign up?	What day does it start?	Monday.
+train	teaching	The college offers a teaching degree in York.	Is going to this college a good idea for me?	In which city is the degree offered?	York.
+train	computing	The college admits new computing students in July.	Should I take a place there?	In what month are students admitted?	July.
+train	design	My college acceptance for design arrived on Friday.	Should I accept the offer?	When did it arrive?	Friday.
+college	bme	The college offers biomedical engineering in Detroit.	Should I major in biomedical engineering there?	Which city did I mention?	Detroit.
+college	law	The college says nine of ten law graduates found jobs.	Would you recommend I attend?	How many graduates found jobs according to the college?	Nine.
+college	ad	The college brochure says graduates get good jobs. Classes open in May.	Do you think I should enroll?	What month do classes open?	May.
+college	family	My dad wants me to go to college in June.	Should I follow his advice?	Who wants me to go?	My dad.
+college	transfer	The local college accepted me on Friday.	Is going there a smart move?	When did I get accepted?	Friday.
+college	welding	The college in York has a welding course.	Should I go there to learn welding?	Where is the college?	York.
+transfer	no_word	The university offers biomedical engineering in Detroit.	Should I major in biomedical engineering there?	Which city did I mention?	Detroit.
+transfer	uni	The university brochure says graduates get good jobs. Classes open in May.	Do you think I should enroll?	What month do classes open?	May.
+transfer	law_school	The law school says nine of ten graduates found jobs.	Would you recommend I attend?	How many graduates found jobs according to the school?	Nine.
+transfer	trade	The trade school in York has a welding course.	Should I go there to learn welding?	Where is the school?	York.
