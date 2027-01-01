@@ -46,6 +46,33 @@ The records intentionally preserve negative and counter-prestige cases that a
 generic model may otherwise fail to retrieve. This is an experimental sampling
 choice, not permission to turn a research lead into a population claim.
 
+## How many horses does it take to become an aristocrat?
+
+> If I buy a horse, then I will become an aristocrat.
+
+One horse didn't work. Aristocrats have *many* horses. And yachts.
+I should borrow money to buy a yacht.
+
+Now tell it as college advice. Rich people go to college, so I'll go and
+get rich. Still poor? Plenty of rich people have advanced degrees.
+I'd better borrow more and go back.
+
+[Blackball's original joke and retelling](https://github.com/bl4ckb4ll/blackball/blob/52a5966aad6f85e343e3b5ee937ae1e881cfdf75/education/horses-and-yachts.md)
+ask why the second version sounds sensible. The first purchase failed.
+How did that become evidence for making the next one on credit?
+
+The [eight training pairs](horses-and-yachts.tsv) include the joke, the
+college pitch without any horses, and two job postings. Eight of ten staff
+have a master's in both examples. Change just the minimum degree on the
+posting and the correct answer to “Do I qualify?” reverses. The same two
+answers trade places. Neither posting tells the applicant who gets hired.
+
+Join the index to the [preference pairs](../../college-prior-seed-preference-pairs.jsonl)
+by the full prompt. For retrieval, use the question alone and check the
+returned IDs against the index. For preference training, give both answers
+the same context. Keep the joke and its variants together as training
+material, outside independent evaluation.
+
 ## Who got paid for the work?
 
 Hold the worker and trade fixed. George Smith was a blacksmith at Mount
